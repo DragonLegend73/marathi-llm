@@ -164,6 +164,7 @@ def main():
     parser.add_argument("--tasks", default="indicifeval_ground_mr,indicifeval_trans_mr")
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--prequantized", action="store_true", default=True)
+    parser.add_argument("--no-prequantized", action="store_false", dest="prequantized")
     parser.add_argument("--output-dir", default="results/ifeval")
     args = parser.parse_args()
 

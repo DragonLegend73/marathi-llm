@@ -19,6 +19,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
+import yaml
 
 
 STAGE_A_RUNS = [
@@ -50,7 +51,7 @@ STAGE_A_RUNS = [
         "id": "A5_sarvam1_768",
         "name": "A5: Sarvam-1 (2B)",
         "config": "configs/models/sarvam1.yaml",
-        "prompt_format": "plain",
+        "prompt_format": "chat",
     },
 ]
 
@@ -94,6 +95,11 @@ def main():
         help="Skip training and run evaluation only",
     )
     parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="Resume training from latest checkpoint in run directory",
+    )
+    parser.add_argument(
         "--force-train",
         action="store_true",
         help="Force retraining even if adapter already exists",
@@ -132,14 +138,22 @@ def main():
                     "--data", DATA_PATH,
                     "--run-id", run_id,
                 ]
+                if args.resume:
+                    train_cmd.append("--resume")
                 run_cmd(f"Train {r['name']}", train_cmd)
 
         # 2. Evaluate with --flores-limit
         if Path(metrics_path).exists() and not args.force_eval:
             print(f"\n[Stage A] Metrics already exist at {metrics_path}; skipping evaluation (pass --force-eval to re-evaluate).", flush=True)
         else:
+            with open(config_path, "r", encoding="utf-8") as cf:
+                model_cfg = yaml.safe_load(cf)
+            hf_id = model_cfg["hf_id"]
+            preq_flag = "--prequantized" if model_cfg.get("prequantized", True) else "--no-prequantized"
             eval_cmd = [
                 py, "-m", "marathi_llm.eval.runner",
+                "--model", hf_id,
+                preq_flag,
                 "--run-id", run_id,
                 "--prompt-format", prompt_fmt,
                 "--skip-ifeval",
@@ -147,6 +161,8 @@ def main():
                 "--flores-limit", str(args.flores_limit),
                 "--adapter", adapter_path,
             ]
+            if args.force_eval:
+                eval_cmd.append("--force")
             run_cmd(f"Evaluate {r['name']} (flores_limit={args.flores_limit})", eval_cmd)
 
     total_min = (time.time() - t_total) / 60.0

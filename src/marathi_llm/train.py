@@ -19,8 +19,53 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple, Union
 
 import yaml
+from transformers import TrainerCallback
 
 from marathi_llm.generate import format_plain_prompt
+from marathi_llm.progress import get_progress_bar, suppress_collapsing_progress_bars
+
+
+class CleanProgressCallback(TrainerCallback):
+    """
+    Line-separated training progress callback.
+    Prints updates on separate newlines at controlled intervals (mininterval=5.0s)
+    to prevent collapsing carriage-return (\\r) updates in non-TTY terminals and logs.
+    """
+
+    def __init__(self, total_steps: int):
+        self.total_steps = max(1, total_steps)
+        self.pbar = None
+
+    def on_train_begin(self, args, state, control, **kwargs):
+        total = state.max_steps if state.max_steps and state.max_steps > 0 else self.total_steps
+        self.pbar = get_progress_bar(
+            total=total,
+            desc="Training",
+            unit="step",
+            mininterval=5.0,
+            initial=state.global_step,
+        )
+
+    def on_step_end(self, args, state, control, **kwargs):
+        if self.pbar:
+            self.pbar.update(1)
+
+    def on_log(self, args, state, control, logs=None, **kwargs):
+        if self.pbar and logs:
+            display_logs = {}
+            for k, v in logs.items():
+                if k in ("loss", "eval_loss", "learning_rate"):
+                    if isinstance(v, float):
+                        display_logs[k] = f"{v:.4f}" if "rate" not in k else f"{v:.2e}"
+                    else:
+                        display_logs[k] = v
+            if display_logs:
+                self.pbar.set_postfix(display_logs, refresh=True)
+
+    def on_train_end(self, args, state, control, **kwargs):
+        if self.pbar:
+            self.pbar.close()
+
 
 
 ALL_LINEAR_MODULES = [
@@ -92,6 +137,7 @@ def load_jsonl_rows(path: str) -> List[Dict[str, Any]]:
 def build_prompt_completion_records(
     rows: List[Dict[str, Any]],
     has_chat_template: bool = True,
+    enable_thinking: Optional[bool] = None,
 ) -> List[Dict[str, Any]]:
     """
     Converts standardized (instruction, input, response) rows into TRL 1.x
@@ -109,12 +155,13 @@ def build_prompt_completion_records(
             continue
 
         if has_chat_template:
-            records.append(
-                {
-                    "prompt": [{"role": "user", "content": user_content}],
-                    "completion": [{"role": "assistant", "content": response}],
-                }
-            )
+            rec: Dict[str, Any] = {
+                "prompt": [{"role": "user", "content": user_content}],
+                "completion": [{"role": "assistant", "content": response}],
+            }
+            if enable_thinking is not None:
+                rec["chat_template_kwargs"] = {"enable_thinking": enable_thinking}
+            records.append(rec)
         else:
             records.append(
                 {
@@ -135,7 +182,8 @@ def format_record_for_length_check(
         from trl.data_utils import apply_chat_template
 
         kwargs: Dict[str, Any] = {}
-        if enable_thinking is not None:
+        existing_ck = record.get("chat_template_kwargs") or {}
+        if enable_thinking is not None and "enable_thinking" not in existing_ck:
             kwargs["enable_thinking"] = enable_thinking
         try:
             rendered = apply_chat_template(record, tokenizer, **kwargs)
@@ -296,6 +344,8 @@ def train_from_config(
     from datasets import Dataset
     from trl import SFTConfig, SFTTrainer
 
+    suppress_collapsing_progress_bars()
+
     cfg = load_model_config(model_config_path)
     model_hf_id = cfg["hf_id"]
     max_seq_len = int(max_seq_len_override if max_seq_len_override is not None else cfg.get("max_seq_len", 512))
@@ -388,7 +438,9 @@ def train_from_config(
     # 2. Load & format datasets
     has_chat_template = bool(getattr(tokenizer, "chat_template", None))
     raw_train = load_jsonl_rows(data_path)
-    train_records = build_prompt_completion_records(raw_train, has_chat_template=has_chat_template)
+    train_records = build_prompt_completion_records(
+        raw_train, has_chat_template=has_chat_template, enable_thinking=enable_thinking
+    )
     train_records, train_len_stats = filter_by_max_length(
         train_records, tokenizer, max_seq_len=max_seq_len, enable_thinking=enable_thinking
     )
@@ -396,6 +448,8 @@ def train_from_config(
         f"Train length filter: kept {train_len_stats['kept']:,}/{train_len_stats['total']:,} "
         f"({train_len_stats['pct_examples_kept']:.2f}%, mean={train_len_stats['mean_tokens_kept']:.1f} tok)"
     )
+    if not train_records:
+        raise ValueError(f"No training records remained after max_seq_len={max_seq_len} filtering for {data_path}.")
 
     train_dataset = Dataset.from_list(train_records)
 
@@ -403,7 +457,9 @@ def train_from_config(
     eval_len_stats = None
     if resolved_eval_path and Path(resolved_eval_path).exists():
         raw_eval = load_jsonl_rows(resolved_eval_path)
-        eval_records = build_prompt_completion_records(raw_eval, has_chat_template=has_chat_template)
+        eval_records = build_prompt_completion_records(
+            raw_eval, has_chat_template=has_chat_template, enable_thinking=enable_thinking
+        )
         eval_records, eval_len_stats = filter_by_max_length(
             eval_records, tokenizer, max_seq_len=max_seq_len, enable_thinking=enable_thinking
         )
@@ -455,7 +511,6 @@ def train_from_config(
         yaml.safe_dump(resolved_config, f, sort_keys=False, allow_unicode=True)
 
     # 4. Configure TRL 1.x SFTTrainer
-    chat_kwargs = {"enable_thinking": enable_thinking} if enable_thinking is not None else None
     sft_args_kwargs: Dict[str, Any] = dict(
         output_dir=str(checkpoints_dir),
         per_device_train_batch_size=per_device_batch,
@@ -464,7 +519,7 @@ def train_from_config(
         num_train_epochs=epochs,
         max_steps=max_steps,
         learning_rate=lr,
-        warmup_ratio=0.05,
+        warmup_steps=0.05,
         lr_scheduler_type="cosine",
         optim="paged_adamw_8bit",
         bf16=use_bf16,
@@ -482,9 +537,8 @@ def train_from_config(
         data_seed=seed,
         report_to="none",
         dataset_num_proc=1,
+        disable_tqdm=True,
     )
-    if chat_kwargs is not None:
-        sft_args_kwargs["chat_template_kwargs"] = chat_kwargs
 
     sft_args = SFTConfig(**sft_args_kwargs)
 
@@ -496,9 +550,22 @@ def train_from_config(
         args=sft_args,
     )
 
+    eff_batch = per_device_batch * grad_accum
+    full_epoch_steps = (train_len_stats["kept"] + eff_batch - 1) // eff_batch
+    total_steps = max_steps if max_steps > 0 else max(1, int(round(full_epoch_steps * epochs)))
+    trainer.add_callback(CleanProgressCallback(total_steps=total_steps))
+
     resume_ckpt = find_latest_checkpoint(checkpoints_dir) if resume else None
+    start_step = 0
     if resume and resume_ckpt:
         print(f"Resuming from checkpoint: {resume_ckpt}")
+        state_file = Path(resume_ckpt) / "trainer_state.json"
+        if state_file.exists():
+            try:
+                with open(state_file, "r", encoding="utf-8") as f:
+                    start_step = int(json.load(f).get("global_step", 0))
+            except Exception:
+                start_step = 0
 
     # 5. Train & measure hardware telemetry
     torch.cuda.empty_cache()
@@ -517,7 +584,8 @@ def train_from_config(
     )
 
     steps_completed = int(train_result.global_step)
-    steps_per_s = steps_completed / elapsed_s if elapsed_s > 0 else 0.0
+    steps_in_session = max(0, steps_completed - start_step)
+    steps_per_s = steps_in_session / elapsed_s if elapsed_s > 0 else 0.0
     eff_batch = per_device_batch * grad_accum
     samples_per_s = steps_per_s * eff_batch
     tokens_per_s = samples_per_s * train_len_stats["mean_tokens_kept"]

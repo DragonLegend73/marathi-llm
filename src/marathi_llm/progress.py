@@ -22,13 +22,15 @@ class CleanProgressLogger:
         unit: str = "item",
         mininterval: float = 3.0,
         file=None,
+        initial: int = 0,
     ):
         self.total = max(1, total)
         self.desc = desc
         self.unit = unit
         self.mininterval = mininterval
         self.file = file or sys.stdout
-        self.n = 0
+        self.initial = max(0, initial)
+        self.n = self.initial
         self.start_time = time.time()
         self.last_update_time = 0.0
         self.postfix: Dict[str, Any] = {}
@@ -50,7 +52,8 @@ class CleanProgressLogger:
     def _print_line(self):
         self.last_update_time = time.time()
         elapsed = max(0.001, self.last_update_time - self.start_time)
-        rate = self.n / elapsed if self.n > 0 else 0.0
+        delta_n = max(0, self.n - self.initial)
+        rate = delta_n / elapsed if delta_n > 0 else 0.0
         pct = (self.n / self.total * 100.0) if self.total > 0 else 0.0
 
         if rate > 0 and self.total > self.n:
@@ -96,6 +99,7 @@ def get_progress_bar(
     mininterval: float = 3.0,
     file=None,
     force_newlines: bool = True,
+    initial: int = 0,
 ):
     """
     Factory function returning a progress bar.
@@ -113,6 +117,7 @@ def get_progress_bar(
             unit=unit,
             mininterval=mininterval,
             file=out_file,
+            initial=initial,
         )
 
     # Standard interactive TTY tqdm
@@ -123,4 +128,24 @@ def get_progress_bar(
         mininterval=mininterval,
         file=out_file,
         dynamic_ncols=True,
+        initial=initial,
     )
+
+
+def suppress_collapsing_progress_bars() -> None:
+    """
+    Silences third-party carriage-return (\\r) progress bars (datasets, transformers weight loading)
+    that collapse into continuous single-line strings in non-TTY terminals and background logs.
+    """
+    try:
+        import datasets
+        datasets.disable_progress_bars()
+    except Exception:
+        pass
+
+    try:
+        from transformers.utils import logging as hf_logging
+        hf_logging.disable_progress_bar()
+    except Exception:
+        pass
+

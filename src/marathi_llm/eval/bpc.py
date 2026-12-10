@@ -18,11 +18,15 @@ from marathi_llm.progress import get_progress_bar
 def load_marathi_reference_texts(limit: Optional[int] = None) -> List[str]:
     """Loads held-out human-written Marathi sentences from Flores-IN dev (all 997 sentences by default)."""
     try:
-        path = hf_hub_download(
-            repo_id="google/IndicGenBench_flores_in",
-            filename="flores_mr_en_dev.json",
-            repo_type="dataset",
-        )
+        local_path = Path("data/raw/IndicGenBench_flores_in") / "flores_mr_en_dev.json"
+        if local_path.exists():
+            path = str(local_path)
+        else:
+            path = hf_hub_download(
+                repo_id="google/IndicGenBench_flores_in",
+                filename="flores_mr_en_dev.json",
+                repo_type="dataset",
+            )
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
         texts = [ex.get("source", "").strip() for ex in data.get("examples", [])]
@@ -114,15 +118,18 @@ def compute_bpc(
         bos_id = eot if eot is not None and eot != getattr(tokenizer, "unk_token_id", None) else tokenizer.eos_token_id
     ln2 = math.log(2.0)
 
-    start_idx = len(per_sentence_records)
+    start_idx = (
+        int(per_sentence_records[-1].get("idx", len(per_sentence_records) - 1)) + 1
+        if per_sentence_records
+        else 0
+    )
     pbar = get_progress_bar(
         total=len(texts),
         desc="Computing BPC",
         unit="sent",
         mininterval=2.0,
+        initial=start_idx,
     )
-    if start_idx > 0:
-        pbar.update(start_idx)
 
     for idx in range(start_idx, len(texts)):
         item = texts[idx]

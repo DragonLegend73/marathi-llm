@@ -22,7 +22,10 @@ from peft import LoraConfig, get_peft_model
 from trl import SFTConfig, SFTTrainer
 
 from marathi_llm.generate import generate_batch, load_model_and_tokenizer
+from marathi_llm.progress import suppress_collapsing_progress_bars
 from marathi_llm.train import build_prompt_completion_records, format_record_for_length_check
+
+suppress_collapsing_progress_bars()
 
 DEFAULT_CANDIDATE_CONFIGS = [
     "configs/models/qwen25_1p5b.yaml",
@@ -63,7 +66,9 @@ def smoke_test_model(
         "response": "भारताची राजधानी नवी दिल्ली आहे.",
     }
     has_tmpl = bool(getattr(tokenizer, "chat_template", None))
-    records = build_prompt_completion_records([raw_row], has_chat_template=has_tmpl)
+    records = build_prompt_completion_records(
+        [raw_row], has_chat_template=has_tmpl, enable_thinking=enable_thinking
+    )
     rendered = format_record_for_length_check(records[0], tokenizer, enable_thinking=enable_thinking)
 
     print("\n--- 1. Formatted Training Example ---")
@@ -83,6 +88,7 @@ def smoke_test_model(
         max_length=512,
         per_device_train_batch_size=1,
         report_to="none",
+        disable_tqdm=True,
     )
     trainer = SFTTrainer(model=peft_model, processing_class=tokenizer, args=sft_cfg, train_dataset=ds)
     train_ex = trainer.train_dataset[0]

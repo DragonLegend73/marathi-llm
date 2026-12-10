@@ -48,3 +48,17 @@ def test_clean_progress_logger_throttles_past_total():
     assert "5/5" in lines[-1]
     assert "|████████████████████|" in lines[-1]
 
+
+def test_clean_progress_logger_resume_initial():
+    buf = io.StringIO()
+    pbar = CleanProgressLogger(total=1500, desc="Training", unit="step", mininterval=0.0, file=buf, initial=1000)
+    pbar.update(1)
+    pbar.close()
+
+    lines = [line for line in buf.getvalue().split("\n") if line.strip()]
+    assert "1000/1500" in lines[0]
+    assert "1001/1500" in lines[1]
+    # Rate after 1 resumed step must not include the 1000 pre-resume steps
+    assert "?step/s" in lines[0]
+    assert "1001.0step/s" not in lines[1]
+

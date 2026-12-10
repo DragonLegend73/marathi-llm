@@ -132,12 +132,6 @@ def run_full_evaluation(
     metrics["adapter_loaded"] = isinstance(model, peft.PeftModel) if adapter_path else False
 
     all_generations = []
-    if (run_dir / "flores_en_mr_records.json").exists():
-        try:
-            with open(run_dir / "flores_en_mr_records.json", "r", encoding="utf-8") as f:
-                all_generations.extend(json.load(f))
-        except Exception:
-            pass
 
     # 1. MILU Marathi (validation split: 810 questions)
     if run_milu and ("milu_mr" not in metrics or force):
@@ -171,7 +165,7 @@ def run_full_evaluation(
         with open(run_dir / "milu_validation_records.json", "w", encoding="utf-8") as f:
             json.dump(milu_res["records"], f, indent=2, ensure_ascii=False)
         save_metrics_checkpoint(metrics, metrics_path)
-        print(f"[MILU Completed in {time.time() - t0:.1f}s] Accuracy: {s['accuracy']:.2%} (95% CI: [{s['ci_95'][0]:.2%}, {s['ci_95'][1]:.2%}])", flush=True)
+        print(f"[MILU Completed in {time.time() - t0:.1f}s] Accuracy: {s['accuracy']:.2f}% (95% CI: [{s['ci_95'][0]:.2f}%, {s['ci_95'][1]:.2f}%])", flush=True)
     elif "milu_mr" in metrics:
         print("\n--- [1/4] MILU already completed in checkpoint; skipping ---", flush=True)
 
@@ -230,6 +224,14 @@ def run_full_evaluation(
             json.dump(flores_mr_en["records"], f, indent=2, ensure_ascii=False)
         save_metrics_checkpoint(metrics, metrics_path)
         print(f"[Flores-IN Completed in {time.time() - t0:.1f}s] en->mr: {flores_en_mr['summary']['corpus_chrf_pp']:.2f} chrF++, mr->en: {flores_mr_en['summary']['corpus_chrf_pp']:.2f} chrF++", flush=True)
+    elif "flores" in metrics:
+        print("\n--- [2/4] Flores-IN already completed in checkpoint; loading cached records ---", flush=True)
+        if (run_dir / "flores_en_mr_records.json").exists():
+            try:
+                with open(run_dir / "flores_en_mr_records.json", "r", encoding="utf-8") as f:
+                    all_generations.extend(json.load(f))
+            except Exception:
+                pass
 
     # 3. Held-out Bits Per Character (BPC)
     if run_bpc and ("heldout_bpc" not in metrics or force):

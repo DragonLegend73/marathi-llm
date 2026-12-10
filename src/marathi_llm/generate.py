@@ -186,6 +186,7 @@ def generate_batch(
 
     eos_token_ids = get_all_eos_token_ids(model, tokenizer)
     primary_eos_id = tokenizer.eos_token_id
+    pad_token_id = tokenizer.pad_token_id if tokenizer.pad_token_id is not None else primary_eos_id
 
     # Resolve max_length vs max_new_tokens ambiguity to eliminate noisy warnings
     if hasattr(model, "generation_config") and model.generation_config is not None:
@@ -281,7 +282,7 @@ def generate_batch(
                 top_p=None,
                 top_k=None,
                 repetition_penalty=1.0,
-                pad_token_id=primary_eos_id,
+                pad_token_id=pad_token_id,
             )
 
         prefix_len = inputs["input_ids"].shape[1]

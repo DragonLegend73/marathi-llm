@@ -99,3 +99,23 @@ def test_infer_eval_data_path(tmp_path: Path):
     assert infer_eval_data_path(str(train_p)) is None
     dev_p.write_text("{}\n")
     assert infer_eval_data_path(str(train_p)) == str(dev_p)
+
+
+def test_enable_thinking_false_propagates_to_qwen3_prompt_not_completion():
+    from trl.data_utils import apply_chat_template
+
+    tok = AutoTokenizer.from_pretrained(
+        "unsloth/Qwen3-1.7B-unsloth-bnb-4bit", local_files_only=True
+    )
+    rows = [{"instruction": "भारताची राजधानी कोणती आहे?", "input": "", "response": "नवी दिल्ली."}]
+    recs = build_prompt_completion_records(rows, has_chat_template=True, enable_thinking=False)
+    assert recs[0]["chat_template_kwargs"] == {"enable_thinking": False}
+
+    rendered = apply_chat_template(recs[0], tok)
+    assert "<think>\n\n</think>" in rendered["prompt"]
+    assert "<think>" not in rendered["completion"]
+    assert "नवी दिल्ली." in rendered["completion"]
+
+    from marathi_llm.train import format_record_for_length_check
+    full_txt = format_record_for_length_check(recs[0], tok, enable_thinking=False)
+    assert full_txt == rendered["prompt"] + rendered["completion"]

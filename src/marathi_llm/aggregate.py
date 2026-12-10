@@ -401,7 +401,10 @@ def plot_summary_figures(runs: Dict[str, Dict[str, Any]], output_path: Path):
 
         labels = [r.replace("_qwen25_1p5b", "").replace("_", " ") for r in run_ids]
         x = np.arange(len(run_ids))
-        colors = ["#2b5c8f", "#d95f02", "#7570b3", "#e7298a"][:len(run_ids)]
+        palette = ["#2b5c8f", "#d95f02", "#7570b3", "#e7298a", "#1b9e77", "#e6ab02"]
+        colors = [palette[i % len(palette)] for i in range(len(run_ids))]
+        tick_rot = 25 if len(run_ids) > 4 else 0
+        tick_ha = "right" if len(run_ids) > 4 else "center"
 
         # 1. MILU Validation Accuracy
         milu_accs = [runs[r].get("milu_mr", {}).get("acc", 0.0) for r in run_ids]
@@ -409,8 +412,8 @@ def plot_summary_figures(runs: Dict[str, Dict[str, Any]], output_path: Path):
         for r in run_ids:
             ci = runs[r].get("milu_mr", {}).get("ci95")
             acc = runs[r].get("milu_mr", {}).get("acc", 0.0)
-            if ci and len(ci) == 2:
-                milu_errs.append([acc - ci[0], ci[1] - acc])
+            if ci and len(ci) == 2 and ci[0] is not None and ci[1] is not None:
+                milu_errs.append([max(0.0, acc - ci[0]), max(0.0, ci[1] - acc)])
             else:
                 milu_errs.append([0.0, 0.0])
         milu_errs = np.array(milu_errs).T
@@ -421,7 +424,7 @@ def plot_summary_figures(runs: Dict[str, Dict[str, Any]], output_path: Path):
         ax.set_title("MILU Validation Accuracy (%)")
         ax.set_ylabel("Accuracy (%)")
         ax.set_xticks(x)
-        ax.set_xticklabels(labels)
+        ax.set_xticklabels(labels, rotation=tick_rot, ha=tick_ha)
         ax.legend(loc="upper left")
 
         # 2. Flores-IN Translation chrF++
@@ -435,7 +438,7 @@ def plot_summary_figures(runs: Dict[str, Dict[str, Any]], output_path: Path):
         ax.set_title("Flores-IN Translation (Corpus chrF++)")
         ax.set_ylabel("chrF++")
         ax.set_xticks(x)
-        ax.set_xticklabels(labels)
+        ax.set_xticklabels(labels, rotation=tick_rot, ha=tick_ha)
         ax.legend()
 
         # 3. Held-out BPC
@@ -445,7 +448,7 @@ def plot_summary_figures(runs: Dict[str, Dict[str, Any]], output_path: Path):
         ax.set_title("Held-out Flores Marathi BPC (lower is better)")
         ax.set_ylabel("Bits per Character")
         ax.set_xticks(x)
-        ax.set_xticklabels(labels)
+        ax.set_xticklabels(labels, rotation=tick_rot, ha=tick_ha)
 
         # 4. Auto Generation Metrics: Script Purity & EOS Rate
         purity_scores = [runs[r].get("auto", {}).get("script_purity", 0.0) for r in run_ids]
@@ -457,7 +460,7 @@ def plot_summary_figures(runs: Dict[str, Dict[str, Any]], output_path: Path):
         ax.set_title("Automatic Quality Metrics (%)")
         ax.set_ylabel("Percentage (%)")
         ax.set_xticks(x)
-        ax.set_xticklabels(labels)
+        ax.set_xticklabels(labels, rotation=tick_rot, ha=tick_ha)
         ax.legend()
 
         plt.tight_layout()
@@ -495,21 +498,31 @@ def main():
         "",
     ]
 
-    # Paired comparisons if baseline and adapter exist
-    if "base_qwen25_1p5b" in runs and "v0_adapter_qwen25_1p5b" in runs:
-        print("Running paired comparisons between base and v0_adapter...")
-        paired = run_paired_comparisons(
-            runs_dir=runs_dir,
-            baseline_id="base_qwen25_1p5b",
-            target_id="v0_adapter_qwen25_1p5b",
-            n_bootstraps=args.n_bootstraps,
-        )
-        summary_content.extend([
-            "## 2. Statistical Significance & Paired Tests",
-            "",
-            format_paired_table(paired),
-            "",
-        ])
+    # Paired comparisons if baseline and target pairs exist
+    paired_candidates = [
+        ("base_alpaca", "v0_alpaca"),
+        ("base_chat", "v0_chat"),
+        ("base_qwen25_1p5b", "v0_adapter_qwen25_1p5b"),
+    ]
+    paired_sections = []
+    for base_id, target_id in paired_candidates:
+        if base_id in runs and target_id in runs:
+            print(f"Running paired comparisons between {base_id} and {target_id}...")
+            paired = run_paired_comparisons(
+                runs_dir=runs_dir,
+                baseline_id=base_id,
+                target_id=target_id,
+                n_bootstraps=args.n_bootstraps,
+            )
+            tbl = format_paired_table(paired)
+            if tbl:
+                paired_sections.append(tbl)
+    if paired_sections:
+        summary_content.append("## 2. Statistical Significance & Paired Tests")
+        summary_content.append("")
+        for sec in paired_sections:
+            summary_content.append(sec)
+            summary_content.append("")
 
     summary_md = "\n".join(summary_content)
     output_path = Path(args.output_summary)

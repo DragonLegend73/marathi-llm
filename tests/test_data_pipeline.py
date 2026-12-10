@@ -95,3 +95,50 @@ def test_funnel_tracker():
     assert tracker.counts["failed_clean"] == 1
     assert tracker.counts["failed_dedup"] == 1
     assert tracker.rejection_details["low_purity"] == 1
+
+
+def test_build_mix_pipeline(tmp_path):
+    import json
+    import yaml
+    from marathi_llm.data.build import build_mix_pipeline
+
+    s0_train = tmp_path / "s0_alpaca_12k.jsonl"
+    s0_dev = tmp_path / "s0_alpaca_dev500.jsonl"
+    s2_train = tmp_path / "s2_sandlogic_12k.jsonl"
+    s2_dev = tmp_path / "s2_sandlogic_dev500.jsonl"
+
+    with open(s0_train, "w", encoding="utf-8") as f:
+        for i in range(10):
+            f.write(json.dumps({"instruction": f"s0_inst_{i}", "input": "", "response": f"s0_resp_{i}"}) + "\n")
+    with open(s0_dev, "w", encoding="utf-8") as f:
+        for i in range(4):
+            f.write(json.dumps({"instruction": f"s0_dev_inst_{i}", "input": "", "response": f"s0_dev_resp_{i}"}) + "\n")
+
+    with open(s2_train, "w", encoding="utf-8") as f:
+        for i in range(10):
+            f.write(json.dumps({"instruction": f"s2_inst_{i}", "input": "", "response": f"s2_resp_{i}"}) + "\n")
+    with open(s2_dev, "w", encoding="utf-8") as f:
+        for i in range(4):
+            f.write(json.dumps({"instruction": f"s2_dev_inst_{i}", "input": "", "response": f"s2_dev_resp_{i}"}) + "\n")
+
+    mix_cfg_path = tmp_path / "mix.yaml"
+    mix_cfg = {
+        "name": "test_mix",
+        "source_id": "TM",
+        "budget": {"train_samples": 8, "dev_samples": 4, "seed": 42},
+        "components": [
+            {"source": "S0", "ratio": 0.5},
+            {"source": "S2", "ratio": 0.5},
+        ],
+    }
+    with open(mix_cfg_path, "w", encoding="utf-8") as f:
+        yaml.safe_dump(mix_cfg, f)
+
+    stats = build_mix_pipeline(str(mix_cfg_path), output_dir=str(tmp_path))
+    assert stats["n_train"] == 8
+    assert stats["n_dev"] == 4
+    assert stats["by_subconfig"]["S0"]["count"] == 4
+    assert stats["by_subconfig"]["S2"]["count"] == 4
+    assert (tmp_path / "test_mix_12k.jsonl").exists()
+    assert (tmp_path / "test_mix_dev500.jsonl").exists()
+

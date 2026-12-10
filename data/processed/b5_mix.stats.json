@@ -1,0 +1,35 @@
+{
+  "source": "b5_mix",
+  "source_id": "B5",
+  "components": [
+    {
+      "source": "S2",
+      "ratio": 0.5
+    },
+    {
+      "source": "S0",
+      "ratio": 0.5
+    }
+  ],
+  "n_train": 12000,
+  "n_dev": 500,
+  "total_tokens_train": 4422909,
+  "mean_tokens_train": 368.58,
+  "by_subconfig": {
+    "S0": {
+      "count": 6000,
+      "example_share_pct": 50.0,
+      "tokens": 1952040,
+      "token_share_pct": 44.13,
+      "mean_tokens": 325.34
+    },
+    "S2": {
+      "count": 6000,
+      "example_share_pct": 50.0,
+      "tokens": 2470869,
+      "token_share_pct": 55.87,
+      "mean_tokens": 411.81
+    }
+  },
+  "seed": 42
+}

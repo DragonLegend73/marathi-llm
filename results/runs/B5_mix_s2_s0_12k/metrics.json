@@ -1,0 +1,97 @@
+{
+  "run_id": "B5_mix_s2_s0_12k",
+  "git_commit": "7fbffded671b335c482078c076105214a1f517ae",
+  "indicifeval_commit": "1bb5f1bc4936cb20b8544e185bfd7cbed8f31464",
+  "model": "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit",
+  "adapter": "results/runs/B5_mix_s2_s0_12k/adapter",
+  "prompt_format": "chat",
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": null,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256
+  },
+  "environment": {
+    "torch": "2.14.1+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "sacrebleu": "2.6.0",
+    "device": "cuda:0",
+    "batch_size": 4
+  },
+  "quant": "prequantized-bnb-4bit",
+  "adapter_loaded": true,
+  "milu_mr": {
+    "split": "validation",
+    "acc": 31.604938271604937,
+    "ci95": [
+      28.638888888888893,
+      34.8179012345679
+    ],
+    "chance_level": 25.0,
+    "mean_option_letters_prob_mass": 0.35388272242637836,
+    "by_domain": {
+      "Arts & Humanities": 34.26966292134831,
+      "Business Studies": 33.33333333333333,
+      "Engineering & Tech": 24.166666666666668,
+      "Environmental Sciences": 20.253164556962027,
+      "Health & Medicine": 15.0,
+      "Law & Governance": 41.0958904109589,
+      "Science": 31.666666666666664,
+      "Social Sciences": 40.0
+    },
+    "pred_letter_dist": {
+      "A": 66.17283950617285,
+      "B": 18.765432098765434,
+      "C": 8.024691358024691,
+      "D": 7.037037037037037
+    },
+    "n": 810,
+    "shots": 0
+  },
+  "flores": {
+    "en_mr_chrfpp": 11.582503210172474,
+    "mr_en_chrfpp": 26.969174622830312,
+    "ci95": {
+      "en_mr": [
+        10.762041868456045,
+        12.360487857897192
+      ],
+      "mr_en": [
+        24.731610272167625,
+        29.122040391984115
+      ]
+    },
+    "mean_sentence_chrfpp": {
+      "en_mr": 11.812395022264267,
+      "mr_en": 28.5654478368373
+    }
+  },
+  "heldout_bpc": {
+    "source": "flores",
+    "bpc": 2.1549687779798616,
+    "flores_mr_dev": 2.1549687779798616,
+    "flores_mr_dev_bpb": 0.8069521160356911,
+    "perplexity": 4.737202585545832,
+    "n_sentences": 997,
+    "ci95": [
+      2.1681397253332455,
+      2.2150528371450324
+    ],
+    "corpus_ci95": [
+      2.1325202307730247,
+      2.1784278216026345
+    ],
+    "bos_token_id_used": 151643
+  },
+  "auto": {
+    "script_purity": 99.91604248603421,
+    "lang_id_mr": 95.0,
+    "repeat_4gram": 59.5,
+    "distinct_4grams_ratio": 0.5410066047898568,
+    "eos_rate": 35.0,
+    "mean_len_tokens": 204.06,
+    "english_leak_ratio": 0.000839575139657807,
+    "empty_output_rate": 0.0
+  }
+}

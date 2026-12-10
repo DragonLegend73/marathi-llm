@@ -26,6 +26,161 @@ from marathi_llm.data.decontaminate import BenchmarkDecontaminator, load_all_eva
 from marathi_llm.data.stats import FunnelTracker
 
 
+def build_mix_pipeline(
+    config_path: str,
+    output_dir: str = "data/processed",
+    tokenizer=None,
+    output_name: Optional[str] = None,
+) -> Dict[str, Any]:
+    """Builds a composite dataset from pre-processed and decontaminated source pools."""
+    cfg_file = Path(config_path)
+    with open(cfg_file, "r", encoding="utf-8") as f:
+        cfg = yaml.safe_load(f)
+
+    mix_name = cfg["name"]
+    mix_id = cfg.get("source_id", mix_name)
+    budget_cfg = cfg.get("budget", {})
+    train_target = budget_cfg.get("train_samples", 12000)
+    dev_target = budget_cfg.get("dev_samples", 500)
+    seed = budget_cfg.get("seed", 42)
+    components = cfg.get("components", [])
+
+    print(f"\n==========================================")
+    print(f"Building Mixed Dataset Pipeline: {mix_name} ({mix_id})")
+    print(f"Config: {config_path}")
+    print(f"==========================================\n")
+
+    SOURCE_MAP = {
+        "S0": ("s0_alpaca_12k.jsonl", "s0_alpaca_dev500.jsonl"),
+        "S1": ("s1_indicalign_12k.jsonl", "s1_indicalign_dev500.jsonl"),
+        "S2": ("s2_sandlogic_12k.jsonl", "s2_sandlogic_dev500.jsonl"),
+        "S3": ("s3_aya_12k.jsonl", "s3_aya_dev500.jsonl"),
+    }
+
+    train_pool = []
+    dev_pool = []
+    out_p = Path(output_dir)
+
+    for comp in components:
+        src = comp["source"]
+        ratio = comp["ratio"]
+        if src not in SOURCE_MAP:
+            raise ValueError(f"Unknown source in mix: {src}")
+
+        train_fn, dev_fn = SOURCE_MAP[src]
+        train_path = out_p / train_fn
+        dev_path = out_p / dev_fn
+
+        if not train_path.exists():
+            raise FileNotFoundError(f"Processed source file not found: {train_path}")
+
+        src_train_rows = []
+        with open(train_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    row = json.loads(line)
+                    row["source"] = src
+                    src_train_rows.append(row)
+
+        src_dev_rows = []
+        if dev_path.exists():
+            with open(dev_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if line:
+                        row = json.loads(line)
+                        row["source"] = src
+                        src_dev_rows.append(row)
+
+        n_train_comp = int(round(train_target * ratio))
+        n_dev_comp = int(round(dev_target * ratio))
+
+        if len(src_train_rows) < n_train_comp:
+            print(
+                f"  Warning: Component {src} has only {len(src_train_rows)} train rows "
+                f"(requested {n_train_comp})."
+            )
+        if len(src_dev_rows) < n_dev_comp:
+            print(
+                f"  Warning: Component {src} has only {len(src_dev_rows)} dev rows "
+                f"(requested {n_dev_comp})."
+            )
+
+        train_pool.extend(src_train_rows[:n_train_comp])
+        dev_pool.extend(src_dev_rows[:n_dev_comp])
+        print(f"  Component {src} (ratio={ratio}): added {min(n_train_comp, len(src_train_rows))} train, {min(n_dev_comp, len(src_dev_rows))} dev rows")
+
+    rng = random.Random(seed)
+    rng.shuffle(train_pool)
+    rng.shuffle(dev_pool)
+
+    sub_counts: Dict[str, int] = {}
+    sub_tokens: Dict[str, int] = {}
+    total_train_tokens = 0
+    for ex in train_pool:
+        src_tag = ex.get("source", mix_name)
+        sub_counts[src_tag] = sub_counts.get(src_tag, 0) + 1
+        if tokenizer is not None:
+            n_tok = count_training_tokens(
+                ex["instruction"], ex["response"], tokenizer, input_text=ex.get("input", "")
+            )
+            total_train_tokens += n_tok
+            sub_tokens[src_tag] = sub_tokens.get(src_tag, 0) + n_tok
+
+    n_train = len(train_pool)
+    by_subconfig: Dict[str, Any] = {}
+    for tag in sorted(sub_counts.keys()):
+        cnt = sub_counts[tag]
+        entry: Dict[str, Any] = {
+            "count": cnt,
+            "example_share_pct": round(cnt / n_train * 100.0, 2) if n_train > 0 else 0.0,
+        }
+        if total_train_tokens > 0:
+            toks = sub_tokens.get(tag, 0)
+            entry["tokens"] = toks
+            entry["token_share_pct"] = round(toks / total_train_tokens * 100.0, 2)
+            entry["mean_tokens"] = round(toks / cnt, 2) if cnt > 0 else 0.0
+        by_subconfig[tag] = entry
+
+    stats = {
+        "source": mix_name,
+        "source_id": mix_id,
+        "components": components,
+        "n_train": n_train,
+        "n_dev": len(dev_pool),
+        "total_tokens_train": total_train_tokens if tokenizer is not None else None,
+        "mean_tokens_train": round(total_train_tokens / n_train, 2) if (tokenizer is not None and n_train > 0) else None,
+        "by_subconfig": by_subconfig,
+        "seed": seed,
+    }
+
+    prefix = output_name if output_name else f"{mix_name}_12k"
+    dev_prefix = f"{output_name}_dev" if output_name else f"{mix_name}_dev500"
+    stats_prefix = output_name if output_name else mix_name
+
+    train_file = out_p / f"{prefix}.jsonl"
+    dev_file = out_p / f"{dev_prefix}.jsonl"
+    stats_file = out_p / f"{stats_prefix}.stats.json"
+
+    with open(train_file, "w", encoding="utf-8") as f:
+        for ex in train_pool:
+            f.write(json.dumps(ex, ensure_ascii=False) + "\n")
+
+    with open(dev_file, "w", encoding="utf-8") as f:
+        for ex in dev_pool:
+            f.write(json.dumps(ex, ensure_ascii=False) + "\n")
+
+    with open(stats_file, "w", encoding="utf-8") as f:
+        json.dump(stats, f, indent=2, ensure_ascii=False)
+
+    print(f"\nFinished Mix {mix_name}:")
+    print(f"  Train: {len(train_pool):,} -> {train_file}")
+    print(f"  Dev: {len(dev_pool):,} -> {dev_file}")
+    print(f"  Stats: {stats_file}\n")
+    return stats
+
+
 def build_dataset_pipeline(
     config_path: str,
     output_dir: str = "data/processed",
@@ -37,6 +192,14 @@ def build_dataset_pipeline(
     cfg_file = Path(config_path)
     with open(cfg_file, "r", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
+
+    if cfg.get("components"):
+        return build_mix_pipeline(
+            config_path=config_path,
+            output_dir=output_dir,
+            tokenizer=tokenizer,
+            output_name=output_name,
+        )
 
     source_name = cfg["name"]
     source_id = cfg.get("source_id", source_name)
@@ -327,8 +490,11 @@ def main():
         except Exception as e:
             print(f"Warning: could not load tokenizer {args.tokenizer_name}: {e}")
 
+    with open(args.config, "r", encoding="utf-8") as f:
+        cfg_preview = yaml.safe_load(f) or {}
+
     decontaminator = None
-    if not args.skip_decontamination:
+    if not args.skip_decontamination and not cfg_preview.get("components"):
         print("Initializing decontamination index...")
         decontaminator = BenchmarkDecontaminator()
         load_all_eval_targets(decontaminator)

@@ -159,3 +159,73 @@ def test_alpaca_v0_preamble_matches_dataset_translated_text():
     assert "### सूचना:\nविचित्र ओळखा.\n\n### प्रतिसाद:\n" in p2
 
 
+def test_runner_force_does_not_duplicate_generations(tmp_path, monkeypatch):
+    """Regression test: re-running runner with --force must not duplicate flores_en_mr_records into generations.jsonl."""
+    import json
+    from unittest.mock import MagicMock
+    import marathi_llm.eval.runner as runner
+
+    run_dir = tmp_path / "run_1"
+    run_dir.mkdir()
+    (run_dir / "flores_en_mr_records.json").write_text(
+        json.dumps([{"id": "old_0", "output": "जुने उत्तर", "target": "t", "finish_reason": "eos", "n_new_tokens": 3}]),
+        encoding="utf-8",
+    )
+
+    monkeypatch.setattr(runner, "load_model_and_tokenizer", lambda **kw: (MagicMock(), MagicMock(), True))
+    monkeypatch.setattr(
+        runner,
+        "evaluate_flores_direction",
+        lambda **kw: {
+            "summary": {"corpus_chrf_pp": 20.0, "ci_95": [19.0, 21.0], "mean_sentence_chrf_pp": 20.0},
+            "records": [{"id": "new_0", "output": "नवीन उत्तर", "target": "t", "finish_reason": "eos", "n_new_tokens": 4}],
+        },
+    )
+
+    runner.run_full_evaluation(
+        model_id="mock-model",
+        run_id="run_1",
+        output_dir=str(tmp_path),
+        force=True,
+        run_milu=False,
+        run_flores=True,
+        run_bpc=False,
+        run_ifeval=False,
+    )
+
+    gens = [json.loads(line) for line in (run_dir / "generations.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+    assert len(gens) == 1
+    assert gens[0]["id"] == "new_0"
+
+
+def test_stage_a_passes_model_and_prequantized_flags(monkeypatch):
+    """Regression test: run_stage_a must pass --model and --prequantized/--no-prequantized to eval runner."""
+    import sys
+    import runpy
+    from pathlib import Path
+
+    captured_cmds = []
+
+    def fake_run(cmd, env=None):
+        captured_cmds.append(cmd)
+        class _P:
+            returncode = 0
+        return _P()
+
+    import subprocess
+    monkeypatch.setattr(subprocess, "run", fake_run)
+    monkeypatch.setattr(sys, "argv", ["run_stage_a.py", "--eval-only", "--force-eval"])
+
+    script_path = Path("scripts/run_stage_a.py").resolve()
+    runpy.run_path(str(script_path), run_name="__main__")
+
+    assert len(captured_cmds) == 5
+    # A2 should pass Qwen3 hf_id and --prequantized; A5 should pass sarvam-1 and --no-prequantized + --force
+    cmds_by_run = {cmd[cmd.index("--run-id") + 1]: cmd for cmd in captured_cmds}
+    assert cmds_by_run["A2_qwen3_1p7b_768"][cmds_by_run["A2_qwen3_1p7b_768"].index("--model") + 1] == "unsloth/Qwen3-1.7B-unsloth-bnb-4bit"
+    assert "--prequantized" in cmds_by_run["A2_qwen3_1p7b_768"]
+    assert cmds_by_run["A5_sarvam1_768"][cmds_by_run["A5_sarvam1_768"].index("--model") + 1] == "sarvamai/sarvam-1"
+    assert "--no-prequantized" in cmds_by_run["A5_sarvam1_768"]
+    assert "--force" in cmds_by_run["A5_sarvam1_768"]
+
+
