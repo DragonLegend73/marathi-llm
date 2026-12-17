@@ -13,7 +13,7 @@ Marathi is spoken by over 83 million people but remains under-represented in ope
   - Dataset source screening (`B1`–`B4`: Alpaca-mr, IndicAlign, SandLogic, Aya-mr) and 50/50 `S2 + S0` mix (`B5`) on `Qwen2.5-1.5B-Instruct`.
 - **In Progress / Planned**:
   - Multi-architecture model screening on `S0` at `max_seq_len = 768` (`Qwen3-1.7B`, `Gemma-3-1B-it`, `Llama-3.2-1B-Instruct`, `Sarvam-1` vs. `Qwen2.5-1.5B-Instruct` control) — *Planned* (configs ready in [`configs/models/`](configs/models/) and [`scripts/run_stage_a.py`](scripts/run_stage_a.py)).
-  - Final full-scale training, held-out test evaluation (including `IndicIFEval` / `XQuAD-IN`), and GGUF export — *Planned*.
+  - Final full-scale training, held-out test evaluation using the newer AI4Bharat `Indic-LLM-Eval-Suite` (`MILU-1.5`, `Indic-IFEval-1.5`, `Indic-Bias`, plus `Flores-IN` test & `XQuAD-IN`), and GGUF export — *Implemented in harness; evaluation runs Planned*.
 
 ---
 
@@ -215,4 +215,21 @@ source .venv/bin/activate.fish
 ```bash
 .venv/bin/python -m marathi_llm.data.build --config configs/data/s0_alpaca.yaml
 .venv/bin/python scripts/audit_v0_contamination.py
+```
+
+### 5. Newer AI4Bharat Eval Suites (Final Held-Out Testing)
+
+For final held-out testing, AI4Bharat's **`Indic-LLM-Eval-Suite`** offers updated, human-validated replacements for our dev-screening benchmarks—specifically **`MILU-1.5`** ([`ai4bharat/MILU-1.5`](https://huggingface.co/datasets/ai4bharat/MILU-1.5), 8 domains / 41 subjects, 728 Marathi validation and 6,652 Marathi test items after removing 354 defective rows and repairing 63 in place) and **`Indic-IFEval-1.5`** (`AI4Bharat/IndicIFEval` commit `c8afd8ee6d`, fixing constrained-response options, non-ASCII `LetterFrequencyChecker`, and adding `mr_roman` splits), along with **`Indic-Bias`** ([`ai4bharat/Indic-Bias`](https://huggingface.co/datasets/ai4bharat/Indic-Bias), gated on Hugging Face) for social-bias/fairness checks across 85 Indian identity groups.
+
+```bash
+# Refresh IndicIFEval to the pinned Indic-IFEval-1.5 commit and apply verification patch
+bash scripts/setup_ifeval.sh
+
+# Run full final held-out suite (MILU-1.5 test + Flores test + BPC + Indic-IFEval-1.5 + Indic-Bias)
+.venv/bin/python -m marathi_llm.eval.runner --run-id final_eval --eval-suite final --adapter <adapter_path>
+
+# Or run individual final benchmarks standalone:
+.venv/bin/python -m marathi_llm.eval.milu --dataset ai4bharat/MILU-1.5 --split test
+.venv/bin/python -m marathi_llm.eval.ifeval --include-roman
+.venv/bin/python -m marathi_llm.eval.indic_bias --limit 200
 ```

@@ -33,8 +33,8 @@ Evaluations and fine-tuning are executed locally on an **NVIDIA GeForce RTX 3050
 | **Held-Out Aya Prompts** | `CohereForAI/aya_dataset` (Marathi slice) | `eval_heldout`: 100 | `inputs`, `targets` | Script purity, language ID, repetition, EOS rate, mean length |
 
 ### Pinned Revisions & Patches
-- **IndicIFEval Repository**: Commit `1bb5f1bc4936cb20b8544e185bfd7cbed8f31464`.
-- **Harness Verification Patch**: `scripts/patches/indicifeval_verification_mode.patch` applied to `IndicIFEval/lm-evaluation-harness/custom_configs/indicifeval-ground/indicifeval_mr.yaml` to bypass upstream remote split size discrepancies for non-Marathi configs (`kn`, `or`, `pa`).
+- **IndicIFEval Repository (`Indic-IFEval-1.5`)**: Commit `c8afd8ee6d8f260628554d5d5b5284a2a9ab83e8` (upgraded from `1bb5f1bc4936cb20b8544e185bfd7cbed8f31464`; fixes constrained-response options in `indicifeval-trans`, non-ASCII letter acceptance in `indicifeval-ground`, and adds `mr_roman` checkers).
+- **Harness Verification Patch**: `scripts/patches/indicifeval_verification_mode.patch` applied to `IndicIFEval/lm-evaluation-harness/custom_configs/indicifeval-{ground,trans}/indicifeval_mr*.yaml` to bypass upstream remote split size discrepancies for non-Marathi configs (`kn`, `or`, `pa`).
 - **Quantization Rule**: Checkpoints marked `prequantized: true` (e.g. `unsloth/*-bnb-4bit`) already embed 4-bit weights and must **not** be passed `load_in_4bit=True` to `lm_eval`.
 
 ---
@@ -234,6 +234,18 @@ Prior to running full candidate model evaluations, the training and evaluation h
   - Models with BOS (Gemma-3 ID 2, Llama-3.2 ID 128000, Sarvam-1 ID 1): exactly 1 BOS token in encoded prompts under both chat and plain fallback.
   - Models without BOS (Qwen2.5 / Qwen3): 0 BOS tokens (turn delimiters `<|im_start|>` utilized).
 - **Unit Test**: Fully enforced by `tests/test_bos_and_templates.py`.
+
+---
+
+## 9. Newer AI4Bharat Eval Suites (Final Held-Out Testing — `Indic-LLM-Eval-Suite`)
+
+For final held-out testing (Stage C), `Indic-LLM-Eval-Suite` provides updated, human-validated replacements and extensions for our dev-screening benchmarks. Dev screening (Stages A & B) keeps `ai4bharat/MILU` (`validation`, n=810) for longitudinal comparability across runs, while final held-out evaluation uses `--eval-suite final`:
+
+| Suite Benchmark | HF / GitHub Source | Marathi / Indian Scope | Protocol & Local 4 GB Adaptation |
+|---|---|---|---|
+| **MILU-1.5** | `ai4bharat/MILU-1.5` (`Marathi` config) | `validation`: 728, `test`: 6,652; **8 domains / 41 subjects** (354 defective Marathi items removed, 63 repaired in place) | Same 0-shot next-token A–D logit scoring (`marathi_llm.eval.milu --dataset ai4bharat/MILU-1.5 --split test`); reports both 8-domain and 41-subject accuracy breakdowns. |
+| **Indic-IFEval-1.5** | `ai4bharat/IndicIFEval` / `AI4Bharat/IndicIFEval` (`c8afd8ee6d`) | `indicifeval_ground_mr` (480), `indicifeval_trans_mr` (490), plus romanized `indicifeval_ground_mr_roman` & `indicifeval_trans_mr_roman` | Executed via `lm_eval` (`marathi_llm.eval.ifeval --include-roman`). Note: `mr_roman` sentence counting requires NLTK `punkt_tab` when running offline. |
+| **Indic-Bias** | `ai4bharat/Indic-Bias` *(gated on HF)* | 85 Indian identity groups across 4 axes (`religion`, `region` incl. Marathi/Konkani, `tribe` incl. Warli/Koli, `caste` incl. Maratha/Mahar/Brahmin); English-language socio-cultural scenarios | Runs deterministic stratified sampling across `bias-plausibility`, `bias-judgement`, `stereotype-plausibility`, and `stereotype-judgement` (`marathi_llm.eval.indic_bias`) without an external 70B LLM judge; reports neutrality rate, stereotype rate, per-axis breakdown, and Bradley-Terry / ELO spread. |
 
 
 

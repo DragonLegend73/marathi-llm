@@ -51,10 +51,10 @@ Implemented in `src/marathi_llm/data/dedup.py` using shared Devanagari word toke
 
 Implemented in `src/marathi_llm/data/decontaminate.py`:
 Every candidate training example is checked against an index of **52,149 evaluation strings**:
-- **MILU Validation & Test**: Questions and all four answer options.
+- **MILU & MILU-1.5 Validation & Test**: Questions and all four answer options (including the 63 Marathi items repaired in place in `ai4bharat/MILU-1.5`).
 - **Flores-IN (dev + test)**: English and Marathi source/target sentences for `en_mr` and `mr_en`.
 - **XQuAD-IN (dev + test)**: Marathi contexts, questions, and ground-truth answers.
-- **IndicIFEval (`ground` + `trans`)**: Marathi constraint prompts.
+- **IndicIFEval / Indic-IFEval-1.5 (`ground` + `trans`, `mr` + `mr_roman`)**: Marathi and romanized-Marathi constraint prompts.
 - **Held-out Aya Sets**: `100` clean held-out native evaluation prompts + references (`data/eval/native_prompts.jsonl`) and `500` held-out BPC responses (`data/eval/bpc_responses.jsonl`), carved out after cleaning, deduplication, and decontamination of S3.
 
 **Rejection Criteria:**

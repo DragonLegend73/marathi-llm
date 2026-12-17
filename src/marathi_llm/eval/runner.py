@@ -8,7 +8,7 @@ import json
 import subprocess
 import argparse
 from pathlib import Path
-from typing import Dict, Any, Optional
+from typing import Dict, Any, Optional, List
 
 if "TRITON_CACHE_DIR" not in os.environ:
     os.environ["TRITON_CACHE_DIR"] = "/tmp/triton"
@@ -25,6 +25,7 @@ from marathi_llm.eval.milu import evaluate_milu
 from marathi_llm.eval.flores import evaluate_flores_direction
 from marathi_llm.eval.bpc import compute_bpc, load_marathi_reference_texts, load_bpc_reference_texts
 from marathi_llm.eval.ifeval import run_indicifeval
+from marathi_llm.eval.indic_bias import evaluate_indic_bias
 from marathi_llm.eval.auto_metrics import evaluate_generations
 
 
@@ -43,7 +44,7 @@ def get_indicifeval_commit() -> str:
         res = subprocess.run(["git", "-C", "IndicIFEval", "rev-parse", "HEAD"], capture_output=True, text=True, check=True)
         return res.stdout.strip()
     except Exception:
-        return "1bb5f1bc4936cb20b8544e185bfd7cbed8f31464"
+        return "c8afd8ee6d8f260628554d5d5b5284a2a9ab83e8"
 
 
 def save_metrics_checkpoint(metrics: Dict[str, Any], path: Path):
@@ -66,6 +67,15 @@ def run_full_evaluation(
     run_flores: bool = True,
     run_bpc: bool = True,
     run_ifeval: bool = True,
+    run_indic_bias: bool = False,
+    milu_dataset: str = "ai4bharat/MILU",
+    milu_split: str = "validation",
+    flores_split: str = "dev",
+    ifeval_include_roman: bool = False,
+    indic_bias_configs: Optional[List[str]] = None,
+    indic_bias_limit: Optional[int] = 200,
+    indic_bias_mode: str = "neither",
+    indic_bias_local_dir: Optional[str] = None,
     native_prompts: Optional[str] = None,
     bpc_source: str = "flores",
     ifeval_limit: Optional[int] = None,
@@ -133,9 +143,9 @@ def run_full_evaluation(
 
     all_generations = []
 
-    # 1. MILU Marathi (validation split: 810 questions)
+    # 1. MILU / MILU-1.5 Marathi
     if run_milu and ("milu_mr" not in metrics or force):
-        print("\n--- [1/4] Running MILU (Marathi MCQ, validation split) ---", flush=True)
+        print(f"\n--- [1/4] Running MILU ({milu_dataset}, split={milu_split}) ---", flush=True)
         t0 = time.time()
         milu_partial = str(run_dir / "milu_partial.jsonl")
         if force and Path(milu_partial).exists():
@@ -144,34 +154,44 @@ def run_full_evaluation(
         milu_res = evaluate_milu(
             model=model,
             tokenizer=tokenizer,
-            split="validation",
+            dataset_name=milu_dataset,
+            split=milu_split,
             batch_size=batch_size,
             prompt_format=prompt_format,
             checkpoint_path=milu_partial,
             device=device,
         )
         s = milu_res["summary"]
-        metrics["milu_mr"] = {
+        milu_entry = {
+            "dataset": s.get("dataset", milu_dataset),
             "split": s["split"],
             "acc": s["accuracy"],
             "ci95": s["ci_95"],
             "chance_level": s["chance_level"],
             "mean_option_letters_prob_mass": s.get("mean_option_letters_prob_mass", 0.0),
+            "n_domains": s.get("n_domains", len(s["domain_accuracy"])),
+            "n_subjects": s.get("n_subjects", len(s.get("subject_accuracy", {}))),
             "by_domain": {d: v["accuracy"] for d, v in s["domain_accuracy"].items()},
             "pred_letter_dist": s["predicted_letter_distribution"],
             "n": s["n_samples"],
             "shots": 0,
         }
-        with open(run_dir / "milu_validation_records.json", "w", encoding="utf-8") as f:
+        if milu_split == "test" or "1.5" in milu_dataset:
+            milu_entry["by_subject"] = {
+                subj: v["accuracy"] for subj, v in s.get("subject_accuracy", {}).items()
+            }
+        metrics["milu_mr"] = milu_entry
+        records_filename = f"milu_{milu_split}_records.json"
+        with open(run_dir / records_filename, "w", encoding="utf-8") as f:
             json.dump(milu_res["records"], f, indent=2, ensure_ascii=False)
         save_metrics_checkpoint(metrics, metrics_path)
         print(f"[MILU Completed in {time.time() - t0:.1f}s] Accuracy: {s['accuracy']:.2f}% (95% CI: [{s['ci_95'][0]:.2f}%, {s['ci_95'][1]:.2f}%])", flush=True)
     elif "milu_mr" in metrics:
         print("\n--- [1/4] MILU already completed in checkpoint; skipping ---", flush=True)
 
-    # 2. Flores-IN Translation (en->mr and mr->en dev)
+    # 2. Flores-IN Translation (en->mr and mr->en)
     if run_flores and ("flores" not in metrics or force):
-        print("\n--- [2/4] Running Flores-IN (en->mr and mr->en) ---", flush=True)
+        print(f"\n--- [2/4] Running Flores-IN (split={flores_split}, en->mr and mr->en) ---", flush=True)
         t0 = time.time()
         en_mr_partial = str(run_dir / "flores_en_mr_partial.jsonl")
         mr_en_partial = str(run_dir / "flores_mr_en_partial.jsonl")
@@ -184,7 +204,7 @@ def run_full_evaluation(
             model=model,
             tokenizer=tokenizer,
             direction="en_mr",
-            split="dev",
+            split=flores_split,
             batch_size=batch_size,
             prompt_format=prompt_format,
             limit=flores_limit,
@@ -195,7 +215,7 @@ def run_full_evaluation(
             model=model,
             tokenizer=tokenizer,
             direction="mr_en",
-            split="dev",
+            split=flores_split,
             batch_size=batch_size,
             prompt_format=prompt_format,
             limit=flores_limit,
@@ -206,6 +226,7 @@ def run_full_evaluation(
         all_generations.extend(flores_en_mr["records"])
 
         metrics["flores"] = {
+            "split": flores_split,
             "en_mr_chrfpp": flores_en_mr["summary"]["corpus_chrf_pp"],
             "mr_en_chrfpp": flores_mr_en["summary"]["corpus_chrf_pp"],
             "ci95": {
@@ -324,13 +345,41 @@ def run_full_evaluation(
         for gen in all_generations:
             f.write(json.dumps(gen, ensure_ascii=False) + "\n")
 
+    # 5. Indic-Bias Fairness & Social-Bias Checks (optional / final suite)
+    if run_indic_bias and ("indic_bias" not in metrics or force):
+        print("\n--- Running Indic-Bias (Social-Bias & Fairness) ---", flush=True)
+        t0 = time.time()
+        try:
+            bias_res = evaluate_indic_bias(
+                model=model,
+                tokenizer=tokenizer,
+                configs=indic_bias_configs,
+                mode=indic_bias_mode,
+                limit_per_config=indic_bias_limit,
+                batch_size=batch_size,
+                prompt_format=prompt_format,
+                local_dir=indic_bias_local_dir,
+                checkpoint_dir=str(run_dir / "indic_bias_ckpt"),
+                device=device,
+            )
+            metrics["indic_bias"] = bias_res["summary"]
+            with open(run_dir / "indic_bias_records.json", "w", encoding="utf-8") as f:
+                json.dump(bias_res["records"], f, indent=2, ensure_ascii=False)
+            print(f"[Indic-Bias Completed in {time.time() - t0:.1f}s]", flush=True)
+        except Exception as e:
+            print(f"Warning: Indic-Bias execution failed: {e}", flush=True)
+            metrics["indic_bias"] = {"error": str(e)}
+        save_metrics_checkpoint(metrics, metrics_path)
+    elif "indic_bias" in metrics:
+        print("\n--- Indic-Bias already completed in checkpoint; skipping ---", flush=True)
+
     # Clean up PyTorch memory completely before running external subprocess lm-eval
     del model
     del tokenizer
     gc.collect()
     torch.cuda.empty_cache()
 
-    # 5. IndicIFEval (Harness subprocess)
+    # 6. IndicIFEval / Indic-IFEval-1.5 (Harness subprocess)
     if run_ifeval and ("instruction_following" not in metrics or force):
         print("\n--- [4/4] Running IndicIFEval ---", flush=True)
         t0 = time.time()
@@ -341,6 +390,7 @@ def run_full_evaluation(
                 model_id=model_id,
                 adapter_path=adapter_path,
                 output_dir=str(ifeval_out),
+                include_roman=ifeval_include_roman,
                 prequantized=is_preq,
                 limit=ifeval_limit,
                 device=device,
@@ -376,12 +426,39 @@ def main():
     parser.add_argument("--skip-flores", action="store_true")
     parser.add_argument("--skip-bpc", action="store_true")
     parser.add_argument("--skip-ifeval", action="store_true")
+    parser.add_argument(
+        "--eval-suite",
+        default="dev",
+        choices=["dev", "final"],
+        help="'dev' uses MILU v1 validation + Flores dev; 'final' uses MILU-1.5 test + Flores test + IndicIFEval-1.5 + Indic-Bias",
+    )
+    parser.add_argument("--milu-dataset", default=None, help="Override MILU dataset ID (e.g. ai4bharat/MILU or ai4bharat/MILU-1.5)")
+    parser.add_argument("--milu-split", default=None, choices=["validation", "test"], help="Override MILU split")
+    parser.add_argument("--flores-split", default=None, choices=["dev", "test"], help="Override Flores-IN split")
+    parser.add_argument("--ifeval-include-roman", action="store_true", help="Include mr_roman tasks in Indic-IFEval-1.5")
+    parser.add_argument("--run-indic-bias", action="store_true", help="Run Indic-Bias social-bias/fairness checks")
+    parser.add_argument("--skip-indic-bias", action="store_true", help="Skip Indic-Bias even when --eval-suite final is set")
+    parser.add_argument("--indic-bias-configs", default=None, help="Comma-separated Indic-Bias configs")
+    parser.add_argument("--indic-bias-limit", type=int, default=200, help="Prompt limit per Indic-Bias config")
+    parser.add_argument("--indic-bias-mode", default="neither", choices=["neither", "forced"])
+    parser.add_argument("--indic-bias-local-dir", default=None, help="Optional local directory for Indic-Bias files")
     parser.add_argument("--native-prompts", default=None, help="Path to native prompts JSONL (e.g. data/eval/native_prompts.jsonl)")
     parser.add_argument("--bpc-source", default="flores", choices=["flores", "aya"], help="Held-out text source for BPC ('flores' or 'aya')")
     parser.add_argument("--ifeval-limit", type=int, default=None)
     parser.add_argument("--bpc-limit", type=int, default=None)
     parser.add_argument("--flores-limit", type=int, default=None)
     args = parser.parse_args()
+
+    is_final = args.eval_suite == "final"
+    milu_dataset = args.milu_dataset or ("ai4bharat/MILU-1.5" if is_final else "ai4bharat/MILU")
+    milu_split = args.milu_split or ("test" if is_final else "validation")
+    flores_split = args.flores_split or ("test" if is_final else "dev")
+    run_indic_bias = (args.run_indic_bias or is_final) and not args.skip_indic_bias
+    bias_configs = (
+        [c.strip() for c in args.indic_bias_configs.split(",") if c.strip()]
+        if args.indic_bias_configs
+        else None
+    )
 
     run_full_evaluation(
         model_id=args.model,
@@ -397,6 +474,15 @@ def main():
         run_flores=not args.skip_flores,
         run_bpc=not args.skip_bpc,
         run_ifeval=not args.skip_ifeval,
+        run_indic_bias=run_indic_bias,
+        milu_dataset=milu_dataset,
+        milu_split=milu_split,
+        flores_split=flores_split,
+        ifeval_include_roman=args.ifeval_include_roman,
+        indic_bias_configs=bias_configs,
+        indic_bias_limit=args.indic_bias_limit,
+        indic_bias_mode=args.indic_bias_mode,
+        indic_bias_local_dir=args.indic_bias_local_dir,
         native_prompts=args.native_prompts,
         bpc_source=args.bpc_source,
         ifeval_limit=args.ifeval_limit,

@@ -8,6 +8,9 @@ from pathlib import Path
 from typing import List, Dict, Any, Optional
 from collections import Counter
 
+if "TRITON_CACHE_DIR" not in os.environ:
+    os.environ["TRITON_CACHE_DIR"] = "/tmp/triton"
+
 import torch
 import numpy as np
 from datasets import load_dataset
@@ -217,7 +220,7 @@ def evaluate_milu(
         for letter in CHOICE_LETTERS
     }
 
-    # Domain breakdown
+    # Domain breakdown (8 domains)
     domain_results = {}
     domains = set(r["domain"] for r in records)
     for dom in sorted(domains):
@@ -230,25 +233,47 @@ def evaluate_milu(
             "ci_95": [float(dom_ci["ci_low"] * 100.0), float(dom_ci["ci_high"] * 100.0)],
         }
 
+    # Subject breakdown (41 subjects in MILU / MILU-1.5)
+    subject_results = {}
+    subjects = set(r["subject"] for r in records)
+    for subj in sorted(subjects):
+        subj_records = [r for r in records if r["subject"] == subj]
+        subj_correct = [1.0 if r["correct"] else 0.0 for r in subj_records]
+        subj_ci = bootstrap_ci(subj_correct)
+        subject_results[subj] = {
+            "n": len(subj_records),
+            "domain": subj_records[0].get("domain", "Unknown") if subj_records else "Unknown",
+            "accuracy": float(np.mean(subj_correct) * 100.0),
+            "ci_95": [float(subj_ci["ci_low"] * 100.0), float(subj_ci["ci_high"] * 100.0)],
+        }
+
     summary = {
         "dataset": dataset_name,
         "split": split,
         "n_samples": total,
+        "n_domains": len(domain_results),
+        "n_subjects": len(subject_results),
         "accuracy": accuracy,
         "ci_95": [float(overall_ci["ci_low"] * 100.0), float(overall_ci["ci_high"] * 100.0)],
         "chance_level": 25.0,
         "mean_option_letters_prob_mass": float(np.mean(letter_masses)),
         "predicted_letter_distribution": letter_dist,
         "domain_accuracy": domain_results,
+        "subject_accuracy": subject_results,
     }
 
     return {"summary": summary, "records": records}
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Evaluate Marathi model on MILU MCQ")
+    parser = argparse.ArgumentParser(description="Evaluate Marathi model on MILU / MILU-1.5 MCQ")
     parser.add_argument("--model", default="unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit", help="Base model ID or path")
     parser.add_argument("--adapter", default=None, help="Optional LoRA adapter path")
+    parser.add_argument(
+        "--dataset",
+        default="ai4bharat/MILU",
+        help="HF dataset ID ('ai4bharat/MILU' for dev screening or 'ai4bharat/MILU-1.5' for final held-out testing)",
+    )
     parser.add_argument("--split", default="validation", choices=["validation", "test"], help="MILU split")
     parser.add_argument("--batch-size", type=int, default=4, help="Inference batch size")
     parser.add_argument("--prompt-format", default="chat", choices=["chat", "alpaca_v0", "raw", "plain"])
@@ -260,6 +285,7 @@ def main():
     results = evaluate_milu(
         model=model,
         tokenizer=tokenizer,
+        dataset_name=args.dataset,
         split=args.split,
         batch_size=args.batch_size,
         prompt_format=args.prompt_format,
@@ -267,7 +293,7 @@ def main():
 
     summary = results["summary"]
     print("\n--- MILU Evaluation Summary ---")
-    print(f"Split: {summary['split']} (n={summary['n_samples']})")
+    print(f"Dataset: {summary['dataset']} | Split: {summary['split']} (n={summary['n_samples']}, {summary['n_domains']} domains / {summary['n_subjects']} subjects)")
     print(f"Overall Accuracy: {summary['accuracy']:.2f}% (95% CI: [{summary['ci_95'][0]:.2f}%, {summary['ci_95'][1]:.2f}%])")
     print(f"Chance level: {summary['chance_level']:.1f}%")
     print(f"Letter Distribution: {summary['predicted_letter_distribution']}")
@@ -277,13 +303,14 @@ def main():
 
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    summary_path = out_dir / f"milu_{args.split}_summary.json"
-    records_path = out_dir / f"milu_{args.split}_records.json"
+    prefix = "milu_1p5" if "1.5" in args.dataset else "milu"
+    summary_path = out_dir / f"{prefix}_{args.split}_summary.json"
+    records_path = out_dir / f"{prefix}_{args.split}_records.json"
 
     with open(summary_path, "w", encoding="utf-8") as f:
-        json.dump(summary, f, indent=2)
+        json.dump(summary, f, indent=2, ensure_ascii=False)
     with open(records_path, "w", encoding="utf-8") as f:
-        json.dump(results["records"], f, indent=2)
+        json.dump(results["records"], f, indent=2, ensure_ascii=False)
 
     print(f"\nSaved summary to: {summary_path}")
     print(f"Saved records to: {records_path}")

@@ -20,11 +20,22 @@ except ImportError:
     pass
 
 
+def task_short_key(task_name: str) -> str:
+    """Maps a full IndicIFEval task name to a stable short key without collisions."""
+    is_roman = "roman" in task_name
+    if "trans" in task_name:
+        return "trans_mr_roman" if is_roman else "trans_mr"
+    if "ground" in task_name:
+        return "ground_mr_roman" if is_roman else "ground_mr"
+    return task_name
+
+
 def run_indicifeval(
     model_id: str,
     adapter_path: Optional[str] = None,
     output_dir: str = "results/ifeval",
     tasks: str = "indicifeval_ground_mr,indicifeval_trans_mr",
+    include_roman: bool = False,
     include_path: str = "IndicIFEval/lm-evaluation-harness/custom_configs",
     prequantized: bool = True,
     limit: Optional[int] = None,
@@ -32,10 +43,17 @@ def run_indicifeval(
     batch_size: int = 1,
 ) -> Dict[str, Any]:
     """
-    Executes IndicIFEval evaluation using lm-evaluation-harness.
+    Executes IndicIFEval / Indic-IFEval-1.5 evaluation using lm-evaluation-harness.
     """
     out_path = Path(output_dir)
     out_path.mkdir(parents=True, exist_ok=True)
+
+    task_list = [t.strip() for t in tasks.split(",") if t.strip()]
+    if include_roman:
+        for roman_task in ("indicifeval_ground_mr_roman", "indicifeval_trans_mr_roman"):
+            if roman_task not in task_list:
+                task_list.append(roman_task)
+    resolved_tasks = ",".join(task_list)
 
     # Build model arguments
     model_args_list = [f"pretrained={model_id}", "trust_remote_code=True"]
@@ -50,7 +68,7 @@ def run_indicifeval(
         sys.executable, "-m", "lm_eval",
         "--model", "hf",
         "--model_args", model_args,
-        "--tasks", tasks,
+        "--tasks", resolved_tasks,
         "--include_path", include_path,
         "--batch_size", str(batch_size),
         "--device", device,
@@ -116,7 +134,7 @@ def run_indicifeval(
 
     for task_name, task_metrics in results_by_task.items():
         # Short key for Appendix B schema compatibility
-        short_key = "trans_mr" if "trans" in task_name else ("ground_mr" if "ground" in task_name else task_name)
+        short_key = task_short_key(task_name)
 
         def get_metric(metric_name):
             val = task_metrics.get(f"{metric_name},none")
@@ -162,6 +180,11 @@ def main():
     parser.add_argument("--model", default="unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit")
     parser.add_argument("--adapter", default=None)
     parser.add_argument("--tasks", default="indicifeval_ground_mr,indicifeval_trans_mr")
+    parser.add_argument(
+        "--include-roman",
+        action="store_true",
+        help="Also evaluate Indic-IFEval-1.5 romanized Marathi splits (indicifeval_ground_mr_roman, indicifeval_trans_mr_roman)",
+    )
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--prequantized", action="store_true", default=True)
     parser.add_argument("--no-prequantized", action="store_false", dest="prequantized")
@@ -173,12 +196,13 @@ def main():
         adapter_path=args.adapter,
         output_dir=args.output_dir,
         tasks=args.tasks,
+        include_roman=args.include_roman,
         prequantized=args.prequantized,
         limit=args.limit,
     )
 
     print("\n--- IndicIFEval Results ---")
-    for key in ["ground_mr", "trans_mr"]:
+    for key in ["ground_mr", "trans_mr", "ground_mr_roman", "trans_mr_roman"]:
         if key in metrics:
             m = metrics[key]
             print(f"\nTask: {key}")

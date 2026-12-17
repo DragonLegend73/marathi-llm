@@ -99,19 +99,20 @@ def load_all_eval_targets(decontaminator: BenchmarkDecontaminator):
     """Loads all evaluation benchmark texts into the decontaminator."""
     from datasets import load_dataset
 
-    # 1. MILU (validation + test)
-    for split in ["validation", "test"]:
-        try:
-            ds = load_dataset("ai4bharat/MILU", "Marathi", split=split)
-            for r in ds:
-                q = r.get("question", "")
-                decontaminator.add_eval_text(q, f"milu_{split}")
-                for opt in ["option1", "option2", "option3", "option4"]:
-                    opt_val = r.get(opt, "")
-                    if opt_val:
-                        decontaminator.add_eval_text(opt_val, f"milu_{split}_opt")
-        except Exception as e:
-            print(f"Warning: could not load MILU {split} for decontamination: {e}")
+    # 1. MILU & MILU-1.5 (validation + test)
+    for ds_id, tag_prefix in [("ai4bharat/MILU", "milu"), ("ai4bharat/MILU-1.5", "milu1p5")]:
+        for split in ["validation", "test"]:
+            try:
+                ds = load_dataset(ds_id, "Marathi", split=split)
+                for r in ds:
+                    q = r.get("question", "")
+                    decontaminator.add_eval_text(q, f"{tag_prefix}_{split}")
+                    for opt in ["option1", "option2", "option3", "option4"]:
+                        opt_val = r.get(opt, "")
+                        if opt_val:
+                            decontaminator.add_eval_text(opt_val, f"{tag_prefix}_{split}_opt")
+            except Exception as e:
+                print(f"Warning: could not load {ds_id} {split} for decontamination: {e}")
 
     # 2. Flores-IN (dev + test, source and target in en_mr and mr_en)
     for direction in ["en_mr", "mr_en"]:
@@ -165,29 +166,31 @@ def load_all_eval_targets(decontaminator: BenchmarkDecontaminator):
         except Exception as e:
             print(f"Warning: could not read XQuAD {split}: {e}")
 
-    # 4. IndicIFEval (ground + trans)
+    # 4. IndicIFEval / Indic-IFEval-1.5 (ground + trans, mr + mr_roman)
     for cfg in ["indicifeval-ground", "indicifeval-trans"]:
-        parquet_rel = f"{cfg}/mr-00000-of-00001.parquet"
-        local_path = Path("IndicIFEval") / parquet_rel
-        try:
-            if local_path.exists():
-                p_path = local_path
-            else:
-                p_path = Path(
-                    hf_hub_download(
-                        repo_id="ai4bharat/IndicIFEval",
-                        filename=parquet_rel,
-                        repo_type="dataset",
+        for lang_split in ["mr", "mr_roman"]:
+            parquet_rel = f"{cfg}/{lang_split}-00000-of-00001.parquet"
+            local_path = Path("IndicIFEval") / parquet_rel
+            try:
+                if local_path.exists():
+                    p_path = local_path
+                else:
+                    p_path = Path(
+                        hf_hub_download(
+                            repo_id="ai4bharat/IndicIFEval",
+                            filename=parquet_rel,
+                            repo_type="dataset",
+                        )
                     )
-                )
-            import pandas as pd
-            df = pd.read_parquet(p_path)
-            for _, row in df.iterrows():
-                prompt = row.get("prompt", "")
-                if prompt:
-                    decontaminator.add_eval_text(prompt, f"ifeval_{cfg}")
-        except Exception as e:
-            print(f"Warning: could not read IndicIFEval {cfg}: {e}")
+                import pandas as pd
+                df = pd.read_parquet(p_path)
+                for _, row in df.iterrows():
+                    prompt = row.get("prompt", "")
+                    if prompt:
+                        decontaminator.add_eval_text(prompt, f"ifeval_{cfg}_{lang_split}")
+            except Exception as e:
+                if lang_split == "mr":
+                    print(f"Warning: could not read IndicIFEval {cfg} ({lang_split}): {e}")
 
     # 5. Held-out Aya prompts & BPC responses if existing
     native_eval_path = Path("data/eval/native_prompts.jsonl")

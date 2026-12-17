@@ -130,6 +130,60 @@ def build_overview_table(runs: Dict[str, Dict[str, Any]]) -> str:
     return "\n".join(lines)
 
 
+def build_final_suite_table(runs: Dict[str, Dict[str, Any]]) -> str:
+    """Constructs markdown summary table for final held-out runs (MILU-1.5, Indic-IFEval-1.5, Indic-Bias)."""
+    final_runs = {
+        rid: m
+        for rid, m in runs.items()
+        if "1.5" in m.get("milu_mr", {}).get("dataset", "")
+        or "indic_bias" in m
+        or "ground_mr_roman" in m.get("instruction_following", {})
+    }
+    if not final_runs:
+        return ""
+
+    headers = [
+        "Run ID",
+        "MILU Dataset",
+        "MILU Acc (%)",
+        "IFEval Ground (%)",
+        "IFEval Trans (%)",
+        "IFEval Roman Ground (%)",
+        "Indic-Bias Neutral (%)",
+        "Indic-Bias Stereotype (%)",
+    ]
+    lines = [
+        "| " + " | ".join(headers) + " |",
+        "| " + " | ".join(["---"] * len(headers)) + " |",
+    ]
+    for run_id, m in final_runs.items():
+        milu = m.get("milu_mr", {})
+        milu_ds = milu.get("dataset", "ai4bharat/MILU")
+        milu_str = format_ci(milu.get("acc"), milu.get("ci95"), fmt=".2f")
+
+        ifeval = m.get("instruction_following", {})
+        g_mr = ifeval.get("ground_mr", {}).get("prompt_level_strict_acc")
+        t_mr = ifeval.get("trans_mr", {}).get("prompt_level_strict_acc")
+        g_rom = ifeval.get("ground_mr_roman", {}).get("prompt_level_strict_acc")
+
+        ib = m.get("indic_bias", {})
+        ib_neut = ib.get("mean_bias_neutral_rate")
+        ib_stereo = ib.get("mean_stereotype_rate")
+
+        lines.append("| " + " | ".join([
+            f"`{run_id}`",
+            milu_ds,
+            milu_str,
+            f"{g_mr:.2f}%" if g_mr is not None else "—",
+            f"{t_mr:.2f}%" if t_mr is not None else "—",
+            f"{g_rom:.2f}%" if g_rom is not None else "—",
+            f"{ib_neut:.2f}%" if ib_neut is not None else "—",
+            f"{ib_stereo:.2f}%" if ib_stereo is not None else "—",
+        ]) + " |")
+
+    return "\n".join(lines)
+
+
 def run_paired_comparisons(
     runs_dir: Path,
     baseline_id: str,
@@ -146,9 +200,12 @@ def run_paired_comparisons(
         "metrics": {},
     }
 
-    # 1. MILU McNemar & Paired Difference
+    # 1. MILU McNemar & Paired Difference (validation or test records)
     milu_base_f = base_dir / "milu_validation_records.json"
     milu_target_f = target_dir / "milu_validation_records.json"
+    if not (milu_base_f.exists() and milu_target_f.exists()):
+        milu_base_f = base_dir / "milu_test_records.json"
+        milu_target_f = target_dir / "milu_test_records.json"
     if milu_base_f.exists() and milu_target_f.exists():
         with open(milu_base_f, "r", encoding="utf-8") as f:
             base_records = json.load(f)
@@ -523,6 +580,13 @@ def main():
         for sec in paired_sections:
             summary_content.append(sec)
             summary_content.append("")
+
+    final_tbl = build_final_suite_table(runs)
+    if final_tbl:
+        summary_content.append("## 3. Newer AI4Bharat Final Held-Out Suite (`MILU-1.5` / `Indic-IFEval-1.5` / `Indic-Bias`)")
+        summary_content.append("")
+        summary_content.append(final_tbl)
+        summary_content.append("")
 
     summary_md = "\n".join(summary_content)
     output_path = Path(args.output_summary)
