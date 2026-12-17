@@ -66,6 +66,10 @@ def run_full_evaluation(
     run_flores: bool = True,
     run_bpc: bool = True,
     run_ifeval: bool = True,
+    milu_dataset: str = "ai4bharat/MILU",
+    milu_split: str = "validation",
+    ifeval_tasks: str = "indicifeval_ground_mr,indicifeval_trans_mr",
+    ifeval_include_path: str = "IndicIFEval/lm-evaluation-harness/custom_configs",
     native_prompts: Optional[str] = None,
     bpc_source: str = "flores",
     ifeval_limit: Optional[int] = None,
@@ -133,9 +137,9 @@ def run_full_evaluation(
 
     all_generations = []
 
-    # 1. MILU Marathi (validation split: 810 questions)
+    # 1. MILU Marathi
     if run_milu and ("milu_mr" not in metrics or force):
-        print("\n--- [1/4] Running MILU (Marathi MCQ, validation split) ---", flush=True)
+        print(f"\n--- [1/4] Running MILU ({milu_dataset}, Marathi MCQ, {milu_split} split) ---", flush=True)
         t0 = time.time()
         milu_partial = str(run_dir / "milu_partial.jsonl")
         if force and Path(milu_partial).exists():
@@ -144,7 +148,8 @@ def run_full_evaluation(
         milu_res = evaluate_milu(
             model=model,
             tokenizer=tokenizer,
-            split="validation",
+            dataset_name=milu_dataset,
+            split=milu_split,
             batch_size=batch_size,
             prompt_format=prompt_format,
             checkpoint_path=milu_partial,
@@ -152,6 +157,7 @@ def run_full_evaluation(
         )
         s = milu_res["summary"]
         metrics["milu_mr"] = {
+            "dataset": s.get("dataset", milu_dataset),
             "split": s["split"],
             "acc": s["accuracy"],
             "ci95": s["ci_95"],
@@ -162,7 +168,7 @@ def run_full_evaluation(
             "n": s["n_samples"],
             "shots": 0,
         }
-        with open(run_dir / "milu_validation_records.json", "w", encoding="utf-8") as f:
+        with open(run_dir / f"milu_{milu_split}_records.json", "w", encoding="utf-8") as f:
             json.dump(milu_res["records"], f, indent=2, ensure_ascii=False)
         save_metrics_checkpoint(metrics, metrics_path)
         print(f"[MILU Completed in {time.time() - t0:.1f}s] Accuracy: {s['accuracy']:.2f}% (95% CI: [{s['ci_95'][0]:.2f}%, {s['ci_95'][1]:.2f}%])", flush=True)
@@ -341,6 +347,8 @@ def run_full_evaluation(
                 model_id=model_id,
                 adapter_path=adapter_path,
                 output_dir=str(ifeval_out),
+                tasks=ifeval_tasks,
+                include_path=ifeval_include_path,
                 prequantized=is_preq,
                 limit=ifeval_limit,
                 device=device,
@@ -376,6 +384,10 @@ def main():
     parser.add_argument("--skip-flores", action="store_true")
     parser.add_argument("--skip-bpc", action="store_true")
     parser.add_argument("--skip-ifeval", action="store_true")
+    parser.add_argument("--milu-dataset", default="ai4bharat/MILU", help="MILU HF dataset ID (e.g. ai4bharat/MILU or ai4bharat/MILU-1.5)")
+    parser.add_argument("--milu-split", default="validation", choices=["validation", "test"], help="MILU split")
+    parser.add_argument("--ifeval-tasks", default="indicifeval_ground_mr,indicifeval_trans_mr", help="Comma-separated lm-eval tasks for IndicIFEval")
+    parser.add_argument("--ifeval-include-path", default="IndicIFEval/lm-evaluation-harness/custom_configs", help="Path to custom lm-eval task configs")
     parser.add_argument("--native-prompts", default=None, help="Path to native prompts JSONL (e.g. data/eval/native_prompts.jsonl)")
     parser.add_argument("--bpc-source", default="flores", choices=["flores", "aya"], help="Held-out text source for BPC ('flores' or 'aya')")
     parser.add_argument("--ifeval-limit", type=int, default=None)
@@ -397,6 +409,10 @@ def main():
         run_flores=not args.skip_flores,
         run_bpc=not args.skip_bpc,
         run_ifeval=not args.skip_ifeval,
+        milu_dataset=args.milu_dataset,
+        milu_split=args.milu_split,
+        ifeval_tasks=args.ifeval_tasks,
+        ifeval_include_path=args.ifeval_include_path,
         native_prompts=args.native_prompts,
         bpc_source=args.bpc_source,
         ifeval_limit=args.ifeval_limit,

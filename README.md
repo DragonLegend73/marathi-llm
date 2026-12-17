@@ -12,7 +12,7 @@ Marathi is spoken by 83M+ people but remains under-represented in open-weights L
 - [x] **Sequence-Length Study**: Determined `max_seq_len = 768` fits comfortably in 4 GB VRAM without truncating long examples.
 - [x] **Dataset Screening (`Stage B`)**: Compared 4 Marathi datasets (`S0`–`S3`) and a 50/50 mix on `Qwen2.5-1.5B-Instruct`.
 - [ ] **Model Screening (`Stage A`)**: Compare `Qwen3-1.7B`, `Gemma-3-1B-it`, `Llama-3.2-1B-Instruct`, and `Sarvam-1` against the `Qwen2.5-1.5B-Instruct` control (`configs/models/`, `scripts/run_stage_a.py`).
-- [ ] **Final Training & Export**: Full-scale run, held-out test eval (`IndicIFEval` / `XQuAD-IN`), and GGUF export.
+- [ ] **Final Training & Export**: Full-scale run, held-out test eval (`IndicIFEval` / `Indic-IFEval-1.5`, `MILU-1.5`, `XQuAD-IN`), and GGUF export.
 
 ---
 
@@ -85,6 +85,10 @@ Tokenizers with better Devanagari support fit far more Marathi text into `max_se
 | `Gemma-3-1B-it` | — | `100.0%` / `90.5%` / `98.8%` / `97.6%` | Planned |
 | `Llama-3.2-1B-Instruct` | — | `99.0%` / `72.0%` / `67.6%` / `90.5%` | Planned |
 | `Sarvam-1` | **1.77** | `100.0%` / `91.2%` / `99.6%` / `98.0%` | Planned |
+
+### Potential Benchmark & Tokenizer Upgrades
+- **Newer AI4Bharat Eval Suites**: For final held-out testing, `Indic-LLM-Eval-Suite` offers updated, human-validated replacements for our current benchmarks—specifically **`MILU-1.5`** (`ai4bharat/MILU-1.5`, 8 domains / 41 subjects) and **`Indic-IFEval-1.5`**, along with **`Indic-Bias`** for social-bias/fairness checks.
+- **Tokenizer & Script Follow-ups**: **`VocabAdaptation`** and **`RomanSetu`** are relevant future directions for reducing `Qwen2.5-1.5B`'s high Marathi token fertility (`6.60` tokens/word) and supporting Romanized Marathi inputs.
 
 ---
 

@@ -60,6 +60,13 @@ def get_choice_token_ids(tokenizer) -> Dict[str, List[int]]:
     return token_ids
 
 
+def load_milu_dataset(dataset_name: str, split: str, language: str = "Marathi"):
+    """Loads MILU or MILU-1.5 Marathi split using the dataset's expected HF layout."""
+    if dataset_name.rstrip("/").endswith("MILU-1.5"):
+        return load_dataset(dataset_name, data_dir=language, split=split)
+    return load_dataset(dataset_name, language, split=split)
+
+
 def evaluate_milu(
     model,
     tokenizer,
@@ -72,7 +79,7 @@ def evaluate_milu(
 ) -> Dict[str, Any]:
     """Evaluates a model on MILU Marathi split using next-token logits over A-D."""
     print(f"Loading {dataset_name} (Marathi, split={split})...")
-    ds = load_dataset(dataset_name, "Marathi", split=split)
+    ds = load_milu_dataset(dataset_name, split=split)
     print(f"Total questions in {split}: {len(ds)}")
 
     tokenizer.padding_side = "left"
@@ -249,6 +256,7 @@ def main():
     parser = argparse.ArgumentParser(description="Evaluate Marathi model on MILU MCQ")
     parser.add_argument("--model", default="unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit", help="Base model ID or path")
     parser.add_argument("--adapter", default=None, help="Optional LoRA adapter path")
+    parser.add_argument("--dataset", default="ai4bharat/MILU", help="MILU Hugging Face dataset ID (e.g. ai4bharat/MILU or ai4bharat/MILU-1.5)")
     parser.add_argument("--split", default="validation", choices=["validation", "test"], help="MILU split")
     parser.add_argument("--batch-size", type=int, default=4, help="Inference batch size")
     parser.add_argument("--prompt-format", default="chat", choices=["chat", "alpaca_v0", "raw", "plain"])
@@ -260,6 +268,7 @@ def main():
     results = evaluate_milu(
         model=model,
         tokenizer=tokenizer,
+        dataset_name=args.dataset,
         split=args.split,
         batch_size=args.batch_size,
         prompt_format=args.prompt_format,
