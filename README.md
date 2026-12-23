@@ -21,7 +21,7 @@ Marathi is spoken by 83M+ people but remains under-represented in open-weights L
 | Term | Meaning |
 |---|---|
 | **`S0`–`S3`** | The 4 cleaned Marathi instruction datasets: `S0` (Alpaca-mr), `S1` (IndicAlign), `S2` (SandLogic), `S3` (Aya-mr). |
-| **`v0`** | Initial pilot QLoRA adapter (`DragonLegend/marathi-qwen2.5-lora`) trained before the 768-token rebuild. |
+| **`v0`** | Initial pilot QLoRA adapter ([`DragonLegend/marathi-qwen2.5-lora`](https://huggingface.co/DragonLegend/marathi-qwen2.5-lora)) trained before the 768-token rebuild. |
 | **MILU-Marathi** | Multiple-choice (A/B/C/D) Marathi reasoning benchmark (higher % is better). |
 | **Flores-IN (`chrF++`)** | English↔Marathi translation quality score (higher is better). |
 | **BPC** | Bits Per Character on held-out Marathi text (lower is better). |
@@ -33,16 +33,16 @@ Marathi is spoken by 83M+ people but remains under-represented in open-weights L
 
 ## 1. Pilot Results: Base Model vs. `v0` Adapter
 
-Comparing `Qwen2.5-1.5B-Instruct` (Base) against the pilot LoRA adapter (`DragonLegend/marathi-qwen2.5-lora`), taking each model's best prompt format (`chat` vs. `alpaca_v0`):
+Comparing `Qwen2.5-1.5B-Instruct` (Base) against the pilot LoRA adapter ([`DragonLegend/marathi-qwen2.5-lora`](https://huggingface.co/DragonLegend/marathi-qwen2.5-lora)) using matched prompt formats (`alpaca_v0` and `chat`, exact figures in [`results/summary.md`](results/summary.md)):
 
-| Metric | Base (best format) | Pilot `v0` (best format) | Change |
-|---|---:|---:|---:|
-| **MILU-Marathi val acc (%)** | 27.16 *(chat)* | **35.06** *(alpaca)* | **+7.90 pp** |
-| **Flores en→mr chrF++** | 10.59 *(alpaca)* | **14.44** *(alpaca)* | **+3.85** |
-| **Flores mr→en chrF++** | 25.47 *(chat)* | **29.69** *(chat)* | **+4.22** |
-| **Held-out Marathi BPC** *(lower is better)* | 2.858 | **2.194** | **−0.664** |
+| Metric | Base (`alpaca_v0`) | Pilot `v0` (`alpaca_v0`) | Δ (`alpaca_v0`) | Base (`chat`) | Pilot `v0` (`chat`) | Δ (`chat`) |
+|---|---:|---:|---:|---:|---:|---:|
+| **MILU-Marathi val acc (%)** | 26.54 | **35.06** | **+8.52 pp** | 27.16 | **33.33** | **+6.17 pp** |
+| **Flores en→mr chrF++** | 10.59 | **14.44** | **+3.85** | 9.45 | **14.39** | **+4.94** |
+| **Flores mr→en chrF++** | 12.48 | **29.33** | **+16.84** | 25.47 | **29.69** | **+4.22** |
+| **Held-out Marathi BPC** *(lower is better)* | 2.8584 | **2.1942** | **−0.6642** | 2.8584 | **2.1942** | **−0.6642** |
 
-- **Output quality**: Devanagari script purity jumped from `91.9%`–`93.8%` to **`100.0%`**, 4-gram repetition dropped from `55.7%`–`64.8%` to **`27.5%`–`29.9%`**, and clean EOS stopping rose from `0%`–`36.6%` to **`67.7%`–`69.2%`**.
+- **Output quality**: Devanagari script purity jumped from `91.86%`–`93.83%` to **`100.00%`**, and clean EOS stopping rose from `0.00%` (`alpaca_v0`) / `36.61%` (`chat`) to **`67.70%` / `69.21%`**.
 - **Data Audit**: An initial leakage audit found 4 of 10 legacy test prompts overlapped with training data; the pipeline was rebuilt (`pipeline_version: 2.2`) with fixed Devanagari word tokenization ([`src/marathi_llm/data/text.py`](src/marathi_llm/data/text.py)) and widened decontamination checks. *(Details in [`docs/legacy/leakage_audit.md`](docs/legacy/leakage_audit.md).)*
 
 ---
@@ -126,7 +126,7 @@ source .venv/bin/activate        # or .venv/bin/activate.fish for fish
 marathi-llm/
 ├── configs/        # Model, data, and training YAML configs
 ├── data/           # Cleaned 768-token datasets (S0–S3), splits, and eval benchmarks
-├── docs/           # EVAL.md, DATA_CARD.md, and legacy leakage audit notes
+├── docs/           # EVAL.md, DATA_CARD.md, and legacy/ Phase 1 audit reports
 ├── results/        # Benchmark summaries, figures, tables, and hardware profile
 ├── scripts/        # Audit, profiling, and screening scripts
 ├── src/marathi_llm/# Core package (data/, eval/, train.py, generate.py)
