@@ -11,8 +11,10 @@ Marathi is spoken by 83M+ people but remains under-represented in open-weights L
 - [x] **Pilot (`v0`) & Eval Harness**: Built reproducible benchmarks (`MILU-Marathi`, `Flores-IN`, `BPC`, script purity) and audited/fixed data leakage in the initial `v0` adapter.
 - [x] **Sequence-Length Study**: Determined `max_seq_len = 768` fits comfortably in 4 GB VRAM without truncating long examples.
 - [x] **Dataset Screening (`Stage B`)**: Compared 4 Marathi datasets (`S0`–`S3`) and a 50/50 mix on `Qwen2.5-1.5B-Instruct`.
-- [ ] **Model Screening (`Stage A`)**: Compare `Qwen3-1.7B`, `Gemma-3-1B-it`, `Llama-3.2-1B-Instruct`, and `Sarvam-1` against the `Qwen2.5-1.5B-Instruct` control (`configs/models/`, `scripts/run_stage_a.py`).
-- [ ] **Final Training & Export**: Full-scale run, held-out test eval (`IndicIFEval` / `Indic-IFEval-1.5`, `MILU-1.5`, `XQuAD-IN`), and GGUF export.
+- [ ] **Model Screening (`Stage A`)**: Compare `Sarvam-1`, `Gemma-3-1B-it`, `Llama-3.2-1B-Instruct`, and `Qwen3-1.7B` against the `Qwen2.5-1.5B-Instruct` control (`configs/models/`, `scripts/run_stage_a.py`), including tokenizer fertility (`1.77` vs. `6.60` tokens/Marathi word for `Sarvam-1` vs. `Qwen2.5-1.5B-Instruct`).
+- [ ] **Final Training & Held-Out Eval**: Full-scale training on the winning model/dataset mix and final held-out test evaluation (`IndicIFEval` / `Indic-IFEval-1.5`, `MILU-1.5`, `XQuAD-IN`).
+- [ ] **GGUF Export & Quantization Benchmark**: Export the winning model to GGUF (`Q4_K_M`, `Q8_0`, `FP16`) via `export_gguf.py` and benchmark accuracy drop vs. latency (`tok/s`) vs. VRAM/RAM on CPU and 4 GB GPU.
+- [ ] **Deployment & CI**: Ship a quantized demo via Docker + FastAPI + GitHub Actions CI, plus a live Hugging Face Space.
 
 ---
 
