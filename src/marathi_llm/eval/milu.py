@@ -63,6 +63,11 @@ def get_choice_token_ids(tokenizer) -> Dict[str, List[int]]:
     return token_ids
 
 
+def load_milu_dataset(dataset_name: str, split: str, language: str = "Marathi"):
+    """Loads MILU or MILU-1.5 Marathi split using the dataset's config layout."""
+    return load_dataset(dataset_name, language, split=split)
+
+
 def evaluate_milu(
     model,
     tokenizer,
@@ -75,7 +80,7 @@ def evaluate_milu(
 ) -> Dict[str, Any]:
     """Evaluates a model on MILU Marathi split using next-token logits over A-D."""
     print(f"Loading {dataset_name} (Marathi, split={split})...")
-    ds = load_dataset(dataset_name, "Marathi", split=split)
+    ds = load_milu_dataset(dataset_name, split=split)
     print(f"Total questions in {split}: {len(ds)}")
 
     tokenizer.padding_side = "left"
