@@ -93,8 +93,8 @@ def test_write_loss_csv(tmp_path: Path):
 
 
 def test_infer_eval_data_path(tmp_path: Path):
-    train_p = tmp_path / "s0_alpaca_12k.jsonl"
-    dev_p = tmp_path / "s0_alpaca_dev500.jsonl"
+    train_p = tmp_path / "alpaca_mr_12k.jsonl"
+    dev_p = tmp_path / "alpaca_mr_dev500.jsonl"
     train_p.write_text("{}\n")
     assert infer_eval_data_path(str(train_p)) is None
     dev_p.write_text("{}\n")

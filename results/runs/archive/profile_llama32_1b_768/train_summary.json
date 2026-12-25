@@ -1,0 +1,29 @@
+{
+  "run_id": "profile_llama32_1b_768",
+  "git_commit": "46692498ded72daa0596c7ad7587ee944152a876",
+  "model": "unsloth/Llama-3.2-1B-Instruct-bnb-4bit",
+  "quant": "prequantized-bnb-4bit",
+  "data": "alpaca_mr_12k",
+  "max_seq_len": 768,
+  "seed": 0,
+  "profile_only": true,
+  "train": {
+    "steps": 100,
+    "elapsed_s": 195.9,
+    "final_train_loss": 1.63739,
+    "final_dev_loss": null,
+    "pct_examples_kept": 100.0,
+    "mean_tokens_kept": 210.98,
+    "per_device_batch": 2,
+    "grad_accum": 4,
+    "peak_vram_gb": 1.239,
+    "peak_vram_reserved_gb": 1.291,
+    "gpu_temp_c": 58.12,
+    "steps_per_s": 0.5105,
+    "samples_per_s": 4.0838,
+    "tokens_per_s": 861.6,
+    "full_1epoch_steps": 1500,
+    "full_1epoch_eta_min": 49.0,
+    "response_only_loss": true
+  }
+}

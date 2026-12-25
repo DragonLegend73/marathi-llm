@@ -2,7 +2,7 @@
 chat.py — Interactive terminal chat with fine-tuned Marathi models
 ----------------------------------------------------------------------
 Usage:
-    python scripts/chat.py --model unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit --adapter results/runs/A_qwen25_1p5b_768/adapter
+    python scripts/chat.py --model unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit --adapter results/runs/qwen25_1p5b_alpaca_768/adapter
 """
 
 import argparse

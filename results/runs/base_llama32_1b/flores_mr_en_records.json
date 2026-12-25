@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "flores_mr_en_dev_0",
+    "source": "जगात 5,000 हून अधिक विविध भाषा आहेत, ज्यामध्ये वीस पेक्षा जास्त भाषा 50 दशलक्ष किंवा अधिक भाषिक बोलतात.",
+    "target": "The world has over 5,000 different languages, including more than twenty with 50 million or more speakers.",
+    "output": "Marathi: There are 5,000 more diverse languages in the world, with 250 more languages speaking more than 50,000 people.",
+    "generation": "Marathi: There are 5,000 more diverse languages in the world, with 250 more languages speaking more than 50,000 people.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 36.45928370844491
+  },
+  {
+    "id": "flores_mr_en_dev_1",
+    "source": "माजी यू.एस. सभापती न्यूट गिंगरिच 32 टक्क्यांसह दुसर्‍या स्थानावर आले.",
+    "target": "Former U.S. Speaker of the House Newt Gingrich came in second with 32 percent.",
+    "output": "Marathi: माजी यू.एस. सभापती न्यूट गिंगरिच 32 टक्क्यांसह दुसर्‍या स्थानावर आले.\n\nEnglish: The U.S. Representative Nutmeg Gingerich 32 votes with another place.",
+    "generation": "Marathi: माजी यू.एस. सभापती न्यूट गिंगरिच 32 टक्क्यांसह दुसर्‍या स्थानावर आले.\n\nEnglish: The U.S. Representative Nutmeg Gingerich 32 votes with another place.",
+    "finish_reason": "eos",
+    "n_new_tokens": 62,
+    "chrf_pp": 18.618977365714056
+  },
+  {
+    "id": "flores_mr_en_dev_2",
+    "source": "त्यानंतर उपलब्ध यजमानांची यादी छापलेल्या स्वरुपात आणि/किंवा ऑनलाइन, कधीकधी इतर प्रवाशांच्या संदर्भांसह आणि परीक्षणांसह पुरवली जाते.",
+    "target": "A listing of available hosts is then provided either in print and/or online, sometimes with references and reviews by other travelers.",
+    "output": "Marathi: After the availability of the jail inmates' register, or sometimes in conjunction with other immigrants and the examination, the process is repeated.",
+    "generation": "Marathi: After the availability of the jail inmates' register, or sometimes in conjunction with other immigrants and the examination, the process is repeated.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 28.23134341268274
+  },
+  {
+    "id": "flores_mr_en_dev_3",
+    "source": "अॅड  इतर समूहाशी असणाऱ्या संबधावर परिणाम करते कारण इतर मुलांना कळत नाही की ते तसे का वागले आणि त्यांनी ते तशा प्रकारे स्पेल का केले किंवा त्यांची परिपक्वता पटली ही वेगळी आहे.",
+    "target": "ADD affects relationships with other peers because other children can not understand why they act the way that they do or why they spell they way they do or that their maturity level is different.",
+    "output": "Marathi: Ad and other groups with whom they are associated, produce results because other girls are not aware of it, and they have tried to spell it in the same way as they are not aware of it.",
+    "generation": "Marathi: Ad and other groups with whom they are associated, produce results because other girls are not aware of it, and they have tried to spell it in the same way as they are not aware of it.",
+    "finish_reason": "eos",
+    "n_new_tokens": 43,
+    "chrf_pp": 26.863034182386592
+  },
+  {
+    "id": "flores_mr_en_dev_4",
+    "source": "प्रवासादरम्यान स्वयंसेवक म्हणून काम करणे हा बदल घडवून आणण्याचा उत्तम मार्ग असू शकतो मात्र ते म्हणजे फक्त देणे नव्हे.",
+    "target": "Volunteering while travelling is a great way to make a difference but it's not just about giving.",
+    "output": "Marathi: \"Self-sufficient travel is the best way to implement this change, but it is not just about giving, but about doing.\"",
+    "generation": "Marathi: \"Self-sufficient travel is the best way to implement this change, but it is not just about giving, but about doing.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 38.707789958072205
+  },
+  {
+    "id": "flores_mr_en_dev_5",
+    "source": "क्रोएशियाची राजधानी झगरेबमध्ये जन्मलेल्या बॉबेकने पार्टीझन बेलग्रेडसाठी खेळताना प्रसिद्धी मिळवली.",
+    "target": "Born in the Croatian capital, Zagreb, Bobek gained fame while playing for Partizan Belgrade.",
+    "output": "Marathi: The capital of Croatia, Zagreb, was born to Bobek, a popular party game, and gained fame through his participation in the party game grade.",
+    "generation": "Marathi: The capital of Croatia, Zagreb, was born to Bobek, a popular party game, and gained fame through his participation in the party game grade.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 41.58238900961373
+  },
+  {
+    "id": "flores_mr_en_dev_6",
+    "source": "मात्र, निराकरण करण्यासाठी ही एक अतिशय कठीण समस्या आहे आणि आपण उपयुक्त फ्युजन रिअॅक्टर बांधलेले पाहण्यापूर्वी अनेक वर्षे जातील.",
+    "target": "This, however, is a very hard problem to solve and will take many years before we see useful fusion reactors built.",
+    "output": "Marathi: \nMātrā, niraakaran karne ke liye hii ek atishay kathinā sāmādhya āhī hai, aur aap hamein anek varshon pahile anek varshon jate hain.\nEnglish: \nMātrā, the difficulty of building a suitable Fyuan recorder is so great that many years ago, you have to go through many years of building an Fyuan recorder.",
+    "generation": "Marathi: \nMātrā, niraakaran karne ke liye hii ek atishay kathinā sāmādhya āhī hai, aur aap hamein anek varshon pahile anek varshon jate hain.\nEnglish: \nMātrā, the difficulty of building a suitable Fyuan recorder is so great that many years ago, you have to go through many years of building an Fyuan recorder.",
+    "finish_reason": "eos",
+    "n_new_tokens": 105,
+    "chrf_pp": 19.943154277967203
+  },
+  {
+    "id": "flores_mr_en_dev_7",
+    "source": "पोलिसांनी सांगितलं की लो पिकोलो वरचढ होता कारण तो प्रोवेनझानोचा पालेर्मोमधला उजवा हात होता आणि त्याच्या व्यापक अनुभवामुळे त्याला ज्येष्ठांच्या वृद्ध पिढीचा आदर जिंकता आला कारण त्यांनी आपले ताकदीचे नेटवर्क बळकट करताना शक्य तितके कमी प्रसिद्धीत राहण्याचे प्रोवेनझानोचे धोरण पुढे चालवले होते.",
+    "target": "Police said Lo Piccolo had the upper hand because he had been Provenzano's right-hand man in Palermo and his greater experience won him the respect of the older generation of bosses as they pursued Provenzano's policy of keeping as low as possible while strengthening their power network.",
+    "output": "Marathi: The police have said that the Lo Piccolo is falling because it is a Provenzano dialect and it has a wide range of experience, so that it is not liked by the elderly people of Provenzano, because they have decided to follow the Provenzano tradition.",
+    "generation": "Marathi: The police have said that the Lo Piccolo is falling because it is a Provenzano dialect and it has a wide range of experience, so that it is not liked by the elderly people of Provenzano, because they have decided to follow the Provenzano tradition.",
+    "finish_reason": "eos",
+    "n_new_tokens": 58,
+    "chrf_pp": 27.814531393449148
+  },
+  {
+    "id": "flores_mr_en_dev_8",
+    "source": "19 व्या शतकापासूनच प्रवासी  कंपन्या अस्तित्वात आहेत. एक प्रवास एजंट हा अशा प्रवाशांसाठी उत्तम पर्याय असतो जेव्हा एखादा प्रवास प्रवाशाच्या निसर्ग, संस्कृती, भाषा किंवा कमी उत्पन्न देश यांच्या विषयीच्या मागील अनुभवाच्या पार असतो.",
+    "target": "Travel agencies have been around since the 19th century. A travel agent is usually a good option for a journey which extends beyond a traveller's previous experience of nature, culture, language or low-income countries.",
+    "output": "Marathi: 19th century onwards, travel companies are in existence. A travel agent is the best option for those who are traveling for the purpose of acquiring natural, cultural, language or any other kind of information from the previous experience of the traveler.",
+    "generation": "Marathi: 19th century onwards, travel companies are in existence. A travel agent is the best option for those who are traveling for the purpose of acquiring natural, cultural, language or any other kind of information from the previous experience of the traveler.",
+    "finish_reason": "eos",
+    "n_new_tokens": 51,
+    "chrf_pp": 43.56184078054678
+  },
+  {
+    "id": "flores_mr_en_dev_9",
+    "source": "उन्हाळ्यात, विशेषतः, तुम्ही वर्षावनातून पदयात्रा करण्याचे ठरवले तर डासांपासून सुरक्षित राहण्याची गरज आहे.",
+    "target": "In summer, especially, you'll need to watch out for mosquitoes if you decide to hike through the rainforest.",
+    "output": "Marathi: During the monsoon season, especially, you must protect the forest from the deer, and the need for safety is paramount.",
+    "generation": "Marathi: During the monsoon season, especially, you must protect the forest from the deer, and the need for safety is paramount.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 30.586860403455766
+  },
+  {
+    "id": "flores_mr_en_dev_10",
+    "source": "हा अतिशय सामान्य उपक्रम असला तरीही डिस्नेद्वारे यावर प्रतिबंधित आहे: तिकिटे हस्तांतरणीय नाहीत.",
+    "target": "While this is a very common activity, it is prohibited by Disney: the tickets are non-transferable.",
+    "output": "Marathi: \"हा अतिशय सामान्य उपक्रम असला तरीही डिस्नेद्वारे यावर प्रतिबंधित आहे: तिकिटे हस्तांतरणीय नाहीत.\"",
+    "generation": "Marathi: \"हा अतिशय सामान्य उपक्रम असला तरीही डिस्नेद्वारे यावर प्रतिबंधित आहे: तिकिटे हस्तांतरणीय नाहीत.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 56,
+    "chrf_pp": 2.575381856984422
+  },
+  {
+    "id": "flores_mr_en_dev_11",
+    "source": "कोपनहेगन येथे ऑक्टोबरमध्ये होणाऱ्या बैठकीत संपूर्ण आयओसीद्वारे मतदानास अद्याप मान्यता देणे आवश्यक आहे.",
+    "target": "The vote must still be ratified by the full IOC at it's October meeting in Copenhagen.",
+    "output": "Marathi: कोपनहेगन येथे ऑक्टोबरमध्ये होणाऱ्या बैठकीत संपूर्ण आयओसीद्वारे मतदानास अद्याप मान्यता देणे आवश्यक आहे.\nEnglish: The following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi",
+    "generation": "Marathi: कोपनहेगन येथे ऑक्टोबरमध्ये होणाऱ्या बैठकीत संपूर्ण आयओसीद्वारे मतदानास अद्याप मान्यता देणे आवश्यक आहे.\nEnglish: The following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi text translates to English as: \nThe following Marathi",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 4.572380702184897
+  },
+  {
+    "id": "flores_mr_en_dev_12",
+    "source": "एका दिवसाच्या हायकिंगमध्ये एका मैलापेक्षा कमी ते एका दिवसात कापता येईल इतक्या अंतराचा समावेश असतो.",
+    "target": "Day hiking involves distances of less than a mile up to longer distances that can be covered in a single day.",
+    "output": "Marathi: एका दिवसाच्या हायकिंगमध्ये एका मैलापेक्षा कमी ते एका दिवसात कापता येईल इतक्या अंतराचा समावेश असतो.",
+    "generation": "Marathi: एका दिवसाच्या हायकिंगमध्ये एका मैलापेक्षा कमी ते एका दिवसात कापता येईल इतक्या अंतराचा समावेश असतो.",
+    "finish_reason": "eos",
+    "n_new_tokens": 58,
+    "chrf_pp": 1.9929917454560409
+  },
+  {
+    "id": "flores_mr_en_dev_13",
+    "source": "जर लॅपटॉप किंवा टॅब्लेटसह प्रवास करीत असल्यास एक प्रत मेमरी किंवा डिस्कमध्ये (जी इंटरनेटशिवाय उपलब्ध होईल) स्टोअर करा.",
+    "target": "If traveling with a laptop or tablet, store a copy in its memory or disc (accessible without the internet).",
+    "output": "Marathi: जर लॅपटॉप किंवा टॅब्लेटसह प्रवास करीत असल्यास एक प्रत मेमरी किंवा डिस्कमध्ये (जी इंटरनेटशिवाय उपलब्ध होईल) स्टोअर करा.",
+    "generation": "Marathi: जर लॅपटॉप किंवा टॅब्लेटसह प्रवास करीत असल्यास एक प्रत मेमरी किंवा डिस्कमध्ये (जी इंटरनेटशिवाय उपलब्ध होईल) स्टोअर करा.",
+    "finish_reason": "eos",
+    "n_new_tokens": 72,
+    "chrf_pp": 2.6103276350422413
+  },
+  {
+    "id": "flores_mr_en_dev_14",
+    "source": "कदाचित एक दिवस, आपली नातवंडे त्यांच्या प्राचीन पूर्वजांबद्दल विचार करून एखाद्या एलियन सारख्या परक्या जगाच्या सोबत उभी राहतील?",
+    "target": "Maybe one day, your great grandchildren will be standing atop an alien world wondering about their ancient ancestors?",
+    "output": "Marathi: कदाचित एक दिवस, आपली नातवंडे त्यांच्या प्राचीन पूर्वजांबद्दल विचार करून एखाद्या एलियन सारख्या परक्या जगाच्या सोबत उभी राहतील?\n\nEnglish translation: It is not a day, but a lifetime, you will think about the ancient ancestors of the aliens who will be present in the world with them?\n\nExplanation: The text is asking whether it is possible for humans to be present in the world with aliens, who are described as \"एखाद्या एलियन\" (aliens) in Marathi.",
+    "generation": "Marathi: कदाचित एक दिवस, आपली नातवंडे त्यांच्या प्राचीन पूर्वजांबद्दल विचार करून एखाद्या एलियन सारख्या परक्या जगाच्या सोबत उभी राहतील?\n\nEnglish translation: It is not a day, but a lifetime, you will think about the ancient ancestors of the aliens who will be present in the world with them?\n\nExplanation: The text is asking whether it is possible for humans to be present in the world with aliens, who are described as \"एखाद्या एलियन\" (aliens) in Marathi.",
+    "finish_reason": "eos",
+    "n_new_tokens": 148,
+    "chrf_pp": 26.800950530893015
+  },
+  {
+    "id": "flores_mr_en_dev_15",
+    "source": "हंगी भोजन हे जमिनीमधील एका गरम खड्ड्यात शिजवले जाते.",
+    "target": "A Hangi Meal is cooked in a hot pit in the ground.",
+    "output": "Marathi: \"Hangi food is cooked in a hot well in the ground.\"",
+    "generation": "Marathi: \"Hangi food is cooked in a hot well in the ground.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 60.08647408453829
+  },
+  {
+    "id": "flores_mr_en_dev_16",
+    "source": "इनलँड अंटार्क्टिका हे एक निर्जन पठार आहे जे 2-3 km बर्फाने आच्छादित आहे.",
+    "target": "Inland Antarctica is a desolate plateau covered by 2-3 km of ice.",
+    "output": "Marathi: Inland Antarctica is a barren plain that is covered with snow and ice, measuring 2-3 km.",
+    "generation": "Marathi: Inland Antarctica is a barren plain that is covered with snow and ice, measuring 2-3 km.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 48.06807790820797
+  },
+  {
+    "id": "flores_mr_en_dev_17",
+    "source": "देशाच्या स्वातंत्र्याच्या सुरुवातीच्या काळात, सिंगापूरच्या बोटॅनिक गार्डनच्या तज्ज्ञांनी बेटाला उष्णकटिबंधीय गार्डन सिटीमध्ये रूपांतरित करण्यात मदत केली.",
+    "target": "Early in the nation's independence, Singapore Botanic Gardens' expertise helped to transform the island into a tropical Garden City.",
+    "output": "English translation of the Marathi text:\nIn the early days of India's independence, the Botanical Garden in Singapore's Botanic Garden was modified by the experts of the Botanical Garden to create the Singapore Botanical Garden City.",
+    "generation": "English translation of the Marathi text:\nIn the early days of India's independence, the Botanical Garden in Singapore's Botanic Garden was modified by the experts of the Botanical Garden to create the Singapore Botanical Garden City.",
+    "finish_reason": "eos",
+    "n_new_tokens": 46,
+    "chrf_pp": 45.44263947276263
+  },
+  {
+    "id": "flores_mr_en_dev_18",
+    "source": "प्रोवेन्झानो न या बॉस ना लगाम घातला होता जेव्हा त्याने रीना ने राज्या बरोबर चालू केलेले युद्ध ह्यामध्ये माफिया धर्मयोद्धा  जीवोवानी फाल्कन आणि पावलो बोर्सेलीनो यांच्या आयुष्याचा 1992 मध्ये  बळी घेतला.",
+    "target": "These bosses had been reined in by Provenzano when he put an end to the Riina-driven war against the state that claimed the lives of Mafia crusaders Giovanni Falcone and Paolo Borsellino in 1992.\"",
+    "output": "Marathi: Provenzano was killed by mafia warriors, Jivanvi Falchon and Pavel Borzello in the 1992 war when he was captured.",
+    "generation": "Marathi: Provenzano was killed by mafia warriors, Jivanvi Falchon and Pavel Borzello in the 1992 war when he was captured.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 21.73300861567538
+  },
+  {
+    "id": "flores_mr_en_dev_19",
+    "source": "व्हिक्टोरिया फॉल हे झिम्बाब्वेच्या पश्चिम भागातील शहर आहे, ते लिव्हिंगस्टोन, झाम्बिया आणि बोट्स्वानाजवळ सीमेवर वसलेले आहे.",
+    "target": "Victoria Falls is a town in the western portion of Zimbabwe, across the border from Livingstone, Zambia, and near Botswana.",
+    "output": "Marathi: Victoria Falls is a city located in the western part of Zimbabwe, it is situated near the Livingstone, Zambia and Botswana borders.",
+    "generation": "Marathi: Victoria Falls is a city located in the western part of Zimbabwe, it is situated near the Livingstone, Zambia and Botswana borders.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 59.86206350865738
+  },
+  {
+    "id": "flores_mr_en_dev_20",
+    "source": "टिप्पणी, टेलिव्हिजनवर लाइव्ह, पहिल्यांदाच इराणच्या ज्येष्ठ स्त्रोतांनी मान्य केले आहे की मंजुरीचा परिणाम होत आहे.",
+    "target": "The comments, live on television, were the first time that senior Iranian sources have admitted that the sanctions are having any effect.",
+    "output": "Translation: \nA statement by Tippani, a senior woman from Iran, has been accepted on television, saying that the result of the Mijan is good.",
+    "generation": "Translation: \nA statement by Tippani, a senior woman from Iran, has been accepted on television, saying that the result of the Mijan is good.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 30.364732778102503
+  },
+  {
+    "id": "flores_mr_en_dev_21",
+    "source": "हे वादळ जे मियामी, फ्लोरिडापासून अंदाजे 3,000 मैल अंतरावर स्थित आहे त्यामध्ये 40 मैल प्रती तास (64 किमी प्रती तास) कमाल सतत वारा आहे.",
+    "target": "The storm, located approximately 3,000 miles from Miami, Florida, has maximum sustained winds of 40 mph (64 kph).",
+    "output": "Marathi: \n- हे वादळ मियामी, फ्लोरिडापासून अंदाजे 3,000 मैल अंतरावर स्थित आहेत.\n- त्यामध्ये 40 मैल प्रती तास (64 किमी प्रती तास) कमाल सतत वारा आहेत.\n- हे वादळ मियामी, फ्लोरिडापासून अंदाजे 3,000 मैल अंतरावर स्थित आहेत.\n- त्यामध्ये 40 मैल प्रती तास (64 किमी प्रती तास) कमाल सतत वारा आहेत.",
+    "generation": "Marathi: \n- हे वादळ मियामी, फ्लोरिडापासून अंदाजे 3,000 मैल अंतरावर स्थित आहेत.\n- त्यामध्ये 40 मैल प्रती तास (64 किमी प्रती तास) कमाल सतत वारा आहेत.\n- हे वादळ मियामी, फ्लोरिडापासून अंदाजे 3,000 मैल अंतरावर स्थित आहेत.\n- त्यामध्ये 40 मैल प्रती तास (64 किमी प्रती तास) कमाल सतत वारा आहेत.",
+    "finish_reason": "eos",
+    "n_new_tokens": 156,
+    "chrf_pp": 7.028202640966032
+  },
+  {
+    "id": "flores_mr_en_dev_22",
+    "source": "यामुळे स्केटर वळू शकतो. स्केट्स उजवीकडे झुकल्यास स्केटर उजवीकडे वळतो, स्केट्स डावीकडे झुकल्यास स्केटर डावीकडे वळतो.",
+    "target": "This causes the skater to turn. If the skates tilt to the right, the skater turns right, if the skates tilt to the left, the skater turns left.",
+    "output": "Marathi: \"यामुळे स्केटर वळू शकतो. स्केट्स उजवीकडे झुकल्यास स्केटर उजवीकडे वळतो, स्केट्स डावीकडे झुकल्यास स्केटर डावीकडे वळतो.\"\n\nTranslation: \"When the skates are in the forward position, the skater moves forward. When the skates are in the backward position, the skater moves backward.\"",
+    "generation": "Marathi: \"यामुळे स्केटर वळू शकतो. स्केट्स उजवीकडे झुकल्यास स्केटर उजवीकडे वळतो, स्केट्स डावीकडे झुकल्यास स्केटर डावीकडे वळतो.\"\n\nTranslation: \"When the skates are in the forward position, the skater moves forward. When the skates are in the backward position, the skater moves backward.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 112,
+    "chrf_pp": 28.486813396974224
+  },
+  {
+    "id": "flores_mr_en_dev_23",
+    "source": "\"मी सोमवारी माझ्या ड्यूटीवर परत येण्याची अपेक्षा करतो,\"\" असे एरियस यांनी एका निवेदनात म्हटले आहे.\"",
+    "target": "I expect to return to all my duties on Monday,\" Arias said in a statement.",
+    "output": "Marathi: \"मी सोमवारी माझ्या ड्यूटीवर परत येण्याची अपेक्षा करतो,\" \" असे एरियस यांनी एका निवेदनात म्हटले आहे.\"\n\nTranslation:\nEnglish: \"I am expecting to return to my duty on Sunday,\" said Aryas in a letter.\n\nMeaning: Aryas is expecting to return to his duty on Sunday.",
+    "generation": "Marathi: \"मी सोमवारी माझ्या ड्यूटीवर परत येण्याची अपेक्षा करतो,\" \" असे एरियस यांनी एका निवेदनात म्हटले आहे.\"\n\nTranslation:\nEnglish: \"I am expecting to return to my duty on Sunday,\" said Aryas in a letter.\n\nMeaning: Aryas is expecting to return to his duty on Sunday.",
+    "finish_reason": "eos",
+    "n_new_tokens": 99,
+    "chrf_pp": 28.657753025634147
+  },
+  {
+    "id": "flores_mr_en_dev_24",
+    "source": "\"तुम्ही प्रवास करता तेव्हा गोष्टी \"\"घरी असल्याप्रमाणे\"\" असाव्यात अशी अपेक्षा करू नका. शिष्टाचार, कायदे, भोजन, रहदारी, निवास व्यवस्था, मानक, भाषा इत्यादी गोष्टी काही प्रमाणात तुम्ही राहता त्याठिकाणापेक्षा भिन्न असतील.\"",
+    "target": "When you travel, expect things not to be like they are \"back home\". Manners, laws, food, traffic, lodging, standards, language and so on will to some extent differ from where you live.",
+    "output": "Marathi: \"तुम्ही प्रवास करता तेव्हा गोष्टी 'घरी असल्याप्रमाणे' असाव्यात अशी अपेक्षा करू नके. शिष्टाचार, कायदे, भोजन, रहदारी, निवास व्यवस्था, मानक, भाषा इत्यादी गोष्टी काही प्रमाणात तुम्ही राहता त्याठिकाणापेक्षा भिन्न असतील.\"",
+    "generation": "Marathi: \"तुम्ही प्रवास करता तेव्हा गोष्टी 'घरी असल्याप्रमाणे' असाव्यात अशी अपेक्षा करू नके. शिष्टाचार, कायदे, भोजन, रहदारी, निवास व्यवस्था, मानक, भाषा इत्यादी गोष्टी काही प्रमाणात तुम्ही राहता त्याठिकाणापेक्षा भिन्न असतील.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 114,
+    "chrf_pp": 4.175869411236449
+  },
+  {
+    "id": "flores_mr_en_dev_25",
+    "source": "दिवसाच्या उष्णतेमध्ये, प्रवाशांना मृगजळाचा अनुभव येऊ शकतो, जे पाणी असल्याचा भास निर्माण करतात (किंवा इतर वस्तू).",
+    "target": "In the heat of the day, travelers can experience mirages that give the illusion of water (or other things).",
+    "output": "Marathi: During the hotness of the day, travelers can experience the taste of the mutton, which is produced by the insects (or other things).",
+    "generation": "Marathi: During the hotness of the day, travelers can experience the taste of the mutton, which is produced by the insects (or other things).",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 55.90924375336135
+  },
+  {
+    "id": "flores_mr_en_dev_26",
+    "source": "केवळ प्राण्यांना मेंदू असतो (तथापि सर्व प्राण्यांना देखील नसतो; उदाहरणार्थ, जेलीफिशला, मेंदू नसतो).",
+    "target": "Only animals have brains (though not even all animals do; jellyfish, for example, do not have brains).",
+    "output": "Marathi: \"केवळ प्राण्यांना मेंदू असतो (तथापि सर्व प्राण्यांना देखील नसतो; उदाहरणार्थ, जेलीफिशला, मेंदू नसतो).\"\n\nTranslation:\n\"It's only the mind that is not there (but all living beings cannot be there); for example, jellyfish, mind is not there.\"",
+    "generation": "Marathi: \"केवळ प्राण्यांना मेंदू असतो (तथापि सर्व प्राण्यांना देखील नसतो; उदाहरणार्थ, जेलीफिशला, मेंदू नसतो).\"\n\nTranslation:\n\"It's only the mind that is not there (but all living beings cannot be there); for example, jellyfish, mind is not there.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 94,
+    "chrf_pp": 26.679587677096684
+  },
+  {
+    "id": "flores_mr_en_dev_27",
+    "source": "या आवश्यकता दोन्ही देशांच्या दरम्यान ऑर्गनाइझ माइग्रेटरी फ्लो प्रदान करण्यासाठी डिझाईन केल्या आहेत.",
+    "target": "These requirements are designed to provide an organized migratory flow between both countries.",
+    "output": "Marathi: These requirements are designed to provide Organizational Migration Flow for both countries.",
+    "generation": "Marathi: These requirements are designed to provide Organizational Migration Flow for both countries.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 64.90438354493715
+  },
+  {
+    "id": "flores_mr_en_dev_28",
+    "source": "एखादे स्वतंत्र जीपीएस उपकरण घेणे किंवा एखाद्या जीपी एस साठी नवे नकाशे घेण्याचे पैसे एखाद्या कार कंपनी कडून भाड्याने 1 कार  घेणे  वाचवते",
+    "target": "It can save money over buying new maps for a GPS, or a standalone GPS device or renting one from a car rental company.",
+    "output": "Marathi: \"एक स्वतंत्र जीपीएस उपकरण घेऊन किंवा एक जीपी एस साठी नवीन नकाशे घेऊन, पैसे एक कार कंपनी कडून भाड्याने 1 कार घेऊन वाचवते.\"\n\nTranslation: \"To buy a free GPS device or a new map for a GPS device, money is paid from a car company by the terms of lease 1 car.\"",
+    "generation": "Marathi: \"एक स्वतंत्र जीपीएस उपकरण घेऊन किंवा एक जीपी एस साठी नवीन नकाशे घेऊन, पैसे एक कार कंपनी कडून भाड्याने 1 कार घेऊन वाचवते.\"\n\nTranslation: \"To buy a free GPS device or a new map for a GPS device, money is paid from a car company by the terms of lease 1 car.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 103,
+    "chrf_pp": 33.22873291283547
+  },
+  {
+    "id": "flores_mr_en_dev_29",
+    "source": "सन १९७० मध्ये, वैद्यकीय डॉक्टर आणि संशोधन वैज्ञानिक, रेमंड डमेडियन यांनी वैद्यकीय निदानाचे साधन म्हणून चुंबकीय प्रतिध्वनी इमेजिंग वापरण्याच्या आधाराचा शोध लावला.",
+    "target": "In the year 1970, Raymond Damadian, a medical doctor and research scientist, discovered the basis for using magnetic resonance imaging as a tool for medical diagnosis.",
+    "output": "Marathi: In 1970, a medical doctor and research scientist, Remand Damedian, conducted research using magnetic resonance imaging (MRI) as a diagnostic tool.",
+    "generation": "Marathi: In 1970, a medical doctor and research scientist, Remand Damedian, conducted research using magnetic resonance imaging (MRI) as a diagnostic tool.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 58.269351769109875
+  },
+  {
+    "id": "flores_mr_en_dev_30",
+    "source": "हिल स्टेशन्ससाठी पर्यटकांचा सीझन भारतात सामान्यतः उन्हाळ्यात वाढतो.",
+    "target": "The tourist season for the hill stations generally peaks during the Indian summer.",
+    "output": "Marathi: हिल स्टेशन्ससाठी पर्यटकांचा सीझन भारतात सामान्यतः उन्हाळ्यात वाढतो.",
+    "generation": "Marathi: हिल स्टेशन्ससाठी पर्यटकांचा सीझन भारतात सामान्यतः उन्हाळ्यात वाढतो.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 2.923184647869428
+  },
+  {
+    "id": "flores_mr_en_dev_31",
+    "source": "पांढरा समुद्र - बाल्टिक कालवा आर्क्टिक महासागरास बाल्टिक समुद्राशी ओनेगातलाव, लाडोगा तलाव आणि सेंट पीटर्सबर्ग  बहुतांश नद्या आणि तलावाद्वारे जोडला गेलेला आहे.",
+    "target": "The White Sea–Baltic Canal connects the Arctic Ocean to the Baltic Sea, via Lake Onega, Lake Ladoga and Saint Petersburg, mostly by rivers and lakes.",
+    "output": "Marathi: Pādrā Samudra - Baltic Sea - Baltic Sea is connected to the Baltic Sea through the Pādrā River, the Lādōga River, and the Saint Petersburg. It is connected to a large number of rivers and canals.",
+    "generation": "Marathi: Pādrā Samudra - Baltic Sea - Baltic Sea is connected to the Baltic Sea through the Pādrā River, the Lādōga River, and the Saint Petersburg. It is connected to a large number of rivers and canals.",
+    "finish_reason": "eos",
+    "n_new_tokens": 56,
+    "chrf_pp": 37.41607753381317
+  },
+  {
+    "id": "flores_mr_en_dev_32",
+    "source": "तुम्ही हा पूल ओलांडून गेला किंवा धबधब्याजवळ वाऱ्याच्या कडेने चालला तर तुम्ही नक्की भिजाल.",
+    "target": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
+    "output": "Marathi: If you have come to the pool, you have been splashing water on the shore near the entrance, then you will definitely get caught.",
+    "generation": "Marathi: If you have come to the pool, you have been splashing water on the shore near the entrance, then you will definitely get caught.",
+    "finish_reason": "eos",
+    "n_new_tokens": 31,
+    "chrf_pp": 23.990801337552934
+  },
+  {
+    "id": "flores_mr_en_dev_33",
+    "source": "\"एक पेशी म्हणजे काय? हा शब्द लॅटिन \"\"सेला\"\" या शब्दापासून बनला आहे, ज्याचा अर्थ \"\"लहान जागा\"\" असा आहे आणि कॉर्कच्या संरचनेचे सूक्ष्मदर्शकाखाली निरीक्षण करण्यातून प्रथम तयार करण्यात आला. \"",
+    "target": "What is a cell? The word cell comes from the Latin word \"cella\", meaning \"small room\", and it was first coined by a microscopist observing the structure of cork.",
+    "output": "Marathi: \"A person is what? This word is derived from the Latin \"sela\", meaning 'small space' and is the first step in observing the structure of the corset. \"\nEnglish: \"A person is what? This word is derived from the Latin 'sela', meaning 'small space' and is the first step in observing the structure of the corset.\"",
+    "generation": "Marathi: \"A person is what? This word is derived from the Latin \"sela\", meaning 'small space' and is the first step in observing the structure of the corset. \"\nEnglish: \"A person is what? This word is derived from the Latin 'sela', meaning 'small space' and is the first step in observing the structure of the corset.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 78,
+    "chrf_pp": 37.90862714221721
+  },
+  {
+    "id": "flores_mr_en_dev_34",
+    "source": "\"हाँगकाँगमध्ये जन्मलेल्या मा ने न्यूयॉर्क युनिव्हर्सिटी आणि हार्वर्ड लॉ स्कूलमध्ये शिक्षण घेतले तसेच एकदा अमेरिकन कायम रहिवासी \"\"ग्रीन कार्ड\"\" प्राप्त केले.\"",
+    "target": "Born in Hong Kong, Ma studied at New York University and Harvard Law School and once held an American permanent resident \"green card\".",
+    "output": "Here is the translation of the Marathi text to English:\n\n\"Maharashtra-born mother has received education from New York University and Harvard Law School, and has also received a Green Card.\"",
+    "generation": "Here is the translation of the Marathi text to English:\n\n\"Maharashtra-born mother has received education from New York University and Harvard Law School, and has also received a Green Card.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 38.656162017213035
+  },
+  {
+    "id": "flores_mr_en_dev_35",
+    "source": "खड्डा आगीतील गरम दगडांनी गरम केला जातो किंवा काही ठिकाणी भूगर्भातील उष्णता जमिनीचा भाग नैसर्गिकपणे गरम करते.",
+    "target": "The pit is either heated with hot stones from a fire, or in some places geothermal heat makes areas of ground naturally hot.",
+    "output": "Marathi: The heat of the ground is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is",
+    "generation": "Marathi: The heat of the ground is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is called 'khandada' or 'khandada' is",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 9.095044283893145
+  },
+  {
+    "id": "flores_mr_en_dev_36",
+    "source": "भारत आणि चीनसारख्या देशांना उत्सर्जनाची उद्दिष्ट्ये बंधनकारक नसताना, ऑस्ट्रेलियाच्या माजी पुराणमतवादी सरकारने क्योटोच्या निर्यातीवर मोठ्या प्रमाणात अवलंबून राहून अर्थव्यवस्थेचे नुकसान होईल असे सांगून क्योटोला मान्यता देण्यास नकार दिला.",
+    "target": "Australia's former conservative government refused to ratify Kyoto, saying it would damage the economy with its heavy reliance on coal exports, while countries like India and China were not bound by emissions targets.",
+    "output": "Marathi: The purpose of the Kyoto Protocol is not to bind countries that are similar to India and China, but the Australian government's old treaty-based administration of Kyoto has led to significant damage to the economy, so the Kyoto Protocol was not ratified.",
+    "generation": "Marathi: The purpose of the Kyoto Protocol is not to bind countries that are similar to India and China, but the Australian government's old treaty-based administration of Kyoto has led to significant damage to the economy, so the Kyoto Protocol was not ratified.",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 34.17158691847153
+  },
+  {
+    "id": "flores_mr_en_dev_37",
+    "source": "जागतिक कीर्तीचा समूह सर्क्यु ड्यू सोलेल यांच्या विशेष कार्यक्रमाने सोहळ्याची सुरवात झाली.",
+    "target": "The celebrations started with a special show by the world-renowned group Cirque du Soleil.",
+    "output": "Marathi: \n  जागतिक कीर्तीचा समूह सर्क्यु ड्यू सोलेल यांच्या विशेष कार्यक्रमाने सोहळ्याची सुरवात झाली.\n\nTranslation: \nThe International Olympic Committee (IOC) initiated the Olympic Games with a special program by Circus Dyu Solel.",
+    "generation": "Marathi: \n  जागतिक कीर्तीचा समूह सर्क्यु ड्यू सोलेल यांच्या विशेष कार्यक्रमाने सोहळ्याची सुरवात झाली.\n\nTranslation: \nThe International Olympic Committee (IOC) initiated the Olympic Games with a special program by Circus Dyu Solel.",
+    "finish_reason": "eos",
+    "n_new_tokens": 80,
+    "chrf_pp": 24.94081742175861
+  },
+  {
+    "id": "flores_mr_en_dev_38",
+    "source": "फ्नोम क्रोम, सिएम रिपच्या नैऋत्येस १२ किमी वर असणारे डोंगर माथ्यावरील हे मंदिर ९व्या शतकात, राजा यासोवर्मन यांच्या शासनकाळात बांधण्यात आले होते.",
+    "target": "Phnom Krom, 12 km southwest of Siem Reap. This hilltop temple was built at the end of the 9th century, during the reign of King Yasovarman.",
+    "output": "Marathi: The Phnomomkrom temple, situated in the northeast of the Siam Republic, is a 12 km long forested mountain with a temple at its top, built by the 9th century King Yasovarman.",
+    "generation": "Marathi: The Phnomomkrom temple, situated in the northeast of the Siam Republic, is a 12 km long forested mountain with a temple at its top, built by the 9th century King Yasovarman.",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 40.647492790740614
+  },
+  {
+    "id": "flores_mr_en_dev_39",
+    "source": "हे जास्त वेगवान नाही म्हणून या ट्रेलला पठारावर येण्यासाठी ट्रान्सअंटार्क्टिक माऊंटन्सच्या भोवती एक लांब वळसा घ्यावा लागेल.",
+    "target": "These aren't very nimble so the trail has to take a long swerve around the Transantarctic Mountains to come onto the plateau.",
+    "output": "Marathi: हे जास्त वेगवान नाही म्हणून या ट्रेलला पठारावर येण्यासाठी ट्रान्सअंटार्क्टिक माऊंटन्सच्या भोवती एक लांब वळसा घ्यावा लागेल.",
+    "generation": "Marathi: हे जास्त वेगवान नाही म्हणून या ट्रेलला पठारावर येण्यासाठी ट्रान्सअंटार्क्टिक माऊंटन्सच्या भोवती एक लांब वळसा घ्यावा लागेल.",
+    "finish_reason": "eos",
+    "n_new_tokens": 75,
+    "chrf_pp": 1.9811254166280192
+  },
+  {
+    "id": "flores_mr_en_dev_40",
+    "source": "तुम्हाला काही देशांच्या कमी कालावधीच्या भेटींकरिता पर्यटक म्हणून किंवा व्यवसायासाठी व्हिसाची आवश्यकता नसली तरी आंतरराष्ट्रीय स्तरावर तेथे विद्यार्थी म्हणून जाण्यासाठी सहसा प्रासंगिक पर्यटकापेक्षा जास्त काळ मुक्काम करावा लागतो.",
+    "target": "While you may not need a visa for short visits to certain countries as a tourist or for business, going there as an international student generally requires a longer stay than going there just as a casual tourist.",
+    "output": "Marathi: If you have not been to any country in the past few years for tourism or business purposes, then it is necessary to spend more time on international level as a regular tourist compared to a professional tourist.\nEnglish: If you have not been to any country in the past few years for tourism or business purposes, then it is necessary to spend more time on international level as a regular tourist compared to a professional tourist.",
+    "generation": "Marathi: If you have not been to any country in the past few years for tourism or business purposes, then it is necessary to spend more time on international level as a regular tourist compared to a professional tourist.\nEnglish: If you have not been to any country in the past few years for tourism or business purposes, then it is necessary to spend more time on international level as a regular tourist compared to a professional tourist.",
+    "finish_reason": "eos",
+    "n_new_tokens": 85,
+    "chrf_pp": 29.76891117430089
+  },
+  {
+    "id": "flores_mr_en_dev_41",
+    "source": "नियोजन करताना दक्षिण आफ्रिका स्थिर असली तरी सर्व शेजारी देश स्थिर नाहीत हे लक्षात ठेवा.",
+    "target": "Keep in mind while planning that although Southern Africa is stable not all neighboring countries are.",
+    "output": "Translation of the Marathi text to English:\n\n\"Planning (or organizing) in South Africa was stable, but all the neighboring countries were not stable. This is the point to note.\"",
+    "generation": "Translation of the Marathi text to English:\n\n\"Planning (or organizing) in South Africa was stable, but all the neighboring countries were not stable. This is the point to note.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 37,
+    "chrf_pp": 39.80846829360205
+  },
+  {
+    "id": "flores_mr_en_dev_42",
+    "source": "यशाचे मुल्यांकन करताना आणि अपयशाविषयी जागरूक होताना, व्यक्ती आणि सहभाग घेणाऱ्या संपूर्ण व्यक्ती त्या संघटनेच्या मूल्यांना, ध्येयांना आणि सुचालन करणाऱ्या शक्तींना अधिक खोलपणे जाणून घेतात.",
+    "target": "While assessing the successes and becoming aware of failures, individuals and the whole of the participating persons discover more deeply the values, mission, and driving forces of the organization.",
+    "output": "Marathi: When Yash is evaluating his children and is aware of the issue of apathy, people and those who participate in the whole are drawn to the values and goals of the group, and they actively seek to acquire more power.",
+    "generation": "Marathi: When Yash is evaluating his children and is aware of the issue of apathy, people and those who participate in the whole are drawn to the values and goals of the group, and they actively seek to acquire more power.",
+    "finish_reason": "eos",
+    "n_new_tokens": 48,
+    "chrf_pp": 35.363540163653916
+  },
+  {
+    "id": "flores_mr_en_dev_43",
+    "source": "स्टॅनफोर्ड युनिव्हर्सिटी स्कूल ऑफ मेडिसीनमधील शास्त्रज्ञांनी पेशींचे प्रकारानुसार विभाजन करणाऱ्या निदान साधनाचा शोध लावल्याचे सोमवारी जाहीर केलेः सामान्य इंकजेट प्रिंटरचा वापर करून एका लहान प्रिंट करता येणाऱ्या चीपचे उत्पादन अंदाजे एक U.S. प्रति सेंट खर्चून केले जाऊ शकते.",
+    "target": "On Monday, scientists from the Stanford University School of Medicine announced the invention of a new diagnostic tool that can sort cells by type: a tiny printable chip that can be manufactured using standard inkjet printers for possibly about one U.S. cent each.",
+    "output": "Marathi: Stanford University School of Medicine में शास्त्रज्ञांनी पेशींचे प्रकारानुसार विभाजन करणाऱ्या निदान साधनाचा शोध लावल्याचे सोमवारी जाहीर केलेः सामान्य इंकजेट प्रिंटरचा वापर करून एका लहान प्रिंट करता येणाऱ्या चीपचे उत्पादन अंदाजे एक U.S. प्रति सेंट खर्चून केले जाऊ शकते.",
+    "generation": "Marathi: Stanford University School of Medicine में शास्त्रज्ञांनी पेशींचे प्रकारानुसार विभाजन करणाऱ्या निदान साधनाचा शोध लावल्याचे सोमवारी जाहीर केलेः सामान्य इंकजेट प्रिंटरचा वापर करून एका लहान प्रिंट करता येणाऱ्या चीपचे उत्पादन अंदाजे एक U.S. प्रति सेंट खर्चून केले जाऊ शकते.",
+    "finish_reason": "eos",
+    "n_new_tokens": 135,
+    "chrf_pp": 15.704659627472406
+  },
+  {
+    "id": "flores_mr_en_dev_44",
+    "source": "हे क्रिव्हसेसने भरलेले कॉम्पॅक्टेड बर्फ आहे आणि ध्वजांनी चिन्हांकित केलेले आहे. येथे केवळ इंधन आणि पुरवठ्यासह खास ट्रॅक्टर्स, हॉलिंग स्लेजद्वारे प्रवास केला जाऊ शकतो.",
+    "target": "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.",
+    "output": "Marathi: The Krevves have been filled with compact snow and flags are marked on them. Here only the fuel and supplies can be transported by special trucks, the journey can be made.",
+    "generation": "Marathi: The Krevves have been filled with compact snow and flags are marked on them. Here only the fuel and supplies can be transported by special trucks, the journey can be made.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 38.64821995790874
+  },
+  {
+    "id": "flores_mr_en_dev_45",
+    "source": "झंझावाती वादळाने झाडे उन्मळून पडतात, इमारतींमधून बोर्ड तुटून पडतात आणि कार आकाशात फेकल्या जातात. सर्वात भयंकर 2 वादळे 3 तासांपेक्षा जास्त काळ टिकतात.",
+    "target": "Tornadoes uproot trees, rip boards from buildings, and fling cars up into the sky. The most violent two percent of tornadoes last more than three hours.",
+    "output": "Marathi: \"झाडे एकत्रून पडतात, इमारतींमधून बोर्ड तुटून पडतात आणि कार आकाशात फेकल्या जातात. सर्वात भयंकर 2 वादळे 3 तासांपेक्षा जास्त काळ टिकतात.\"",
+    "generation": "Marathi: \"झाडे एकत्रून पडतात, इमारतींमधून बोर्ड तुटून पडतात आणि कार आकाशात फेकल्या जातात. सर्वात भयंकर 2 वादळे 3 तासांपेक्षा जास्त काळ टिकतात.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 81,
+    "chrf_pp": 1.9435085609869083
+  },
+  {
+    "id": "flores_mr_en_dev_46",
+    "source": "बेल्टवे, शहराच्या पर्यायी मार्गावर कोणताही भारी रहदारी विलंब नोंदविला गेला नाही.",
+    "target": "There were no heavy traffic delays reported on the beltway, the city's alternate route.",
+    "output": "Marathi: बेल्टवे, शहराच्या पर्यायी मार्गावर कोणताही भारी रहदारी विलंब नोंदविला गेला नाही.\n\nEnglish: The belt was not found anywhere on the adjacent road.",
+    "generation": "Marathi: बेल्टवे, शहराच्या पर्यायी मार्गावर कोणताही भारी रहदारी विलंब नोंदविला गेला नाही.\n\nEnglish: The belt was not found anywhere on the adjacent road.",
+    "finish_reason": "eos",
+    "n_new_tokens": 62,
+    "chrf_pp": 18.594979662168484
+  },
+  {
+    "id": "flores_mr_en_dev_47",
+    "source": "त्याने स्वत:ला 1998 दस्तऐवजीकृत केले.",
+    "target": "He documented himself in a 1998 book.",
+    "output": "Marathi: \"Tane ने स्वत:ला 1998 दस्तऐवजीकृत केले.\"",
+    "generation": "Marathi: \"Tane ने स्वत:ला 1998 दस्तऐवजीकृत केले.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 8.358352562726159
+  },
+  {
+    "id": "flores_mr_en_dev_48",
+    "source": "जगभरात निदर्शने झाली, अनेक गुन्हेगारांना शिक्षा झाली आणि आईसलँड आणि पाकिस्तान सरकारांच्या दोन्ही प्रमुखांनी राजीनामे दिले.",
+    "target": "There were protests worldwide, several criminal prosecutions, and the leaders of the governments of Iceland and Pakistan both resigned.",
+    "output": "Here's the translation of the Marathi text to English:\n\n\"Many observations were made globally, many criminals were educated, and the Prime Ministers of India and Pakistan delivered speeches.\"",
+    "generation": "Here's the translation of the Marathi text to English:\n\n\"Many observations were made globally, many criminals were educated, and the Prime Ministers of India and Pakistan delivered speeches.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 34.04224254279273
+  },
+  {
+    "id": "flores_mr_en_dev_49",
+    "source": "याचा अर्थ असा की आपण इतर मानव काय समजून घेतात, त्यांचा काय हेतु आहे, विश्वास आहे किंवा इच्छा आहे, माहिती आहे याचे आपण यशस्वीरित्या पूर्वानुमान करू शकतो.",
+    "target": "That means we are able to successfully predict what other humans perceive, intend, believe, know or desire.",
+    "output": "The meaning of this text is that we understand other humans, their purpose, faith, or desires, and we can predict the outcome of our actions.",
+    "generation": "The meaning of this text is that we understand other humans, their purpose, faith, or desires, and we can predict the outcome of our actions.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 29.775779169425
+  },
+  {
+    "id": "flores_mr_en_dev_50",
+    "source": "यामुळे विद्यार्थी त्यांच्या गतीने काम करु शकतात आणि सूचनात्मक माहितीची गती नियंत्रित करु शकतात.",
+    "target": "It allows students the ability to work at their own pace and control the pace of instructional information.",
+    "output": "Marathi: Yame vishayata tatha vidyarthi tatha vishayata kee aayu kaam karu sakte hain aur sujhaataatmak mahaayata kee aayu niyanta kartu hai.",
+    "generation": "Marathi: Yame vishayata tatha vidyarthi tatha vishayata kee aayu kaam karu sakte hain aur sujhaataatmak mahaayata kee aayu niyanta kartu hai.",
+    "finish_reason": "eos",
+    "n_new_tokens": 57,
+    "chrf_pp": 10.141206119022952
+  },
+  {
+    "id": "flores_mr_en_dev_51",
+    "source": "क्रुश्चेव्ह अखेरीस शिस्त प्रस्थापित करण्यासाठी रणगाडे जरी पाठवले, त्याने काही आर्थिक मागण्यांंना जागा ठेवली आणि नवीन पंतप्रधान म्हणून लोकप्रिय लेदिस्लो गोमुल्का यांची नेमणूक करण्याचे काबुल केले.",
+    "target": "Although in the end, Krushchev sent in tanks to restore order, he did give way to some economic demands and agreed to appoint the popular Wladyslaw Gomulka as the new prime minister.",
+    "output": "Marathi: Kushchewh finally established the rules, and placed several economic demands, and appointed the new Prime Minister, Ledi Slolo Gomulka, to the Kabul.",
+    "generation": "Marathi: Kushchewh finally established the rules, and placed several economic demands, and appointed the new Prime Minister, Ledi Slolo Gomulka, to the Kabul.",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 31.98825376294029
+  },
+  {
+    "id": "flores_mr_en_dev_52",
+    "source": "तुम्हाला अधिक रोमांचक वाटत असल्यास, ज्यूस किंवा स्मूदी तयार करण्याची संधी सोडू नका:",
+    "target": "If you're feeling more adventurous, take the opportunity to juice or blend up some smoothies:",
+    "output": "Marathi: तुम्हाला अधिक रोमांचक वाटत असल्यास, ज्यूस किंवा स्मूदी तयार करण्याची संधी सोडू नका:",
+    "generation": "Marathi: तुम्हाला अधिक रोमांचक वाटत असल्यास, ज्यूस किंवा स्मूदी तयार करण्याची संधी सोडू नका:",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 3.2192615029547276
+  },
+  {
+    "id": "flores_mr_en_dev_53",
+    "source": "तुमच्या स्वत:च्या कारमध्ये बसणे आणि दूरच्या प्रवासासाठी जायला निघणे यास साधेपणाचे एक अंतर्निहित आवाहन असते.",
+    "target": "Getting into your own car and heading off on a long road trip has an intrinsic appeal in its simplicity.",
+    "output": "Marathi: \"तुमच्या स्वत:च्या कारमध्ये बसणे आणि दूरच्या प्रवासासाठी जायला निघणे यास साधेपणाचे एक अंतर्निहित आवाहन असते.\"\n\nTranslation: \"It is an inherent motivation for you to travel in your own car and to travel far away.\"",
+    "generation": "Marathi: \"तुमच्या स्वत:च्या कारमध्ये बसणे आणि दूरच्या प्रवासासाठी जायला निघणे यास साधेपणाचे एक अंतर्निहित आवाहन असते.\"\n\nTranslation: \"It is an inherent motivation for you to travel in your own car and to travel far away.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 88,
+    "chrf_pp": 21.294861583381408
+  },
+  {
+    "id": "flores_mr_en_dev_54",
+    "source": "साधारण क्रियांमध्ये सहभागी होणाऱ्या लोकांना सामान्य क्रियांमुळे अनुभवास येणारी अस्वस्थता आणि दीर्घकालीन दुखणे यांमध्ये फरक करणाऱ्या नकारात्मक दृष्बाटीकोनाबाबत जास्त आधाराची आवश्यकता लागली.",
+    "target": "Those participating in regular activity required more support in terms of negative perception of pain distinguishing the differences of chronic pain and discomfort feel from normal physical movement.",
+    "output": "Marathi: Ordinary actions in which people participate are unhealthy and long-term suffering due to negative views on the negative perception of ordinary actions.",
+    "generation": "Marathi: Ordinary actions in which people participate are unhealthy and long-term suffering due to negative views on the negative perception of ordinary actions.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 28.264467666736632
+  },
+  {
+    "id": "flores_mr_en_dev_55",
+    "source": "अन्य प्रकरणी, केवळ प्रवासी निवासांच्या बाहेर राहणाऱ्यांनी नोंदणी करणे गरजेचे आहे. परंतु, यामुळे हा कायदा अधिकच धूसर बनतो, म्हणून आधीच माहिती करुन घ्यावी.",
+    "target": "In other cases, only those staying outside of tourist accommodations need to register.  However, this makes the law much more obscure, so find out beforehand.",
+    "output": "Marathi: Other cases, alone those who stay outside the city, need to be noted. However, this law becomes more difficult, so it is necessary to gather information.",
+    "generation": "Marathi: Other cases, alone those who stay outside the city, need to be noted. However, this law becomes more difficult, so it is necessary to gather information.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 38.05009686168669
+  },
+  {
+    "id": "flores_mr_en_dev_56",
+    "source": "बफेलोमध्ये जन्म झालेल्या ३० वर्षीय पतीचा गोळीबारात मृत्युमुखी पडलेल्या चार जणांमध्ये समावेश होता, मात्र त्याच्या पत्नीला दुखापत झाली नाही.",
+    "target": "The 30-year-old husband, who was born in Buffalo, was one of the four killed in the shooting, but his wife was not hurt.",
+    "output": "Marathi: Bhailem (Bhale) म्हणजे बफेलोमध्ये जन्म झालेल्या ३० वर्षांच्या पतीचा गोळीबारात मृत्युमुखी पडलेल्या चार जणांमध्ये समावेश होता, मात्र त्याच्या पत्नीला दुखापत झाली नाही.",
+    "generation": "Marathi: Bhailem (Bhale) म्हणजे बफेलोमध्ये जन्म झालेल्या ३० वर्षांच्या पतीचा गोळीबारात मृत्युमुखी पडलेल्या चार जणांमध्ये समावेश होता, मात्र त्याच्या पत्नीला दुखापत झाली नाही.",
+    "finish_reason": "eos",
+    "n_new_tokens": 98,
+    "chrf_pp": 3.832853676201023
+  },
+  {
+    "id": "flores_mr_en_dev_57",
+    "source": "आपण सूक्ष्मदर्शकाखाली सजीव पाहिले तर, ते लहान चौकोन किंवा चेंडूंपासून बनलेले असल्याचे तुम्हाला दिसेल.",
+    "target": "If you look at living things under a microscope, you will see that they are made of small squares or balls.",
+    "output": "Marathi: \"आपण सूक्ष्मदर्शकाखाली सजीव पाहिले तर, ते लहान चौकोन किंवा चेंडूंपासून बनलेले असल्याचे तुम्हाला दिसेल.\"",
+    "generation": "Marathi: \"आपण सूक्ष्मदर्शकाखाली सजीव पाहिले तर, ते लहान चौकोन किंवा चेंडूंपासून बनलेले असल्याचे तुम्हाला दिसेल.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 61,
+    "chrf_pp": 2.543095517157201
+  },
+  {
+    "id": "flores_mr_en_dev_58",
+    "source": "अनेकदा या सर्विसेस करिता ऍक्सेस टोल-फ्री टेलिफोन नंबरद्वारे केला जातो ज्यास बहुतांश फोनवरून विना-शुल्क कॉल केला जाऊ शकतो.",
+    "target": "Access to these services is often through a toll-free telephone number that can be called from most phones without charge.",
+    "output": "Marathi: \"अनेकदा या सर्विसेस करिता ऍक्सेस टोल-फ्री टेलिफोन नंबरद्वारे केला जातो ज्यास बहुतांश फोनवरून विना-शुल्क कॉल केला जाऊ शकतो.\"",
+    "generation": "Marathi: \"अनेकदा या सर्विसेस करिता ऍक्सेस टोल-फ्री टेलिफोन नंबरद्वारे केला जातो ज्यास बहुतांश फोनवरून विना-शुल्क कॉल केला जाऊ शकतो.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 73,
+    "chrf_pp": 1.3104552186839429
+  },
+  {
+    "id": "flores_mr_en_dev_59",
+    "source": "स्टार्कच्या लोकांनी वसाहतीच्या सदस्यांच्या स्थानाच्या उत्तरेकडील कुंपणाच्या बाजूने स्थान घेतले.",
+    "target": "Stark's men took positions along the fence on the north end of the Colonist's position.",
+    "output": "Marathi: Starc's people took possession of the spot near the entrance of the village members.",
+    "generation": "Marathi: Starc's people took possession of the spot near the entrance of the village members.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 26.462223052524514
+  },
+  {
+    "id": "flores_mr_en_dev_60",
+    "source": "आंतरराष्ट्रीय ऑलिम्पिक समितीने आज बर्लिनमधील कार्यकारी मंडळाच्या बैठकीत खेळांना समाविष्ट करण्यासाठी मतदान केले. ऑलिम्पिकमध्ये भाग घेण्याकरिता विचारत घेतलेल्या इतर 5 खेळांमधून रग्बी, विशेषतः रग्बी युनियन आणि गोल्फ निवडले गेले.",
+    "target": "The International Olympic Committee voted to include the sports at its executive board meeting in Berlin today. Rugby, specifically rugby union, and golf were selected over five other sports to be considered to participate in the Olympics.",
+    "output": "Marathi: अंतरराष्ट्रीय ऑलिम्पिक समितीने आज बेर्लिनमधील कार्यकारी मंडळाच्या बैठकीत खेळांना समाविष्ट करण्यासाठी मतदान केले. ऑलिम्पिकमध्ये भाग घेण्याकरिता विचारत घेतलेल्या इतर 5 खेळांमधून रग्बी, विशेषतः रग्बी युनियन आणि गोल्फ निवडले गेले.\nEnglish: The International Olympic Committee (IOC) decided to include sports in the meeting of the executive committee of the Olympic Games in Berlin. The other five sports were selected from rugby, rugby union, and golf.",
+    "generation": "Marathi: अंतरराष्ट्रीय ऑलिम्पिक समितीने आज बेर्लिनमधील कार्यकारी मंडळाच्या बैठकीत खेळांना समाविष्ट करण्यासाठी मतदान केले. ऑलिम्पिकमध्ये भाग घेण्याकरिता विचारत घेतलेल्या इतर 5 खेळांमधून रग्बी, विशेषतः रग्बी युनियन आणि गोल्फ निवडले गेले.\nEnglish: The International Olympic Committee (IOC) decided to include sports in the meeting of the executive committee of the Olympic Games in Berlin. The other five sports were selected from rugby, rugby union, and golf.",
+    "finish_reason": "eos",
+    "n_new_tokens": 174,
+    "chrf_pp": 45.88600683811356
+  },
+  {
+    "id": "flores_mr_en_dev_61",
+    "source": "11:20 वाजता, पोलिसांनी आंदोलनकर्त्यांना पुन्हा फुटपाथवर जाण्यास सांगितले, तसेच रहदारी आणि निषेधाच्या अधिकाराचा समतोल साधण्याची गरज असल्याचे नमूद केले.",
+    "target": "At 11:20, the police asked the protesters to move back on to the pavement, stating that they needed to balance the right to protest with the traffic building up.",
+    "output": "Marathi: 11:20 वाजता, पोलिसांनी आंदोलनकर्त्यांना पुन्हा फुटपाथवर जाण्यास सांगितले, तसेच रहदारी आणि निषेधाच्या अधिकाराचा समतोल साधण्याची गरज असल्याचे नमूद केले.",
+    "generation": "Marathi: 11:20 वाजता, पोलिसांनी आंदोलनकर्त्यांना पुन्हा फुटपाथवर जाण्यास सांगितले, तसेच रहदारी आणि निषेधाच्या अधिकाराचा समतोल साधण्याची गरज असल्याचे नमूद केले.",
+    "finish_reason": "eos",
+    "n_new_tokens": 88,
+    "chrf_pp": 4.189541653306855
+  },
+  {
+    "id": "flores_mr_en_dev_62",
+    "source": "वितरित न झालेल्या नवीन वर्षाच्या ४२९ पोस्टकार्डांसह पोस्टाची ६०० पेक्षा अधिक कागदपत्रे मुलाने लपवून ठेवल्याचे समजल्यानंतर, काल पोस्ट ऑफिसने नागरिक आणि प्रसारमाध्यमांसमोर त्यांचा माफिनामा प्रसिद्ध केला.",
+    "target": "Yesterday, the post office released their apology to citizens and the media after discovering that the boy had hidden more than 600 postal documents, including 429 New Year postcards, which weren't delivered to their intended recipients.",
+    "output": "Marathi: After the distribution of 429 new postcards, the authorities decided to distribute 600 more than the number of postcards handed out to the girls.",
+    "generation": "Marathi: After the distribution of 429 new postcards, the authorities decided to distribute 600 more than the number of postcards handed out to the girls.",
+    "finish_reason": "eos",
+    "n_new_tokens": 33,
+    "chrf_pp": 23.580152086140284
+  },
+  {
+    "id": "flores_mr_en_dev_63",
+    "source": "शीख धर्म हा भारतीय उपखंडातील एक धर्म आहे. हा धर्म 15 व्या शतकात पंजाब प्रदेशात हिंदू परंपरेतील सांप्रदायिक विभाजनापासून उदयाला आला.",
+    "target": "Sikhism is a religion from the Indian sub-continent. It originated in the Punjab region during the 15th century from a sectarian split within the Hindu tradition.",
+    "output": "Marathi: Sikhism is a religion in the Indian subcontinent. This religion emerged in the 15th century in the Hindu tradition of Punjab, India.",
+    "generation": "Marathi: Sikhism is a religion in the Indian subcontinent. This religion emerged in the 15th century in the Hindu tradition of Punjab, India.",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 54.709135988330324
+  },
+  {
+    "id": "flores_mr_en_dev_64",
+    "source": "थाय लोकांनी 18 व्या शतकात कंबोडियावर अनेकदा हल्ले केले आणि 1772 मध्ये त्यांनी नोम पेन नष्ट केले.",
+    "target": "The Thais invaded Cambodia several times in the 18th century and in 1772 they destroyed Phnom Phen.",
+    "output": "Marathi: The local people have been attacking Cambodia on several occasions in the 18th century, and in 1772 they destroyed Nom Pen.",
+    "generation": "Marathi: The local people have been attacking Cambodia on several occasions in the 18th century, and in 1772 they destroyed Nom Pen.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 56.4641566851804
+  },
+  {
+    "id": "flores_mr_en_dev_65",
+    "source": "2009 सिझनच्या उर्वरित भागांमध्ये मस्सा बाहेर पडणार आहे.",
+    "target": "Massa is due to be out for at least the rest of the 2009 season.",
+    "output": "Marathi: 2009 सिझनच्या व्यापक भागांमध्ये मस्सा बाहेर पडणार आहे.",
+    "generation": "Marathi: 2009 सिझनच्या व्यापक भागांमध्ये मस्सा बाहेर पडणार आहे.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 7.42936306847427
+  },
+  {
+    "id": "flores_mr_en_dev_66",
+    "source": "काही कार्ड कुठेही कॉल करण्यासाठी चांगली असतात, तर काही विशिष्ट देशांच्या गटांसाठी खास अनुकूल कॉलदर प्रदान करतात.",
+    "target": "While most cards are good for calling anywhere, some specialise in providing favourable call rates to specific groups of countries.",
+    "output": "Marathi: \"A few cards are suitable for calling anywhere, while some specific countries' group calls are particularly useful for these purposes.\"",
+    "generation": "Marathi: \"A few cards are suitable for calling anywhere, while some specific countries' group calls are particularly useful for these purposes.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 41.875114734063004
+  },
+  {
+    "id": "flores_mr_en_dev_67",
+    "source": "मुख्यतः आपण देऊ करत असलेल्या मदतीचे सूचनेची पत्रके लावणे, गोदीत स्थिरस्थावर होणे, नौकांची साफसफाई करत असलेल्यालोकांशी संपर्क साधणे, बारमधील ना विकांशी संपर्क साधण्याचाप्रयत्न करणे, इत्यादि करत असाल.",
+    "target": "Basically you'll be putting up notices offering your help, pacing the docks, approaching people cleaning their yachts, trying to make contact with sailors in the bar, etc.",
+    "output": "Marathi: मुख्यतः आपण देऊ करत असलेल्या मदतीचे सूचनेची पत्रके लावणे, गोदीत स्थिरस्थावर होणे, नौकांची साफसफाई करत असलेल्यालोकांशी संपर्क साधणे, बारमधील ना विकांशी संपर्क साधण्याचाप्रयत्न करणे, इत्यादि करत असाल.",
+    "generation": "Marathi: मुख्यतः आपण देऊ करत असलेल्या मदतीचे सूचनेची पत्रके लावणे, गोदीत स्थिरस्थावर होणे, नौकांची साफसफाई करत असलेल्यालोकांशी संपर्क साधणे, बारमधील ना विकांशी संपर्क साधण्याचाप्रयत्न करणे, इत्यादि करत असाल.",
+    "finish_reason": "eos",
+    "n_new_tokens": 108,
+    "chrf_pp": 3.0849690418503153
+  },
+  {
+    "id": "flores_mr_en_dev_68",
+    "source": "जर एखाद्या विकसनशील देशामध्ये पहिल्यान्दः प्रवास करीत असाल - किंवा जगाच्या नवीन भागात - तर सांस्कृतिक धक्का बसण्याच्या शक्यते ला नाकारू नका.",
+    "target": "If traveling in a developing country for the first time – or in a new part of the world – don't underestimate the potential culture shock.",
+    "output": "Marathi: \n  \"अतिशय संतुष्ट असल्याने विकसनशील देशातील पहिला प्रवास करणारे लोकांच्या सांस्कृतिक धक्का बसण्याच्या शक्यतेची नाकारू नको.\"\n  - मार्को ग्रेगोरी",
+    "generation": "Marathi: \n  \"अतिशय संतुष्ट असल्याने विकसनशील देशातील पहिला प्रवास करणारे लोकांच्या सांस्कृतिक धक्का बसण्याच्या शक्यतेची नाकारू नको.\"\n  - मार्को ग्रेगोरी",
+    "finish_reason": "eos",
+    "n_new_tokens": 82,
+    "chrf_pp": 1.1870398842441041
+  },
+  {
+    "id": "flores_mr_en_dev_69",
+    "source": "पण आपला कल्पनाविस्तार वास्तवावर आधारित आहे का? खरे तर किल्ले का बांधले गेले? त्यांची रचना आणि बांधणी कशा प्रकारे केली गेली?",
+    "target": "But is our imagination based on reality? Why were castles built in the first place? How were they designed and built?",
+    "output": "Marathi: पण आपला कल्पनाविस्तार वास्तवावर आधारित आहे का? खरे तर किल्ले का बांधले गेले? त्यांची रचना आणि बांधणी कशा प्रकारे केली गेली?\n\nEnglish Translation:\nIs your imagination based on reality? True, have the fort been built? What was the structure and construction of the fort?\n\nExplanation: \nThe text is asking about the origin of imagination and how it was used to build the fort. The Marathi text is asking about the construction of the fort and how it was built.",
+    "generation": "Marathi: पण आपला कल्पनाविस्तार वास्तवावर आधारित आहे का? खरे तर किल्ले का बांधले गेले? त्यांची रचना आणि बांधणी कशा प्रकारे केली गेली?\n\nEnglish Translation:\nIs your imagination based on reality? True, have the fort been built? What was the structure and construction of the fort?\n\nExplanation: \nThe text is asking about the origin of imagination and how it was used to build the fort. The Marathi text is asking about the construction of the fort and how it was built.",
+    "finish_reason": "eos",
+    "n_new_tokens": 143,
+    "chrf_pp": 29.608251857187927
+  },
+  {
+    "id": "flores_mr_en_dev_70",
+    "source": "आज रेड लेक समाजात बातम्या पसरल्या आहेत की 21 मार्च रोजी झालेल्या शाळेच्या येथील गोळीबार प्रकरणी जेफ वेइस आणि नऊ जणांपैकी तीन जणांवर अंत्यसंस्कार करण्यात आले आहेत तसेच दुसर्‍या विद्यार्थ्याला अटक करण्यात आली आहे.",
+    "target": "News spread in the Red Lake community today as funerals for Jeff Weise and three of the nine victims were held that another student was arrested in connection with the school shootings of March 21.",
+    "output": "Marathi: Today, news about the Red Lake community are being spread that 21 March incident at the school there was a shooting incident in which Jeff Weis and 11 students including three were killed and arrested by the other students.",
+    "generation": "Marathi: Today, news about the Red Lake community are being spread that 21 March incident at the school there was a shooting incident in which Jeff Weis and 11 students including three were killed and arrested by the other students.",
+    "finish_reason": "eos",
+    "n_new_tokens": 47,
+    "chrf_pp": 43.58337925041812
+  },
+  {
+    "id": "flores_mr_en_dev_71",
+    "source": "नैराश्य आणि भीती नव्हे तर केवळ आपत्तिजनक परिणाम हे नियमित साप्ताहिक संरचित पीए सत्र सशर्त होते.",
+    "target": "Only the effects of catastrophizing, not depression and fear was conditional of regular weekly structured PA sessions.",
+    "output": "Marathi: Nāraashya aur bhaayee nahi, taaki kai atyachitna parinaam hai, yeh niyamiti saptahik saptarit paharik pāsātār sashyār hai.",
+    "generation": "Marathi: Nāraashya aur bhaayee nahi, taaki kai atyachitna parinaam hai, yeh niyamiti saptahik saptarit paharik pāsātār sashyār hai.",
+    "finish_reason": "eos",
+    "n_new_tokens": 62,
+    "chrf_pp": 9.437213566548293
+  },
+  {
+    "id": "flores_mr_en_dev_72",
+    "source": "उत्तर रॉक बँक 2008 मध्ये युके सरकार कडून  कंपनीस आपत्कालीन मदत मिळाली हे उघड झाल्यानंतर   राष्ट्रीयीकृत करण्यात आली होती.",
+    "target": "The Northern Rock bank had been nationalised in 2008 following the revelation that the company had received emergency support from the UK Government.",
+    "output": "Marathi: उत्तर रॉक बँक 2008 मध्ये युके सरकार कडून कंपनीस आपत्कालीन मदत मिळाली हे उघड झाल्यानंतर राष्ट्रीयीकृत करण्यात आली होती.",
+    "generation": "Marathi: उत्तर रॉक बँक 2008 मध्ये युके सरकार कडून कंपनीस आपत्कालीन मदत मिळाली हे उघड झाल्यानंतर राष्ट्रीयीकृत करण्यात आली होती.",
+    "finish_reason": "eos",
+    "n_new_tokens": 64,
+    "chrf_pp": 2.9976952717881518
+  },
+  {
+    "id": "flores_mr_en_dev_73",
+    "source": "ब्राझिलच्या नॅशनल काँग्रेसने 10 वर्षे कायदा बनवण्यावर चर्चा केली आणि असे कायदेशीर विवाह सध्या केवळ रिओ ग्रँडे दो सुल इथे कायदेशीर आहेत.",
+    "target": "The National Congress of Brazil has debated legalization for 10 years, and such civil marriages are currently only legal in Rio Grande do Sul.",
+    "output": "Marathi: The National Congress of Brazil has discussed the 10-year bill on marriage and it is now only a decree, not a law.",
+    "generation": "Marathi: The National Congress of Brazil has discussed the 10-year bill on marriage and it is now only a decree, not a law.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 38.80658173181445
+  },
+  {
+    "id": "flores_mr_en_dev_74",
+    "source": "थंड हवामानात श्वसनाच्या समस्या, उष्ण हवामानात आतड्यांसंबंधी समस्या बर्‍यापैकी सामान्य असतात तसेच अनेक बाबतीत स्पष्टपणे त्रासदायक असतात परंतु वास्तविक धोकादायक नसतात.",
+    "target": "As with respiratory problems in colder climates, intestinal problems in hot climates are fairly common and in most cases are distinctly annoying but not really dangerous.",
+    "output": "Marathi: The weather conditions of the thundery weather are common in the hot weather and the problems related to the sweating are also common and sometimes the problems are very painful but the real problems are not.",
+    "generation": "Marathi: The weather conditions of the thundery weather are common in the hot weather and the problems related to the sweating are also common and sometimes the problems are very painful but the real problems are not.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 28.335113957321127
+  },
+  {
+    "id": "flores_mr_en_dev_75",
+    "source": "सॅन फ्रान्सिस्को हे कोरियन, थाई, भारतीय आणि जपानी अशा इतर आशियाई पाककृतींसाठी देखील देशातील 1 सर्वोत्कृष्ट ठिकाण आहे.",
+    "target": "San Francisco is also one of the best places in the nation for other Asian cuisine: Korean, Thai, Indian, and Japanese.",
+    "output": "Marathi: San Fransisco is also the best place in the world for the Asian cuisine, including Korean, Thai, Indian and Japanese dishes.",
+    "generation": "Marathi: San Fransisco is also the best place in the world for the Asian cuisine, including Korean, Thai, Indian and Japanese dishes.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 61.47744807257948
+  },
+  {
+    "id": "flores_mr_en_dev_76",
+    "source": "जरी अभ्यासकांच्या दृष्टीने आता कोरड्या पडलेल्या सरस्वती नदीच्या खोऱ्यात असल्याने या संस्कृतीला सिंधू-सरस्वती संस्कृती म्हटले पाहिजे असे असले तरी, काहीजण त्याला हडप्पा संस्कृती म्हणतात, जिचे पहिले अवशेष १९२० च्या दशकात सापडले होते.",
+    "target": "Although some scholars speculate that since the civilisation also existed in the basins of the now dried up Sarasvati River, it should be aptly called the Indus-Sarasvati Civilization, while some call it the Harappan Civilization after Harappa, the first of its sites to be excavated in the 1920s.",
+    "output": "Marathi: The present-day Sanskrit is not the same as the ancient Sanskrit, as the first archaeological evidence of the Sindh-Urushi culture was found in the 1920s. However, some people call it the Dravidian culture, which is believed to have been discovered in the 1920s.",
+    "generation": "Marathi: The present-day Sanskrit is not the same as the ancient Sanskrit, as the first archaeological evidence of the Sindh-Urushi culture was found in the 1920s. However, some people call it the Dravidian culture, which is believed to have been discovered in the 1920s.",
+    "finish_reason": "eos",
+    "n_new_tokens": 66,
+    "chrf_pp": 28.3996216775521
+  },
+  {
+    "id": "flores_mr_en_dev_77",
+    "source": "\"तो पुढे म्हणाला की, \"\"हे प्रकरण गंभीर आहे. आमची सिस्टम तिने करावे असे उत्तम काम करत आहे याबद्दल खात्री बाळगा.\"\"\"",
+    "target": "He went on to say, \"This case is serious. Rest assured that our system is working as well as it should.\"",
+    "output": "Here is the translation of the Marathi text to English:\n\n\"Then he said, 'This incident is serious. We must do it well, as our system is doing a good job in this matter.'\"\n\nNote: The translation is based on the literal meaning of the Marathi text, but some nuances and context may be lost in translation.",
+    "generation": "Here is the translation of the Marathi text to English:\n\n\"Then he said, 'This incident is serious. We must do it well, as our system is doing a good job in this matter.'\"\n\nNote: The translation is based on the literal meaning of the Marathi text, but some nuances and context may be lost in translation.",
+    "finish_reason": "eos",
+    "n_new_tokens": 68,
+    "chrf_pp": 29.272654441065825
+  },
+  {
+    "id": "flores_mr_en_dev_78",
+    "source": "तथापी काही पुरावे हे सुचवतात के मोरीओरी हा मुख्य भागातील मावरींचा समूह होता जो न्यूझीलंड मधून चाथम बेटावर स्थलांतरीत झाले, त्यांची  स्वत:चे असे वेगळे, शांततापूर्ण संस्कृती विकसित करणारे.",
+    "target": "However, new evidence suggests that the Moriori were a group of mainland Maori who migrated from New Zealand to the Chatham Islands, developing their own distinctive, peaceful culture.",
+    "output": "Marathi: \n- प्रत्येक पुरावे सुचवतात की मोरीओरी हे मुख्य भागातील मावरींचा समूह होता जो न्यूझीलंड मधून चाथम बेटावर स्थलांतरीत झाले, त्यांची स्वत:चे असे वेगळे, शांततापूर्ण संस्कृती विकसित करणारे.\n- त्यांच्या स्वत:चे वेगळे वेगळे व्यक्ती आणि संस्कृती असतात.\n- त्यांच्या संस्कृती विकसित करण्यासाठी ते स्वत:चे वेगळे वेगळे संस्कृती विकसित करणारे.\n- त्यांच्या संस्कृती विकसित करण्यासाठी ते स्वत:चे वेगळे वेगळे संस्कृती विकसित करणारे.\n- त्यांच्य",
+    "generation": "Marathi: \n- प्रत्येक पुरावे सुचवतात की मोरीओरी हे मुख्य भागातील मावरींचा समूह होता जो न्यूझीलंड मधून चाथम बेटावर स्थलांतरीत झाले, त्यांची स्वत:चे असे वेगळे, शांततापूर्ण संस्कृती विकसित करणारे.\n- त्यांच्या स्वत:चे वेगळे वेगळे व्यक्ती आणि संस्कृती असतात.\n- त्यांच्या संस्कृती विकसित करण्यासाठी ते स्वत:चे वेगळे वेगळे संस्कृती विकसित करणारे.\n- त्यांच्या संस्कृती विकसित करण्यासाठी ते स्वत:चे वेगळे वेगळे संस्कृती विकसित करणारे.\n- त्यांच्य",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 1.9502430328130669
+  },
+  {
+    "id": "flores_mr_en_dev_79",
+    "source": "आफ्रिकेच्या बाहेरील सर्व स्थानांसाठी अतिरिक्त व्हिसा, निर्गमन कर, भू वाहतूक इत्यादीचा वाढीव खर्च मोजण्यास विसरू नका.",
+    "target": "Don't forget to add in the extra costs of additional visas, departure taxes, ground transportation, etc. for all those places outside of Africa.",
+    "output": "Marathi: Africa outside of which extra cost of visa, travel, and land transportation is to be reduced.",
+    "generation": "Marathi: Africa outside of which extra cost of visa, travel, and land transportation is to be reduced.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 31.167919742864587
+  },
+  {
+    "id": "flores_mr_en_dev_80",
+    "source": "चीनने मागील ३ दशकांत अधिकृतपणे कम्युनिस्ट राज्य असूनही मार्केट इकोनॉमी विकसित केली आहे.",
+    "target": "During the last three decades, despite officially remaining a communist state, China has developed a market economy.",
+    "output": "Marathi: China has been governing the previous three decades with a communist regime, and has developed a market economy.",
+    "generation": "Marathi: China has been governing the previous three decades with a communist regime, and has developed a market economy.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 55.49748598672609
+  },
+  {
+    "id": "flores_mr_en_dev_81",
+    "source": "2010 मध्ये राष्ट्रीयकरण केले असताना सध्याची हाय स्ट्रीट बँक नॉर्दर्न रॉक पीएलसी ही ‘बॅड बँक’, नॉर्दर्न रॉक (अ‍ॅसेट मॅनेजमेंट) पासून विभक्त झाली.",
+    "target": "In 2010, while nationalised, the current high street bank Northern Rock plc was split from the ‘bad bank’, Northern Rock (Asset Management).",
+    "output": "Marathi: 2010 मध्ये राष्ट्रीयकरण केले असताना सध्याची हाय स्ट्रीट बँक नॉर्दर्न रॉक पीएलसी ही ‘बॅड बँक’, नॉर्दर्न रॉक (अ‍ॅसेट मॅनेजमेंट) पासून विभक्त झाली.",
+    "generation": "Marathi: 2010 मध्ये राष्ट्रीयकरण केले असताना सध्याची हाय स्ट्रीट बँक नॉर्दर्न रॉक पीएलसी ही ‘बॅड बँक’, नॉर्दर्न रॉक (अ‍ॅसेट मॅनेजमेंट) पासून विभक्त झाली.",
+    "finish_reason": "eos",
+    "n_new_tokens": 90,
+    "chrf_pp": 4.83954633522798
+  },
+  {
+    "id": "flores_mr_en_dev_82",
+    "source": "त्या म्हणाल्या, ''त्वरित हल्ला होण्याची शक्यता वर्तवण्यासाठी कोणतीही गुप्तचर यंत्रणा नाही.",
+    "target": "She said, \"There is no intelligence to suggest that an attack is expected imminently.",
+    "output": "Marathi: त्या म्हणाल्या, \"त्वरित हल्ला होण्याची शक्यता वर्तवण्यासाठी कोणतीही गुप्तचर यंत्रणा नाही.\"",
+    "generation": "Marathi: त्या म्हणाल्या, \"त्वरित हल्ला होण्याची शक्यता वर्तवण्यासाठी कोणतीही गुप्तचर यंत्रणा नाही.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 55,
+    "chrf_pp": 4.292892840344803
+  },
+  {
+    "id": "flores_mr_en_dev_83",
+    "source": "\"18 मार्च 1965 रोजी त्याने अवकाश यानाच्या बाहेर बारा मिनिटांपेक्षा अधिक राहून सर्वप्रथम मानवी एक्स्ट्राव्हेईक्युलर अॅक्टिविटी (इव्हीए) किंवा \"\"स्पेसवॉक\"\" केली. \"",
+    "target": "On March 18, 1965, he performed the first manned extravehicular activity (EVA), or \"spacewalk\", remaining alone outside the spacecraft for just over twelve minutes.",
+    "output": "Marathi: \"18 मार्च 1965 रोजी त्याने अवकाश यानाच्या बाहेर बारा मिनिटांपेक्षा अधिक राहून सर्वप्रथम मानवी एक्स्ट्राव्हेईक्युलर अॅक्टिविटी (इवीए) किंवा \"\"स्पेसवॉक\"\" केली. \"\n\nEnglish: \"On 18 March 1965, he performed the first human extravehicular activity (EVA) or \"spacewalk\" for a longer period than 18 minutes.",
+    "generation": "Marathi: \"18 मार्च 1965 रोजी त्याने अवकाश यानाच्या बाहेर बारा मिनिटांपेक्षा अधिक राहून सर्वप्रथम मानवी एक्स्ट्राव्हेईक्युलर अॅक्टिविटी (इवीए) किंवा \"\"स्पेसवॉक\"\" केली. \"\n\nEnglish: \"On 18 March 1965, he performed the first human extravehicular activity (EVA) or \"spacewalk\" for a longer period than 18 minutes.",
+    "finish_reason": "eos",
+    "n_new_tokens": 131,
+    "chrf_pp": 42.36335429853918
+  },
+  {
+    "id": "flores_mr_en_dev_84",
+    "source": "\"रोगालँड आणि अग्देरमध्ये त्यांना सामान्यतः \"\"हेई\"\" म्हटले जाते ज्याचा अर्थ हेदरने आच्छादित वृक्षविरहित मूरलँड असा आहे. \"",
+    "target": "In Rogaland and Agder they are usually called \"hei\" meaning a treeless moorland often covered in heather.",
+    "output": "Marathi: \"Rogalānd and Agdēram are generally called 'Hedera' due to the fact that the Hedera tree is a treeless, non-mural landscape. \"",
+    "generation": "Marathi: \"Rogalānd and Agdēram are generally called 'Hedera' due to the fact that the Hedera tree is a treeless, non-mural landscape. \"",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 32.851771719328866
+  },
+  {
+    "id": "flores_mr_en_dev_85",
+    "source": "विश्वास ठेवणारा थेट अनुभव, अंतर्ज्ञान किंवा दैवी वास्तविकता/देवता किंवा आहाराची अंतर्दृष्टी शोधतो.",
+    "target": "The believer seeks a direct experience, intuition, or insight into divine reality/the deity or dieties.",
+    "output": "Marathi: \nविश्वास ठेवणारा थेट अनुभव, अंतर्ज्ञान किंवा दैवी वास्तविकता/देवता किंवा आहाराची अंतर्दृष्टी शोधतो.",
+    "generation": "Marathi: \nविश्वास ठेवणारा थेट अनुभव, अंतर्ज्ञान किंवा दैवी वास्तविकता/देवता किंवा आहाराची अंतर्दृष्टी शोधतो.",
+    "finish_reason": "eos",
+    "n_new_tokens": 61,
+    "chrf_pp": 2.8115202228832663
+  },
+  {
+    "id": "flores_mr_en_dev_86",
+    "source": "\"\"\"सुदैवाने मला काहीही झाले नाही पण लोक बाहेर पडण्यासाठी खिडक्या फोडण्याचा प्रयत्न करताना मला एक धक्कादायक दृश्य दिसले.\"\"\"",
+    "target": "\"Luckily nothing happened to me, but I saw a macabre scene, as people tried to break windows in order to get out.",
+    "output": "Here is the translation of the Marathi text to English:\n\n\"Although fate had not brought me anything, the people outside were trying to open the door, and I saw a thrilling scene.\"\n\nNote: The translation is literal and may not capture the nuances of the original Marathi text.",
+    "generation": "Here is the translation of the Marathi text to English:\n\n\"Although fate had not brought me anything, the people outside were trying to open the door, and I saw a thrilling scene.\"\n\nNote: The translation is literal and may not capture the nuances of the original Marathi text.",
+    "finish_reason": "eos",
+    "n_new_tokens": 57,
+    "chrf_pp": 23.596506738337172
+  },
+  {
+    "id": "flores_mr_en_dev_87",
+    "source": "तुर्कीचा भूप्रदेश 1,600 किलोमीटर्सहून (1,000 मैल) लांब आणि 800 किमी (500 मैल) रुंद, साधारण चौकोनी आकाराचा आहे.",
+    "target": "The territory of Turkey is more than 1,600 kilometres (1,000 mi) long and 800 km (500 mi) wide, with a roughly rectangular shape.",
+    "output": "Marathi: The Turkic territory is 1,600 km to 1,000 miles long and 800 km to 500 miles wide, with a common rectangular shape.",
+    "generation": "Marathi: The Turkic territory is 1,600 km to 1,000 miles long and 800 km to 500 miles wide, with a common rectangular shape.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 51.60142410584121
+  },
+  {
+    "id": "flores_mr_en_dev_88",
+    "source": "हे तुमची विशिष्ट स्वारस्ये आणि/किंवा प्रतिबंध यांच्यासाठी सर्वात अनुरूप जहाज शोधणे सुनिश्चित करेल.",
+    "target": "This will ensure that your particular interests and/or constraints are matched with the ship most suitable to them.",
+    "output": "Marathi: \"तुम्ही विशिष्ट स्वारस्य आणि/किंवा प्रतिबंधांच्या संदर्भात सर्वात अनुरूप जहाज शोधणे सुनिश्चित करेल.\"\n\nTranslation: \"It will be the most suitable vessel to search for your unique characteristics and/or restrictions.\"",
+    "generation": "Marathi: \"तुम्ही विशिष्ट स्वारस्य आणि/किंवा प्रतिबंधांच्या संदर्भात सर्वात अनुरूप जहाज शोधणे सुनिश्चित करेल.\"\n\nTranslation: \"It will be the most suitable vessel to search for your unique characteristics and/or restrictions.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 77,
+    "chrf_pp": 26.703722519896182
+  },
+  {
+    "id": "flores_mr_en_dev_89",
+    "source": "सत्तेचे संतुलन ही एक व्यवस्था आहे ज्यामध्ये युरोपिय राष्ट्रांनी सर्व युरोपिय राज्यांची राष्ट्रीय सार्वभौमता राखण्याची मागणी केली आहे.",
+    "target": "The balance of power was a system in which European nations sought to maintain the national sovereignty of all European states.",
+    "output": "Marathi: The balance of power is a system in which European nations have demanded the recognition of the national sovereignty of all European countries.",
+    "generation": "Marathi: The balance of power is a system in which European nations have demanded the recognition of the national sovereignty of all European countries.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 71.19116148472045
+  },
+  {
+    "id": "flores_mr_en_dev_90",
+    "source": "\"आम्हाला असलेल्या माहितीप्रमाणे, टायटनपेक्षा जास्त गतिशीलता दाखवणारा एकच ग्रह आहे आणि त्याचे नाव पृथ्वी आहे,\"\" स्टोफानने पुढे सांगितले.\"",
+    "target": "As far as we know, there is only one planetary body that displays more dynamism than Titan, and its name is Earth,\" added Stofan.",
+    "output": "Marathi: \"आमच्या प्रत्यक्ष अनुभवानुसार, टायटनापेक्षा जास्त गतिशीलता दाखवणारा एकच ग्रह आहे आणि त्याचे नाव पृथ्वी आहे,\"\" स्टोफानने पुढे सांगितले.\n\nTranslation: \"According to our direct experience, the only planet that surpasses Titan in terms of speed is, and its name is Earth,\" Stoffen said.",
+    "generation": "Marathi: \"आमच्या प्रत्यक्ष अनुभवानुसार, टायटनापेक्षा जास्त गतिशीलता दाखवणारा एकच ग्रह आहे आणि त्याचे नाव पृथ्वी आहे,\"\" स्टोफानने पुढे सांगितले.\n\nTranslation: \"According to our direct experience, the only planet that surpasses Titan in terms of speed is, and its name is Earth,\" Stoffen said.",
+    "finish_reason": "eos",
+    "n_new_tokens": 115,
+    "chrf_pp": 30.12770807734202
+  },
+  {
+    "id": "flores_mr_en_dev_91",
+    "source": "वर नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची आणि शिकण्याची क्षमता अशा प्रकारे बदलली.",
+    "target": "As the ability to obtain knowledge and to learn changed in such a way as mentioned above the base rate at which knowledge was obtained changed.",
+    "output": "Marathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची आणि शिकण्याची क्षमता अशा प्रकारे बदलली.\n\nTranslation: \nMarathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची क्षमता बदलली.\nEnglish: \nTranslation: \nEnglish: \nMarathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची क्षमता बदलली.\nEnglish: \nTranslation: \nEnglish: \nMarathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळ",
+    "generation": "Marathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची आणि शिकण्याची क्षमता अशा प्रकारे बदलली.\n\nTranslation: \nMarathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची क्षमता बदलली.\nEnglish: \nTranslation: \nEnglish: \nMarathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची क्षमता बदलली.\nEnglish: \nTranslation: \nEnglish: \nMarathi: वार नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळ",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 6.038963833813189
+  },
+  {
+    "id": "flores_mr_en_dev_92",
+    "source": "एखाद्या विमानतळावर किंवा गर्दीच्या वर ड्रोन उडवणे ही नेहमीच वाईट कल्पना आहे, जरी ते तुमच्या भागात बेकायदेशीर नसले तरी.",
+    "target": "Flying a drone near an airport or over a crowd is almost always a bad idea, even if it's not illegal in your area.",
+    "output": "Marathi: \"एक विमानालयावर किंवा गर्दीच्या वर ड्रोन उडवणे हे नेहमी वाईट कल्पना आहे, तरी ते तुमच्या भागात बेकायदेशीर नसले तरी.\"",
+    "generation": "Marathi: \"एक विमानालयावर किंवा गर्दीच्या वर ड्रोन उडवणे हे नेहमी वाईट कल्पना आहे, तरी ते तुमच्या भागात बेकायदेशीर नसले तरी.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 66,
+    "chrf_pp": 1.829692027358083
+  },
+  {
+    "id": "flores_mr_en_dev_93",
+    "source": "दिलेल्या भौगोलिक क्षेत्रामध्ये आढळणाऱ्या विशिष्ट प्रजातींच्या जीवांचा संग्रह म्हणजे लोकसंख्या.",
+    "target": "A population is the collection of organisms of a particular species within a given geographic area.",
+    "output": "Marathi: \"दिलेल्या भौगोलिक क्षेत्रामध्ये आढळणाऱ्या विशिष्ट प्रजातींच्या जीवांचा संग्रह म्हणजे लोकसंख्या.\"",
+    "generation": "Marathi: \"दिलेल्या भौगोलिक क्षेत्रामध्ये आढळणाऱ्या विशिष्ट प्रजातींच्या जीवांचा संग्रह म्हणजे लोकसंख्या.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 63,
+    "chrf_pp": 1.8971055984289116
+  },
+  {
+    "id": "flores_mr_en_dev_94",
+    "source": "काळा समुद्र आणि कॅप्सियन समुद्र जिंकण्यासाठी वायकिंग्जनी रशियन जलमार्गांचा वापर केला. यापैकी काही मार्ग अद्याप वापरता येतात. विशेष परवान्यांसाठी संभाव्य गरज तपासून पाहा, जी मिळणे अवघड असते.",
+    "target": "Vikings used the Russian waterways to get to the Black Sea and Caspian Sea. Parts of these routes can still be used. Check possible need for special permits, which may be difficult to get.",
+    "output": "Marathi: काळा समुद्र आणि कॅप्सियन समुद्र जिंकण्यासाठी वायकिंग्जनी रशियन जलमार्गांचा वापर केला. यापैकी काही मार्ग अद्याप वापरता येतात. विशेष परवान्यांसाठी संभाव्य गरज तपासून पाहा, जी मिळणे अवघड असते.",
+    "generation": "Marathi: काळा समुद्र आणि कॅप्सियन समुद्र जिंकण्यासाठी वायकिंग्जनी रशियन जलमार्गांचा वापर केला. यापैकी काही मार्ग अद्याप वापरता येतात. विशेष परवान्यांसाठी संभाव्य गरज तपासून पाहा, जी मिळणे अवघड असते.",
+    "finish_reason": "eos",
+    "n_new_tokens": 112,
+    "chrf_pp": 2.465032894319657
+  },
+  {
+    "id": "flores_mr_en_dev_95",
+    "source": "ते खालून पाहिले तर खूपच कठीण वाटते आणि तो खरंच तीव्र आणि अवघड चढ आहे, परंतु चांगल्यापैकी तंदुरुस्त व्यक्ती तो 45 मिनिटात सर करू शकतील.",
+    "target": "It looks a bit daunting from below, and it is a steep and difficult ascent, but most reasonably fit persons should be able to make it in about 45 minutes.",
+    "output": "Marathi: \"If you have seen them before, it is very difficult and not at all easy to climb, but the best among them can climb in 45 minutes.\"",
+    "generation": "Marathi: \"If you have seen them before, it is very difficult and not at all easy to climb, but the best among them can climb in 45 minutes.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 25.477135234449122
+  },
+  {
+    "id": "flores_mr_en_dev_96",
+    "source": "वायू स्वरूपातील नायट्रोजनमध्ये देखील द्रव नायट्रोजनसारखेच गुणधर्म असतात. द्रव अवस्थेत तो घट्टसर असतो, परंतु रेणू समान स्वरूपाचेच असतात.",
+    "target": "Nitrogen as a gas still has the same properties as liquid nitrogen. The liquid state is denser but the molecules are still the same.",
+    "output": "Marathi: The gaseous form of nitrous oxide contains also liquid nitrous oxide. In the liquid state, it is a fine powder, but the ring form is the same as the ring form in the gaseous state.",
+    "generation": "Marathi: The gaseous form of nitrous oxide contains also liquid nitrous oxide. In the liquid state, it is a fine powder, but the ring form is the same as the ring form in the gaseous state.",
+    "finish_reason": "eos",
+    "n_new_tokens": 48,
+    "chrf_pp": 36.25410517559679
+  },
+  {
+    "id": "flores_mr_en_dev_97",
+    "source": "हज यात्रेच्या आदल्यादिवशी पवित्र शहराला भेट देण्यासाठी आलेल्या अनेक यात्रेकरूंना या इमारतीमध्ये ठेवण्यात आले होते.",
+    "target": "The building housed a number of pilgrims who came to visit the holy city at the eve of hajj pilgrimage.",
+    "output": "Marathi: हाज यात्रेच्या आदल्यादिवशी पवित्र शहराला भेट देण्यासाठी आलेल्या अनेक यात्रेकरूंना या इमारतीमध्ये ठेवण्यात आले होते.",
+    "generation": "Marathi: हाज यात्रेच्या आदल्यादिवशी पवित्र शहराला भेट देण्यासाठी आलेल्या अनेक यात्रेकरूंना या इमारतीमध्ये ठेवण्यात आले होते.",
+    "finish_reason": "eos",
+    "n_new_tokens": 65,
+    "chrf_pp": 1.892259692003722
+  },
+  {
+    "id": "flores_mr_en_dev_98",
+    "source": "मंदिरात प्रवेश करण्यासाठी अंगकोर पासची आवश्यकता आहे जेणेकरून टोन्ली सॅपकडे जात असताना आपला पासपोर्ट सोबत आणण्यास विसरू नका.",
+    "target": "The Angkor Pass is needed to enter the temple so do not forget to bring your passport along when heading to Tonle Sap.",
+    "output": "Marathi: मंदिरात प्रवेश करण्यासाठी अंगकोर पासची आवश्यकता आहे जेणेकरून टोन्ली सॅपकडे जात असताना आपला पासपोर्ट सोबत आणण्यास विसरू नका.",
+    "generation": "Marathi: मंदिरात प्रवेश करण्यासाठी अंगकोर पासची आवश्यकता आहे जेणेकरून टोन्ली सॅपकडे जात असताना आपला पासपोर्ट सोबत आणण्यास विसरू नका.",
+    "finish_reason": "eos",
+    "n_new_tokens": 73,
+    "chrf_pp": 1.5448987659150413
+  },
+  {
+    "id": "flores_mr_en_dev_99",
+    "source": "त्यानंतर लाइट बल्ब बदलणे आवश्यक आहे. लाइट बल्ब बदलताना काळजी घेणे आवश्यक आहे.",
+    "target": "The light bulb then needs replacing. It is necessary to be careful in replacing the light bulb.",
+    "output": "Marathi: त्यानंतर लाइट बल्ब बदलणे आवश्यक आहे. लाइट बल्ब बदलताना काळजी घेणे आवश्यक आहे.",
+    "generation": "Marathi: त्यानंतर लाइट बल्ब बदलणे आवश्यक आहे. लाइट बल्ब बदलताना काळजी घेणे आवश्यक आहे.",
+    "finish_reason": "eos",
+    "n_new_tokens": 40,
+    "chrf_pp": 2.9550674373267314
+  },
+  {
+    "id": "flores_mr_en_dev_100",
+    "source": "सावधान: लहान शहरातील बार हे बाहेरील राज्यातील भेट देणाऱ्यांच्या दृष्टीने वेळ घालवण्यासाठी नेहमीच चांगल्या जागा नसतात.",
+    "target": "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out.",
+    "output": "Marathi: \n  सावधान: लहान शहरातील बार हे बाहेरील राज्यातील भेट देणाऱ्यांच्या दृष्टीने वेळ घालवण्यासाठी नेहमीच चांगल्या जागा नसतात.",
+    "generation": "Marathi: \n  सावधान: लहान शहरातील बार हे बाहेरील राज्यातील भेट देणाऱ्यांच्या दृष्टीने वेळ घालवण्यासाठी नेहमीच चांगल्या जागा नसतात.",
+    "finish_reason": "eos",
+    "n_new_tokens": 72,
+    "chrf_pp": 2.9379738208876063
+  },
+  {
+    "id": "flores_mr_en_dev_101",
+    "source": "\"WNED बफेलो (इंद्रधनुष्याचे मुख्य स्टेशन वाचणे) मधील जॉन ग्रँट म्हणाले, \"\"इंद्रधनुष्य वाचन मुलांनी का वाचायचे ते शिकवले,... वाचनाची आवड - [कार्यक्रम] मुलांना पुस्तक निवडण्यास आणि वाचण्यास प्रोत्साहित केले.\"\"\"",
+    "target": "John Grant, from WNED Buffalo (Reading Rainbow's home station) said \"Reading Rainbow taught kids why to read,... the love of reading — [the show] encouraged kids to pick up a book and to read.\"",
+    "output": "Marathi: \"WNED बफेलो (इंद्रधनुष्याचे मुख्य स्टेशन वाचणे) मधील जॉन ग्रँट म्हणाले, \"\"इंद्रधनुष्य वाचन मुलांनी का वाचायचे ते शिकवले,... वाचनाची आवड - [कार्यक्रम] मुलांना पुस्तक निवडण्यास आणि वाचण्यास प्रोत्साहित केले.\"",
+    "generation": "Marathi: \"WNED बफेलो (इंद्रधनुष्याचे मुख्य स्टेशन वाचणे) मधील जॉन ग्रँट म्हणाले, \"\"इंद्रधनुष्य वाचन मुलांनी का वाचायचे ते शिकवले,... वाचनाची आवड - [कार्यक्रम] मुलांना पुस्तक निवडण्यास आणि वाचण्यास प्रोत्साहित केले.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 119,
+    "chrf_pp": 5.324308693139987
+  },
+  {
+    "id": "flores_mr_en_dev_102",
+    "source": "छायाचित्रकारासाठी वन्यजीवन हा सर्वात आव्हानात्मक विषय आहे तसेच याकरिता त्यांना चांगले नशीब, संयम, अनुभव आणि चांगली उपकरणे या सर्व गोष्टी आवश्यक असतात.",
+    "target": "Wildlife is among the most challenging motifs for a photographer, and needs a combination of good luck, patience, experience and good equipment.",
+    "output": "Marathi: \"चायाचित्रकारांचे सर्वात आव्हानात्मक विषय वन्यजीवन आहे आणि त्यांना चांगले नशीब, संयम, अनुभव आणि चांगली उपकरणे या सर्व गोष्टी आवश्यक असतात.\"",
+    "generation": "Marathi: \"चायाचित्रकारांचे सर्वात आव्हानात्मक विषय वन्यजीवन आहे आणि त्यांना चांगले नशीब, संयम, अनुभव आणि चांगली उपकरणे या सर्व गोष्टी आवश्यक असतात.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 76,
+    "chrf_pp": 2.1738131684785578
+  },
+  {
+    "id": "flores_mr_en_dev_103",
+    "source": "या वेबसाईट ने खूप लक्ष वेधून घेतले आहे, विशेषत: शैक्षणिक सेटिंग मध्ये.",
+    "target": "These websites have gotten a lot of attention, especially in the education setting.",
+    "output": "Marathi: This website has taken a lot of effort, specifically in the academic setting.\n\nNote: The translation is accurate, but the original text is quite specific about the academic setting, which is not typically found in English.",
+    "generation": "Marathi: This website has taken a lot of effort, specifically in the academic setting.\n\nNote: The translation is accurate, but the original text is quite specific about the academic setting, which is not typically found in English.",
+    "finish_reason": "eos",
+    "n_new_tokens": 45,
+    "chrf_pp": 35.67089445876332
+  },
+  {
+    "id": "flores_mr_en_dev_104",
+    "source": "सुंदर चेहऱ्याच्या मा याच्याकडे मुख्य खेळापेक्षा शैलीच अधिक असल्याचा युक्तिवाद सेह हिने केला होता.",
+    "target": "Hsieh also argued that the photogenic Ma was more style than substance.",
+    "output": "Marathi: \"Sundar chehre ka ma yachya mukhi khel apase shaili adhik asal asal hain. Seh hain kile.\"",
+    "generation": "Marathi: \"Sundar chehre ka ma yachya mukhi khel apase shaili adhik asal asal hain. Seh hain kile.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 11.969951195684073
+  },
+  {
+    "id": "flores_mr_en_dev_105",
+    "source": "घोडदळ हे घोड्यांच्या पाठीवरून लढणारे सैन्य आहे. तेव्हा खोगीरांचा शोध लागलेला नसल्याने असिरियन घोडदळ त्यांच्या खोगीर नसलेल्या घोड्यांच्या पाठीवरून लढले.",
+    "target": "A cavalry is an army that fights on horseback. The saddle had not yet been invented, so the Assyrian cavalry fought on the bare backs of their horses.",
+    "output": "Marathi: The horsemen are the armies of the horse. When the horsemen were not found, the Assyrians attacked the horses that were not found by them.",
+    "generation": "Marathi: The horsemen are the armies of the horse. When the horsemen were not found, the Assyrians attacked the horses that were not found by them.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 26.675226254396573
+  },
+  {
+    "id": "flores_mr_en_dev_106",
+    "source": "त्या लिंगुआ फ्रँकासपासून भिन्न आहेत, ज्या नैसर्गिक किंवा हातवाऱ्यांचा उपयोग असलेल्या भाषा आहेत ज्या इतर भाषिकांच्या दरम्यानचे संवादाचे साधन म्हणून एका कारणाने किंवा इतर कारणास्तव प्रबळ बनतात.",
+    "target": "They are separate from lingua francas, which are natural or organic languages that become dominant for one reason or another as means of communication between speakers of other languages.",
+    "output": "Marathi: The linguistic varieties of Frankish from which they are different, which are used for natural or spoken languages, are being used by other languages in one reason or other.",
+    "generation": "Marathi: The linguistic varieties of Frankish from which they are different, which are used for natural or spoken languages, are being used by other languages in one reason or other.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 40.65434215732217
+  },
+  {
+    "id": "flores_mr_en_dev_107",
+    "source": "आपण ज्याच्याद्वारे बुक करता त्या एजंटची खात्री करा की तो विविध प्रकारचे जहाजांचे चांगले ज्ञान असलेले गॅलापागोस तज्ञ आहे.",
+    "target": "Be sure the agent through whom you book is a Galapagos specialist with a good knowledge of a wide variety of ships.",
+    "output": "Here's the translation of the Marathi text to English:\n\n\"We need to register the person who opens the book with them, so that they have good knowledge of Galapagos experts in various types of ships.\"",
+    "generation": "Here's the translation of the Marathi text to English:\n\n\"We need to register the person who opens the book with them, so that they have good knowledge of Galapagos experts in various types of ships.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 33.696452206815394
+  },
+  {
+    "id": "flores_mr_en_dev_108",
+    "source": "कॅप्सूल बरीचशी आकाशातून जाणाऱ्या उल्केप्रमाणे दिसेल.",
+    "target": "The capsule will look much like a shooting star going across the sky.",
+    "output": "Marathi: Capsule passing by the clouds in the sky will be seen.",
+    "generation": "Marathi: Capsule passing by the clouds in the sky will be seen.",
+    "finish_reason": "eos",
+    "n_new_tokens": 16,
+    "chrf_pp": 24.57018696620154
+  },
+  {
+    "id": "flores_mr_en_dev_109",
+    "source": "दूरच्या वस्तू अधिक जवळ आणि मोठ्या दिसण्यासाठी या दुर्बिणींमध्ये 2 लेन्सचे संयोजन वापरले गेले होते.",
+    "target": "These telescopes used a combination of two lenses to make distant objects appear both nearer and larger.",
+    "output": "Marathi: The 2 lens combination used in these telescopes was to get closer and larger observations.\nEnglish:",
+    "generation": "Marathi: The 2 lens combination used in these telescopes was to get closer and larger observations.\nEnglish:",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 39.092929875631576
+  },
+  {
+    "id": "flores_mr_en_dev_110",
+    "source": "दरवर्षी ऑक्टोबरच्या सुमारास जवळपास 1.5 दशलक्ष शाकाहारी प्राणी पावसासाठी उत्तरेकडच्या टेकड्यांमधून मारा नदी ओलांडून दक्षिणेकडील मैदानाकडे जातात.",
+    "target": "Every year around October nearly 1.5 million herbivores travel towards the southern plains, crossing the Mara River, from the northern hills for the rains.",
+    "output": "Marathi: Every year, around October, the animals from the nearby 1.5 lakh tree-lined river Marga flow into the south bank of the river, from the forest areas.",
+    "generation": "Marathi: Every year, around October, the animals from the nearby 1.5 lakh tree-lined river Marga flow into the south bank of the river, from the forest areas.",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 39.12416630807187
+  },
+  {
+    "id": "flores_mr_en_dev_111",
+    "source": "हे पेज फक्त एक वेबअॅड्रेस देऊन सहजरीत्या अॅक्सेस करता येते, त्यामुळे कीबोर्ड वापरण्यात किंवा स्पेलिंग लिहिण्यात समस्या असणाऱ्या मुलांसाठी हे लक्षात ठेवणे आणि टाईप करणे सोपे करते.",
+    "target": "This page can easily be accessed by providing just one web address, which makes it easy to remember and easy to type in for students who may have trouble using the keyboard or with spelling.",
+    "output": "Marathi: This page is only a website address to be accessed, so that keyboard usage or spelling errors are not a problem for the children.",
+    "generation": "Marathi: This page is only a website address to be accessed, so that keyboard usage or spelling errors are not a problem for the children.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 29.891767117506014
+  },
+  {
+    "id": "flores_mr_en_dev_112",
+    "source": "या आरोपांनंतरही, मा याने चीनच्या भूमीबरोबर असलेले घनिष्ट संबंध सिद्ध करत एका स्पर्धेमध्ये सहज विजय मिळवला.",
+    "target": "Despite these accusations, Ma won handily on a platform advocating closer ties with the Chinese mainland.",
+    "output": "After this accusation, the mother has decided to establish a close relationship with China on the basis of the dense connection between the mother and the land.",
+    "generation": "After this accusation, the mother has decided to establish a close relationship with China on the basis of the dense connection between the mother and the land.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 27.789476191861866
+  },
+  {
+    "id": "flores_mr_en_dev_113",
+    "source": "ACMA ला असेही आढळले की व्हिडीओ इंटरनेटवर प्रसारित होऊनही, बिग ब्रदरच्या वेबसाइटवर मीडिया संग्रहित न केल्यामुळे बिग ब्रदरने ऑनलाइन आशय सेन्सॉरशिप कायद्याचे उल्लंघन केलेले नाही.",
+    "target": "The ACMA also found that despite the video being streamed on the Internet, Big Brother had not breached online content censorship laws as the media had not been stored on Big Brother's website.",
+    "output": "Marathi: ACMA ला असेही आढळले की व्हिडीओ इंटरनेटवर प्रसारित होऊनही, बिग ब्रदरच्या वेबसाइटवर मीडिया संगत न केल्यामुळे बिग ब्रदरने ऑनलाइन आशय सेन्सॉरशिप कायद्याचे उल्लंघन केलेले नाही.",
+    "generation": "Marathi: ACMA ला असेही आढळले की व्हिडीओ इंटरनेटवर प्रसारित होऊनही, बिग ब्रदरच्या वेबसाइटवर मीडिया संगत न केल्यामुळे बिग ब्रदरने ऑनलाइन आशय सेन्सॉरशिप कायद्याचे उल्लंघन केलेले नाही.",
+    "finish_reason": "eos",
+    "n_new_tokens": 97,
+    "chrf_pp": 2.760825718140408
+  },
+  {
+    "id": "flores_mr_en_dev_114",
+    "source": "इतर स्कीईंग कार्यक्रम हे झान्ग्जीयाकु क्षेत्रामधील तैझीचेंग येथे होतील जे बीजिंग पासून 220 किमी (140 मैल) अंतरावर आहे.",
+    "target": "Other skiing events will be at the Taizicheng ski area in Zhangjiakou, about 220 km (140 miles) from Beijing.",
+    "output": "Other skiing courses will be held in the Zhangjike area, which is 220 km (140 miles) away from Beijing.",
+    "generation": "Other skiing courses will be held in the Zhangjike area, which is 220 km (140 miles) away from Beijing.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 53.7690518851063
+  },
+  {
+    "id": "flores_mr_en_dev_115",
+    "source": "आजकाल विमान प्रवासाचे आरक्षण क्वचितच थेट एयरलाईनद्वारे प्रथम शोध घेऊन आणि किंमतींची तुलना करुन केले जाते.",
+    "target": "Nowadays air travel is only rarely booked directly through the airline without first searching and comparing prices.",
+    "output": "Marathi: आजकल विमान प्रवासाचे आरक्षण क्वचितच थेट एयरलाईनद्वारे प्रथम शोध घेऊन आणि किंमतींची तुलना करुन केले जाते.\n\nTranslation: Recently, the air travel reservation is checked by first research and comparison of prices.",
+    "generation": "Marathi: आजकल विमान प्रवासाचे आरक्षण क्वचितच थेट एयरलाईनद्वारे प्रथम शोध घेऊन आणि किंमतींची तुलना करुन केले जाते.\n\nTranslation: Recently, the air travel reservation is checked by first research and comparison of prices.",
+    "finish_reason": "eos",
+    "n_new_tokens": 80,
+    "chrf_pp": 29.748714343902417
+  },
+  {
+    "id": "flores_mr_en_dev_116",
+    "source": "बहुतांश एजन्सीज बहुतांश नियमित बुकींग्ज घेण्यास इ्च्छुक असल्या तरी, अनेक एजंट्स विशिष्ट प्रकारचा प्रवास, कमी खर्चिक रेंजेस किंवा गंतव्यस्थानांमध्ये वाकबगार असतात.",
+    "target": "Although most agencies are willing to take on most regular bookings, many agents specialise in particular types of travel, budget ranges or destinations.",
+    "output": "Many agencies have expressed their desire to travel frequently, but many agencies have specific travel types, low-cost range or travel destinations.",
+    "generation": "Many agencies have expressed their desire to travel frequently, but many agencies have specific travel types, low-cost range or travel destinations.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 33.03001684604218
+  },
+  {
+    "id": "flores_mr_en_dev_117",
+    "source": "मृत्यूचे कारण यकृतातून सुरू झालेला पित्त नलिकेचा कर्करोग असल्याचे जाहीर करण्यात आले.",
+    "target": "The cause of death was announced as intrahepatic bile duct cancer.",
+    "output": "Marathi: मृत्यूचे कारण यकृतातून सुरू झालेला पित्त नलिकेचा कर्करोग असल्याचे जाहीर करण्यात आले.\n\nTranslation: The reason for death is the liver cancer that started from the liver tube.",
+    "generation": "Marathi: मृत्यूचे कारण यकृतातून सुरू झालेला पित्त नलिकेचा कर्करोग असल्याचे जाहीर करण्यात आले.\n\nTranslation: The reason for death is the liver cancer that started from the liver tube.",
+    "finish_reason": "eos",
+    "n_new_tokens": 65,
+    "chrf_pp": 16.838811116200127
+  },
+  {
+    "id": "flores_mr_en_dev_118",
+    "source": "हॉस्टेल प्रामुख्याने तरुण लोकांना - विशेषतः विशीतील पाहुण्यांना सेवा पुरवते, पण तुम्हाला तिथे अनेकदा वयाने अधिक असलेले प्रवासी दिसू शकतात.",
+    "target": "Hostels cater primarily to young people – a typical guest is in their twenties – but you can often find older travellers there too.",
+    "output": "Marathi: The hotel primarily serves young people - especially the guests from Vishit - but you can sometimes see older travelers there.",
+    "generation": "Marathi: The hotel primarily serves young people - especially the guests from Vishit - but you can sometimes see older travelers there.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 39.39730148869505
+  },
+  {
+    "id": "flores_mr_en_dev_119",
+    "source": "नमुना पुरेसा खोल, 5 मिमी (1/5 इंच) किंवा अधिक असावा आणि थंड तापमानात सामग्री पुरेशी मऊ असावी.",
+    "target": "The pattern should be deep enough, 5 mm (1/5 inch) or more, and the material soft enough in cold temperatures.",
+    "output": "Marathi: Nama pura khola, 5 mm (1/5 inch) ya adhik naavai, thanda aapna tappanatee sangee pureshi mune aavai.",
+    "generation": "Marathi: Nama pura khola, 5 mm (1/5 inch) ya adhik naavai, thanda aapna tappanatee sangee pureshi mune aavai.",
+    "finish_reason": "eos",
+    "n_new_tokens": 49,
+    "chrf_pp": 26.601135209807474
+  },
+  {
+    "id": "flores_mr_en_dev_120",
+    "source": "जेरुसलेम येथे कित्येक ऐतिहासिक, पुरातत्वशास्त्रीय आणि सांस्कृतिक स्थळे आहेत, त्याच बरोबर गजबजलेली आणि गर्दीची विक्री स्थाने, कॅफे आणि उपाहारगृहे आहेत.",
+    "target": "Jerusalem has many historic, archeological and cultural sites, along with vibrant and crowded shopping centers, cafés, and restaurants.",
+    "output": "Marathi: Jesus' town is home to several historic, archaeological and cultural sites, along with markets, cafes and food stores.",
+    "generation": "Marathi: Jesus' town is home to several historic, archaeological and cultural sites, along with markets, cafes and food stores.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 46.45667879568183
+  },
+  {
+    "id": "flores_mr_en_dev_121",
+    "source": "हिवाळया मध्ये उत्तर अमेरिकेमध्ये काही सर्वोत्तम स्कीइंगचा आनंद घ्या आणि उन्हाळ्यामध्ये अगदी खऱ्याखुऱ्या डोंगरी बायकिंग आजमावा.",
+    "target": "In the winter, enjoy some of the best skiing in North America, and in the summer try some authentic mountain biking.",
+    "output": "Marathi: Winter in the north of America is a great pleasure to enjoy and the summer in the north of America is a very exciting adventure.",
+    "generation": "Marathi: Winter in the north of America is a great pleasure to enjoy and the summer in the north of America is a very exciting adventure.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 31.476187727456047
+  },
+  {
+    "id": "flores_mr_en_dev_122",
+    "source": "जार्क दिवसाच्या आरंभी इटलीमध्ये कोवेरसियानो इथे हंगाम-पूर्व प्रशिक्षणादरम्यान सराव करत होता. बोलोनियाविरुद्ध रविवारी नियोजित एका सामन्यापूर्वी तो टीम हॉटेलमध्ये राहात होता.",
+    "target": "Jarque was practicing during pre-season training at Coverciano in Italy earlier in the day. He was staying in the team hotel ahead of a match planned for Sunday against Bolonia.",
+    "output": "Marathi: Jarka Diwas began in Italy, where the Covene virus was being tested in the pre-training phase. On Sunday, a team of hotels in the town of Bolonia, Italy, was staying.",
+    "generation": "Marathi: Jarka Diwas began in Italy, where the Covene virus was being tested in the pre-training phase. On Sunday, a team of hotels in the town of Bolonia, Italy, was staying.",
+    "finish_reason": "eos",
+    "n_new_tokens": 46,
+    "chrf_pp": 34.66493352728262
+  },
+  {
+    "id": "flores_mr_en_dev_123",
+    "source": "बहुतांश मार्गावर दगडी पायर्‍या घातल्या जातात आणि तीव्र उतारावर आधार देण्यासाठी स्टील केबल्स रेलिंग देतात.",
+    "target": "Stone steps are laid along most of the path, and in the steeper sections steel cables provide a supporting handrail.",
+    "output": "Many roads are covered with mud and they are used as a base for steel cables to hold the rails.",
+    "generation": "Many roads are covered with mud and they are used as a base for steel cables to hold the rails.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 24.001222639485125
+  },
+  {
+    "id": "flores_mr_en_dev_124",
+    "source": "तिसर्‍या क्रमांकावर, हॅमलिन वीस गुण मागे आहे, परंतु बॉयरपेक्षा पाच गुणांनी पुढे आहे. कहणे आणि ट्रूएक्स, ज्युनियर हे 2,220 आणि 2,207 गुणांसह अनुक्रमे पाचव्या आणि सहाव्या स्थानावर आहेत.",
+    "target": "In third, Hamlin is twenty points behind, but five ahead of Bowyer. Kahne and Truex, Jr. are fifth and sixth respectively with 2,220 and 2,207 points.",
+    "output": "Marathi: The third position, Hamlin has 2,220 and 2,207 points, but the 4th and 5th positions are held by 4,000 and 4,000 points respectively.",
+    "generation": "Marathi: The third position, Hamlin has 2,220 and 2,207 points, but the 4th and 5th positions are held by 4,000 and 4,000 points respectively.",
+    "finish_reason": "eos",
+    "n_new_tokens": 46,
+    "chrf_pp": 38.39626676971375
+  },
+  {
+    "id": "flores_mr_en_dev_125",
+    "source": "\"ओहूच्या गेजवर 6.34 इंचपर्यंत पडलेल्या पावसाचे वर्णन \"\"फायदेशीर\"\" म्हणून केले गेले होते.\"",
+    "target": "The precipitation, reaching 6.34 inches at a gauge on Oahu, was described as \"beneficial\".",
+    "output": "Marathi: \"Oohuchi gahe 6.34 inch parane padale lyayi pavaas ke varnan 'fayadee shir' minala kela gaye.\"\n\nTranslation: \nThe description of the rain on the 6.34 inch range was given the title \"Fayadee Shiri\" meaning \"Fayadee\" or \"Rainy\".",
+    "generation": "Marathi: \"Oohuchi gahe 6.34 inch parane padale lyayi pavaas ke varnan 'fayadee shir' minala kela gaye.\"\n\nTranslation: \nThe description of the rain on the 6.34 inch range was given the title \"Fayadee Shiri\" meaning \"Fayadee\" or \"Rainy\".",
+    "finish_reason": "eos",
+    "n_new_tokens": 82,
+    "chrf_pp": 21.978889892568322
+  },
+  {
+    "id": "flores_mr_en_dev_126",
+    "source": "या प्रकारच्या विचारसरणीचे लोक तार्किक विचार करू शकतात, पॅटर्न लक्षात ठेवू शकतात, समस्या सोडवू शकतात आणि वैज्ञानिक चाचण्यांवर काम करू शकतात.",
+    "target": "People with this type of thinking have logical thinking, are able to memorize patterns, solve problems and work on scientific tests.",
+    "output": "Marathi: This type of thinking is possible for people, to think patterns, to solve problems and to work on scientific experiments.",
+    "generation": "Marathi: This type of thinking is possible for people, to think patterns, to solve problems and to work on scientific experiments.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 52.174564913600676
+  },
+  {
+    "id": "flores_mr_en_dev_127",
+    "source": "लोकं खुर्च्यांनी काचेवर प्रहार करत होते, पंरतु तरीदेखील खिडक्या अतूट होत्या.",
+    "target": "People were hitting the panes with chairs, but the windows were unbreakable.",
+    "output": "Marathi: The people would throw stones at the windows of the houses. Even then, the windows were not broken.",
+    "generation": "Marathi: The people would throw stones at the windows of the houses. Even then, the windows were not broken.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 33.13221020059542
+  },
+  {
+    "id": "flores_mr_en_dev_128",
+    "source": "एका नैसर्गिकरीत्या सापडणाऱ्या एक पेशीय करेनिया ब्रेव्हीस या सजीवाच्या सामान्य पेक्षा अधिक प्रमाणामुळे लाल भरती होते.",
+    "target": "Red tide is caused by a higher than normal concentration of Karenia brevis, a naturally-occurring single-celled marine organism.",
+    "output": "Marathi: A one-natural occurrence of a private profession Breve is a living creature whose common is more than that of the ordinary.",
+    "generation": "Marathi: A one-natural occurrence of a private profession Breve is a living creature whose common is more than that of the ordinary.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 23.48922111413957
+  },
+  {
+    "id": "flores_mr_en_dev_129",
+    "source": "राष्ट्रपतीची प्रकृती स्थिर आहे, परंतु कित्येक दिवस त्याला घरात एकांतात ठेवले जाणार आहे.",
+    "target": "The president's condition is stable, though he will be isolated at home for several days.",
+    "output": "Marathi: राष्ट्रपतीची प्रकृती स्थिर आहे, परंतु कित्येक दिवस त्याला घरात एकांतात ठेवले जाणार आहे.",
+    "generation": "Marathi: राष्ट्रपतीची प्रकृती स्थिर आहे, परंतु कित्येक दिवस त्याला घरात एकांतात ठेवले जाणार आहे.",
+    "finish_reason": "eos",
+    "n_new_tokens": 47,
+    "chrf_pp": 3.4411113824042396
+  },
+  {
+    "id": "flores_mr_en_dev_130",
+    "source": "परवाने फक्त दऱ्यांच्या संरक्षणासाठी आहेत आणि ते महिना सुरू होण्याआधी चार महिने, महिन्याच्या १ल्या दिवशी उपलब्ध होतील.",
+    "target": "Permits are limited to protect the canyon, and become available on the 1st day of the month, four months prior to the start month.",
+    "output": "Marathi: \"Peranee kaamitkar daryaon ke srot mein aavashyak hai, aur vah mahinachay 4, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay",
+    "generation": "Marathi: \"Peranee kaamitkar daryaon ke srot mein aavashyak hai, aur vah mahinachay 4, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay 1 prati dwaara chare mahinachay, mahinachay",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 8.115993597750284
+  },
+  {
+    "id": "flores_mr_en_dev_131",
+    "source": "या श्रेणीतील काही अॅप्लिकेशन्स वापरकर्ता त्या वस्तूंकडे स्मार्टफोन दर्शवितो तेव्हा अगदी वास्तविक जगातील चिन्हे किंवा इतर वस्तूंवरील परदेशी भाषांमधील मजकूर अनुवादित देखील करू शकतात.",
+    "target": "Some of the applications in this category can even translate texts in foreign languages on signs or other objects in the real world when the user points the smartphone towards those objects.",
+    "output": "Marathi: In this range of applications, users can use the smartphone to point to the items in the list, and when they do, they can get real-life signs or other information in other languages.",
+    "generation": "Marathi: In this range of applications, users can use the smartphone to point to the items in the list, and when they do, they can get real-life signs or other information in other languages.",
+    "finish_reason": "eos",
+    "n_new_tokens": 41,
+    "chrf_pp": 41.992442516238015
+  },
+  {
+    "id": "flores_mr_en_dev_132",
+    "source": "बेल्जियम आणि स्वित्झर्लंडमध्ये बोलले जाणारे फ्रेंच भाषेचे प्रकार हे फ्रान्समध्ये बोलल्या जाणार्‍या फ्रेंचपेक्षा किंचित भिन्न आहेत, तरीही ते परस्पर समजून घेण्यास पुरेशे सारखेच आहेत.",
+    "target": "The varieties of French which are spoken in Belgium and Switzerland differ slightly from the French spoken in France, though they are similar enough to be mutually intelligible.",
+    "output": "Marathi: The French language varieties spoken in Belgium and Switzerland are not different from each other, but they are also similar to the French spoken in France.",
+    "generation": "Marathi: The French language varieties spoken in Belgium and Switzerland are not different from each other, but they are also similar to the French spoken in France.",
+    "finish_reason": "eos",
+    "n_new_tokens": 31,
+    "chrf_pp": 54.992387387506135
+  },
+  {
+    "id": "flores_mr_en_dev_133",
+    "source": "बर्मिंगहॅम क्राउन कोर्टामध्ये खटला चालला आणि ३ ऑगस्ट रोजी त्याचा निकाल लागला.",
+    "target": "The trial took place at Birmingham Crown Court and concluded on August 3.",
+    "output": "Marathi: बेरमिंगहॅम क्राउन कोर्टामध्ये खटला चालला आणि त्याचा निकाल ३ ऑगस्ट रोजी लागला.",
+    "generation": "Marathi: बेरमिंगहॅम क्राउन कोर्टामध्ये खटला चालला आणि त्याचा निकाल ३ ऑगस्ट रोजी लागला.",
+    "finish_reason": "eos",
+    "n_new_tokens": 54,
+    "chrf_pp": 2.457276379767643
+  },
+  {
+    "id": "flores_mr_en_dev_134",
+    "source": "जागतिक फलोत्पादन प्रदर्शने म्हणजे, फुलांचे प्रदर्शन, वनस्पतींची बाग आणि वनस्पतींशी संबंधित इतर गोष्टी यांचा विशेष कार्यक्रम होय.",
+    "target": "International Horticultural Expositions are specialised events which showcase floral displays, botanical gardens and anything else to do with plants.",
+    "output": "Marathi: \n  - जागतिक फलोत्पादन प्रदर्शने म्हणजे फुलांचे प्रदर्शन, वनस्पतींची बाग आणि वनस्पतींशी संबंधित इतर गोष्टी यांचा विशेष कार्यक्रम होय.\n  - वनस्पतींशी संबंधित इतर गोष्टी यांचा विशेष कार्यक्रम होय.",
+    "generation": "Marathi: \n  - जागतिक फलोत्पादन प्रदर्शने म्हणजे फुलांचे प्रदर्शन, वनस्पतींची बाग आणि वनस्पतींशी संबंधित इतर गोष्टी यांचा विशेष कार्यक्रम होय.\n  - वनस्पतींशी संबंधित इतर गोष्टी यांचा विशेष कार्यक्रम होय.",
+    "finish_reason": "eos",
+    "n_new_tokens": 106,
+    "chrf_pp": 2.345827517608066
+  },
+  {
+    "id": "flores_mr_en_dev_135",
+    "source": "बँडच्या मॅनेजमेंट कंपनी एचके मॅनेजमेंट इंक ने 20 सप्टेंबरला त्यांनी रद्द केल्यावर कोणतेही प्रारंभिक कारण दिले नाही परंतु दुसर्‍या दिवशी तार्किक कारणांना दोषी ठरविले.",
+    "target": "The band's management company, HK Management Inc., gave no initial reason when they canceled on September 20, but blamed logistical reasons by the next day.",
+    "output": "Marathi: Bandh Managemeent Company Hek Manegeement Inc. announced the cancellation of the bandh on 20 September, but no initial reason was given, but the authorities later declared the reason as \"Tarkik\" (Tarkik being a Marathi word for \"reason\" or \"cause\").",
+    "generation": "Marathi: Bandh Managemeent Company Hek Manegeement Inc. announced the cancellation of the bandh on 20 September, but no initial reason was given, but the authorities later declared the reason as \"Tarkik\" (Tarkik being a Marathi word for \"reason\" or \"cause\").",
+    "finish_reason": "eos",
+    "n_new_tokens": 66,
+    "chrf_pp": 36.248030313561756
+  },
+  {
+    "id": "flores_mr_en_dev_136",
+    "source": "पृथ्वीच्या पाठीवर आढळणारे काही दुर्मिळ दगड यूएस $११,००० पासून $२२,५०० पर्यंच प्रति औंस इतक्या दराने विकले जात आहेत, जी सोन्याच्या किमतीच्या १० पट जास्त आहे.",
+    "target": "Some of the rocks, which are very rare on Earth, are being sold from US$11,000 to $22,500 per ounce, which is about ten times more than the cost of gold.",
+    "output": "Marathi: पृथ्वीच्या पाठीवर आढळणारे काही दुर्मिळ दगड यूएस $11,000 पासून $22,500 पर्यंत प्रति औंस इतक्या दराने विकले जात आहेत, ज्यामध्ये सोन्याच्या किमतीच्या 10 पट जास्त आहेत.",
+    "generation": "Marathi: पृथ्वीच्या पाठीवर आढळणारे काही दुर्मिळ दगड यूएस $11,000 पासून $22,500 पर्यंत प्रति औंस इतक्या दराने विकले जात आहेत, ज्यामध्ये सोन्याच्या किमतीच्या 10 पट जास्त आहेत.",
+    "finish_reason": "eos",
+    "n_new_tokens": 99,
+    "chrf_pp": 8.346341995570858
+  },
+  {
+    "id": "flores_mr_en_dev_137",
+    "source": "11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.",
+    "target": "Just after 11:00, protesters blocked traffic on the northbound carriage in Whitehall.",
+    "output": "Marathi: 11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.\n\nTranslation: \nMarathi: 11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.\n\nEnglish: \nMarathi: 11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.\n\nTranslation: \n11:00 AM - The traffic on the road leading to the White Hall was blocked by the protesters.",
+    "generation": "Marathi: 11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.\n\nTranslation: \nMarathi: 11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.\n\nEnglish: \nMarathi: 11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.\n\nTranslation: \n11:00 AM - The traffic on the road leading to the White Hall was blocked by the protesters.",
+    "finish_reason": "eos",
+    "n_new_tokens": 204,
+    "chrf_pp": 23.894099077236632
+  },
+  {
+    "id": "flores_mr_en_dev_138",
+    "source": "\"तथापि, धोका पातळी मध्ये  गंभीर यापर्यंत घट याचा अर्थ असा होत नाही की एकंदर धोका टळला आहे.\"\"\"",
+    "target": "However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"",
+    "output": "Marathi: \"तसाची धोका पातळी मध्ये गंभीर यापर्यंत घट याचा अर्थ असा होत नाही की एकंदर धोका टळला आहे.\"\n\nTranslation: \"However, the danger level is not just the occurrence of a single incident of the danger.\"",
+    "generation": "Marathi: \"तसाची धोका पातळी मध्ये गंभीर यापर्यंत घट याचा अर्थ असा होत नाही की एकंदर धोका टळला आहे.\"\n\nTranslation: \"However, the danger level is not just the occurrence of a single incident of the danger.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 78,
+    "chrf_pp": 25.54824445357801
+  },
+  {
+    "id": "flores_mr_en_dev_139",
+    "source": "काही अभ्यास असे सूचित करतात की जागतिक महामारी होण्यापूर्वी हा रोग कमी प्राणघातक झाला पाहिजे, असे त्यांनी नमूद केले.",
+    "target": "Some studies suggest that the disease must become less lethal before it can cause a global epidemic, he noted.",
+    "output": "Marathi: \"काही अभ्यास असे सूचित करतात की जागतिक महामारी होण्यापूर्वी हा रोग कमी प्राणघातक झाल पाहिजे, असे त्यांनी नमूद केले.\"\n\nTranslation: \"Some experiments have shown that the disease was not fatal before the global pandemic, as they have indicated.\"",
+    "generation": "Marathi: \"काही अभ्यास असे सूचित करतात की जागतिक महामारी होण्यापूर्वी हा रोग कमी प्राणघातक झाल पाहिजे, असे त्यांनी नमूद केले.\"\n\nTranslation: \"Some experiments have shown that the disease was not fatal before the global pandemic, as they have indicated.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 89,
+    "chrf_pp": 27.77494280477236
+  },
+  {
+    "id": "flores_mr_en_dev_140",
+    "source": "त्या रात्री नवशिक्या निकोलस बॅकस्ट्रोमला विजयी गोल करण्यात ओव्हकिनचे प्रथम सहाय्य मिळाले.",
+    "target": "Ovechkin's first assist of the night was on the game-winning goal by rookie Nicklas Backstrom;",
+    "output": "Marathi: Tā rātī navashikyā Nikolās Bakstromalā vijayī gol karṇātā ovokincha prātima sahāyī mīlāla.",
+    "generation": "Marathi: Tā rātī navashikyā Nikolās Bakstromalā vijayī gol karṇātā ovokincha prātima sahāyī mīlāla.",
+    "finish_reason": "eos",
+    "n_new_tokens": 49,
+    "chrf_pp": 12.390021663482969
+  },
+  {
+    "id": "flores_mr_en_dev_141",
+    "source": "हा देश पांढरेशुभ्र वाळूंचे किनारे आणि पर्वताच्या लँडस्केपशिवाय अमेरिकेतील सर्वात जुन्या युरोपियन शहराचे माहेरघर असून सध्या हा सॅंटो डोमिंगोचा भाग आहे.",
+    "target": "Besides white sand beaches and mountain landscapes, the country is home to the oldest European city in the Americas, now part of Santo Domingo.",
+    "output": "Marathi: This country is the Paradise Beach, the coastline of the Pardesheshubri, and the landscape of the land sketched by the Valla, is the oldest European city in America, and is part of the San Antonio Domingo.",
+    "generation": "Marathi: This country is the Paradise Beach, the coastline of the Pardesheshubri, and the landscape of the land sketched by the Valla, is the oldest European city in America, and is part of the San Antonio Domingo.",
+    "finish_reason": "eos",
+    "n_new_tokens": 52,
+    "chrf_pp": 47.61473357169753
+  },
+  {
+    "id": "flores_mr_en_dev_142",
+    "source": "\"सामन्यानंतर, किंग ऑफ क्ले म्हणाला, \"\"मी सर्वांत महत्त्वाच्या स्पर्धेच्या अखेरच्या फेरीमध्ये परत आल्याबद्दल उत्साही आहे. मी इथे जिंकण्याचा प्रयत्न करण्यासाठी आलो आहे.\"\"\"",
+    "target": "After the match, King of Clay said, \"I am just excited about being back in the final rounds of the most important events. I am here to try to win this.\"",
+    "output": "Marathi: \"सामन्यानंतर, किंग ऑफ क्ले म्हणाला, \"\"मी सर्वांत महत्त्वाच्या स्पर्धेच्या अखेरच्या फेरीमध्ये परत आल्याबद्दल उत्साही आहे. मी इथे जिंकण्याचा प्रयत्न करण्यासाठी आलो आहे.\"",
+    "generation": "Marathi: \"सामन्यानंतर, किंग ऑफ क्ले म्हणाला, \"\"मी सर्वांत महत्त्वाच्या स्पर्धेच्या अखेरच्या फेरीमध्ये परत आल्याबद्दल उत्साही आहे. मी इथे जिंकण्याचा प्रयत्न करण्यासाठी आलो आहे.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 95,
+    "chrf_pp": 3.9674403544584664
+  },
+  {
+    "id": "flores_mr_en_dev_143",
+    "source": "लक्झेंबर्ग हा नेहमी तटस्थ राहण्याचा प्रयत्न करणारा देश आहे परंतु पहिल्या आणि दुसऱ्या दोन्ही महायुद्धात तो जर्मनीने व्यापला होता.",
+    "target": "Luxembourg has always tried to remain a neutral country but it was occupied in both World War I and World War II by Germany.",
+    "output": "Marathi: Lakhnagar is a country that has always tried to be neutral on the beach, but it was invaded by Germany in both World War I and World War II.",
+    "generation": "Marathi: Lakhnagar is a country that has always tried to be neutral on the beach, but it was invaded by Germany in both World War I and World War II.",
+    "finish_reason": "eos",
+    "n_new_tokens": 37,
+    "chrf_pp": 63.46362276208747
+  },
+  {
+    "id": "flores_mr_en_dev_144",
+    "source": "\"\"\"या जीवाश्माच्या आधारावर, याचा अर्थ विभाजन आण्विक पुराव्यांच्या अपेक्षेपेक्षा बरेच पूर्वीचे आहे.\"",
+    "target": "\"Based on this fossil, that means the split is much earlier than has been anticipated by the molecular evidence.",
+    "output": "Marathi: \"त्याच्या आधारावर, त्याचा अर्थ विभाजन आण्विक पुराव्यांच्या अपेक्षेपेक्षा बरेच पूर्वीचे आहे.\"\n\nTranslation: \"According to this, the meaning is that the division of fossil fuels is ahead of what is expected.\"",
+    "generation": "Marathi: \"त्याच्या आधारावर, त्याचा अर्थ विभाजन आण्विक पुराव्यांच्या अपेक्षेपेक्षा बरेच पूर्वीचे आहे.\"\n\nTranslation: \"According to this, the meaning is that the division of fossil fuels is ahead of what is expected.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 75,
+    "chrf_pp": 20.57718074822831
+  },
+  {
+    "id": "flores_mr_en_dev_145",
+    "source": "हा खेळ प्रामुख्याने द्वंद्व स्वरूपात खेळला जातो, 1 फेंसर दुसऱ्या खेळाडूसोबत द्वंद्व करतो.",
+    "target": "The sport is primarily played in a duel format, one fencer dueling another.",
+    "output": "Marathi: This game is mainly played in a competitive format, where 1 player competes against another player.",
+    "generation": "Marathi: This game is mainly played in a competitive format, where 1 player competes against another player.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 36.63547569419065
+  },
+  {
+    "id": "flores_mr_en_dev_146",
+    "source": "एकदा मरीनाला तुम्ही पोहोचला की खात्री झाली असे समजा. तुम्ही बोट वरुन रमतगमत प्रवास करणाऱ्या इतरांना भेटाल  आणि ते आपली माहिती तुमच्याशी सामायिक करतील.",
+    "target": "Be assured that once you hit the marinas everything will be pretty obvious. You will meet other boat hitchhikers and they will share their information with you.",
+    "output": "Marathi: Once a marine, you have been captured. You will be given the right to swim with other marine and you will share your knowledge with them.",
+    "generation": "Marathi: Once a marine, you have been captured. You will be given the right to swim with other marine and you will share your knowledge with them.",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 31.834287272710142
+  },
+  {
+    "id": "flores_mr_en_dev_147",
+    "source": "आवश्यकतेनुसार उत्पादने खरेदी करता येऊ शकतात, परंतु बहुतेक जणांच्या कामगिरीवर फार थोडा किंवा प्रत्यक्ष परिणाम होणार नाही.",
+    "target": "Products can be purchased as needed, but most will have little or no real impact on performance.",
+    "output": "Marathi: आवश्यकतेनुसार उत्पादने खरेदी करता येऊ शकतात, परंतु बहुतेक जणांच्या कामगिरीवर फार थोडा प्रत्यक्ष परिणाम होणार नाही.",
+    "generation": "Marathi: आवश्यकतेनुसार उत्पादने खरेदी करता येऊ शकतात, परंतु बहुतेक जणांच्या कामगिरीवर फार थोडा प्रत्यक्ष परिणाम होणार नाही.",
+    "finish_reason": "eos",
+    "n_new_tokens": 60,
+    "chrf_pp": 2.479262986129997
+  },
+  {
+    "id": "flores_mr_en_dev_148",
+    "source": "मॉडर्न इज्युकेशनने त्याच्यावर कायदेशीर परवानगी नसताना आणि मुख्य इंग्रजी शिक्षक असल्याचे खोटे सांगून बसेसवर मोठ्या जाहिराती छापल्याचा आरोप केला.",
+    "target": "Modern Education accused him of printing large advertisements on buses without authorisation and lying by saying that he was the chief English tutor.",
+    "output": "Marathi: Modern education is not allowed to be on the basis of the decree and the main English teacher is not there. The false statements are being made against the big advertisements.",
+    "generation": "Marathi: Modern education is not allowed to be on the basis of the decree and the main English teacher is not there. The false statements are being made against the big advertisements.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 30.301487437580587
+  },
+  {
+    "id": "flores_mr_en_dev_149",
+    "source": "ग्रिडले किंवा स्टार्क यांनी कुंपणासमोर सुमारे १०० फूट (३० मी) अंतरावर वधस्तंभ ठेवला आणि सामान्य लोक बाजूला झाल्याशिवाय कोणीही गोळीबार करू नये असा आदेश दिला.",
+    "target": "Gridley or Stark placed a stake about 100 feet (30 m) in front of the fence and ordered that no one fire until the regulars passed it.",
+    "output": "Marathi: Gridle or Starck have placed a 100-foot (30 meters) wide barbed wire fence around the area and the common people have not been able to cross it even if they wanted to.",
+    "generation": "Marathi: Gridle or Starck have placed a 100-foot (30 meters) wide barbed wire fence around the area and the common people have not been able to cross it even if they wanted to.",
+    "finish_reason": "eos",
+    "n_new_tokens": 43,
+    "chrf_pp": 30.47321560197452
+  },
+  {
+    "id": "flores_mr_en_dev_150",
+    "source": "नॉर्वे मधील विशेष म्हणजे तीव्र फर्गन आणि दऱ्या जे एकदम उंच, मोठ्या लहान अशा पठारांना मार्ग देतात.",
+    "target": "Typical for Norway are steep fjords and valleys that suddenly give way to a high, more or less even plateau.",
+    "output": "Marathi: The special features of Norway are the fierce fjords and waterfalls that lead to the high, large, and narrow plateaus.",
+    "generation": "Marathi: The special features of Norway are the fierce fjords and waterfalls that lead to the high, large, and narrow plateaus.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 33.03782509428531
+  },
+  {
+    "id": "flores_mr_en_dev_151",
+    "source": "हा सल्ला असा गृहित धरतो की प्रवासी बेकायदेशीर बाजारामध्ये चोरी, अनाचार यात भाग घेत नाहीत, भीक मागत नाहीत किंवा स्वतःच्या फायद्यासाठी इतर लोकांचे शोषण करत नाहीत.",
+    "target": "The advice assumes that travellers do not steal, trespass, participate in the illegal market, beg, or otherwise exploit other people for their own gain.",
+    "output": "This advice is that the land of the Grahit is safe and free from theft and crime, the travelers do not get into the market of the bazaars, do not get cheated, do not get benefited by others, and do not exploit others for their own benefit.",
+    "generation": "This advice is that the land of the Grahit is safe and free from theft and crime, the travelers do not get into the market of the bazaars, do not get cheated, do not get benefited by others, and do not exploit others for their own benefit.",
+    "finish_reason": "eos",
+    "n_new_tokens": 56,
+    "chrf_pp": 36.09094245707571
+  },
+  {
+    "id": "flores_mr_en_dev_152",
+    "source": "अशाप्रकारे दिल्ली बेलीचे शाप, फारोआचा शाप, मोन्तेझुमाचा बदला, आणि त्यांचे अनेक मित्र.",
+    "target": "Thus the scourges of Delhi Belly, the Pharaoh's Curse, Montezuma's Revenge, and their many friends.",
+    "output": "Marathi: Ashaparik dilli bachel shap, faroacha shap, montejumach shap, aur tanaan mithri.",
+    "generation": "Marathi: Ashaparik dilli bachel shap, faroacha shap, montejumach shap, aur tanaan mithri.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 13.807586166809326
+  },
+  {
+    "id": "flores_mr_en_dev_153",
+    "source": "रविवारी नियोजित असलेल्या बोलोनियाविरुद्धच्या सामन्यापूर्वी तो संघाच्या हॉटेलमध्ये थांबला होता.",
+    "target": "He was staying in the team hotel ahead of a match planned for Sunday against Bolonia.",
+    "output": "Marathi: रविवारी नियोजित असलेल्या बोलोनियाविरुद्धच्या सामन्यापूर्वी तो संघाच्या हॉटेलमध्ये थांबला होता.",
+    "generation": "Marathi: रविवारी नियोजित असलेल्या बोलोनियाविरुद्धच्या सामन्यापूर्वी तो संघाच्या हॉटेलमध्ये थांबला होता.",
+    "finish_reason": "eos",
+    "n_new_tokens": 55,
+    "chrf_pp": 2.310738052528535
+  },
+  {
+    "id": "flores_mr_en_dev_154",
+    "source": "A1GP न्यूझीलंड टीमचे सह-चालक, जॉनी रीड यांनी आजन्यूझीलंडच्या 48 वर्षे जुन्या ऑकलंड हार्बर ब्रिजवर कायदेशीररित्या सर्वात वेगवान वाहन चालवून इतिहास रचला.",
+    "target": "Jonny Reid, co-driver for the A1GP New Zealand team, today made history by driving the fastest over the 48-year-old Auckland Harbour Bridge, New Zealand, legally.",
+    "output": "Marathi: A1GP New Zealand Team's co-driver, John Reid, announced today that the team will be competing in the 48th year of the Auckland Harbour Bridge Agreement, the most successful vehicle ever to be driven on this bridge.",
+    "generation": "Marathi: A1GP New Zealand Team's co-driver, John Reid, announced today that the team will be competing in the 48th year of the Auckland Harbour Bridge Agreement, the most successful vehicle ever to be driven on this bridge.",
+    "finish_reason": "eos",
+    "n_new_tokens": 49,
+    "chrf_pp": 41.48107260379406
+  },
+  {
+    "id": "flores_mr_en_dev_155",
+    "source": "ईबे किंवा क्रेगलिस्टसारख्या लिलाव वेबसाईटद्वारे ऑनलाइन विक्री केलेली अनेक तिकिटे अंशत: मल्टी-डे पार्क-हॉपर तिकिटे वापरली जातात.",
+    "target": "Many tickets sold online through auction websites such as eBay or Craigslist are partially used multi-day park-hopper tickets.",
+    "output": "Marathi: ईबे किंवा क्रेगलिस्टसारख्या लिलाव वेबसाईटद्वारे ऑनलाइन विक्री केलेली अनेक तिकिटे अंशत: मल्टी-डे पार्क-हॉपर तिकिटे वापरली जातात.",
+    "generation": "Marathi: ईबे किंवा क्रेगलिस्टसारख्या लिलाव वेबसाईटद्वारे ऑनलाइन विक्री केलेली अनेक तिकिटे अंशत: मल्टी-डे पार्क-हॉपर तिकिटे वापरली जातात.",
+    "finish_reason": "eos",
+    "n_new_tokens": 76,
+    "chrf_pp": 2.229020389120806
+  },
+  {
+    "id": "flores_mr_en_dev_156",
+    "source": "त्या कारणास्तव, तुम्ही टीव्हीवर पाहता त्या प्रत्येक गोष्टीमध्ये बॉर्डर्स कट, टॉप, बॉटम आणि साइड्स असतात.",
+    "target": "For that reason, everything you see on the TV had the borders cut, top, bottom and sides.",
+    "output": "Marathi: \"त्या कारणास्तव, तुम्ही टीव्हीवर पाहता त्या प्रत्येक गोष्टीमध्ये बॉर्डर्स कट, टॉप, बॉटम आणि साइड्स असतात.\"\n\nTranslation: \"It is because of this reason that you watch TV every day, there are borders cut, top, bottom and sides in every thing.\"",
+    "generation": "Marathi: \"त्या कारणास्तव, तुम्ही टीव्हीवर पाहता त्या प्रत्येक गोष्टीमध्ये बॉर्डर्स कट, टॉप, बॉटम आणि साइड्स असतात.\"\n\nTranslation: \"It is because of this reason that you watch TV every day, there are borders cut, top, bottom and sides in every thing.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 91,
+    "chrf_pp": 44.93978332165246
+  },
+  {
+    "id": "flores_mr_en_dev_157",
+    "source": "अलास्का, फेअरबॅक्सच्या दक्षिणेस हजार बॅरल कच्च्या तेलाच्या गळतीनंतर ८०० मैलांची ट्रान्स-अलास्का पाइपलाइन सिस्टम बंद करण्यात आली.",
+    "target": "800 miles of the Trans-Alaska Pipeline System were closed down following a spill of thousands of barrels of crude oil south of Fairbanks, Alaska.",
+    "output": "Alaska, Fairbanks, the southern part of the Alaska Pipeline System, was shut down after the oil spill of 800 miles.",
+    "generation": "Alaska, Fairbanks, the southern part of the Alaska Pipeline System, was shut down after the oil spill of 800 miles.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 43.00794037153949
+  },
+  {
+    "id": "flores_mr_en_dev_158",
+    "source": "तथापि, काही थोडी रॉयल नेव्ही जहाजे आक्रमण मार्गांच्या जवळ स्थित होती कारण अ‍ॅडमिरल्सना जर्मन हवाई हल्ल्यामुळे ती बुडतील अशी भीती होती.",
+    "target": "However, very few Royal Navy ships were based near the likely invasion routes as the admirals were afraid they would be sunk by German air attack.",
+    "output": "However, a few Royal Navy ships are located near the attack route due to the presence of German airfields, which causes the Admirals to be afraid.",
+    "generation": "However, a few Royal Navy ships are located near the attack route due to the presence of German airfields, which causes the Admirals to be afraid.",
+    "finish_reason": "eos",
+    "n_new_tokens": 31,
+    "chrf_pp": 44.68064934593111
+  },
+  {
+    "id": "flores_mr_en_dev_159",
+    "source": "तुर्कस्थान ला 3 बाजूनी समुद्रांनी वेढले आहे: पश्चिमेस एजियन समुद्र, उत्तरेस काळा समुद्र आणि भूमध्य सागर समुद्र दक्षिणेला.",
+    "target": "Turkey is encircled by seas on three sides: the Aegean Sea to the west, the Black Sea to the north and the Mediterranean Sea to the south.",
+    "output": "Marathi: Turksthan la 3 bazauni samudri ne vahitil aahe: पश्चिमेस एजियन समुद्र, उत्तरेस काळा समुद्र आणि भूमध्य सागर समुद्र दक्षिणेला.",
+    "generation": "Marathi: Turksthan la 3 bazauni samudri ne vahitil aahe: पश्चिमेस एजियन समुद्र, उत्तरेस काळा समुद्र आणि भूमध्य सागर समुद्र दक्षिणेला.",
+    "finish_reason": "eos",
+    "n_new_tokens": 60,
+    "chrf_pp": 8.347546563899243
+  },
+  {
+    "id": "flores_mr_en_dev_160",
+    "source": "जुन्या पद्धतीच्या फिटिंग, नवीन सोई सुविधांचा अभाव आणि विशिष्ट आकर्षक जुनेपणा हे सुद्धा त्यांच्या वैशिष्ट्यांचा भाग आहेत.",
+    "target": "The old fashioned fittings, the lack of the latest amenities, and a certain graceful agedness are also part of their character.",
+    "output": "Marathi: \"Juniya padhthi, navin soei suvidhaon ka abhav, aur vishishit akarshakupya junepa hai. Yeh sabhi vishishityaan ka bhag hai.\"",
+    "generation": "Marathi: \"Juniya padhthi, navin soei suvidhaon ka abhav, aur vishishit akarshakupya junepa hai. Yeh sabhi vishishityaan ka bhag hai.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 56,
+    "chrf_pp": 11.593613054600556
+  },
+  {
+    "id": "flores_mr_en_dev_161",
+    "source": "पॉलिसी / संपर्क यांच्या प्रती  सह प्रवाशांना आणि मागे घरी मदतीस इच्छुक असणाऱ्या मित्रमंडळी किंवा नातेवाईकांना देखील द्या. असणाऱ्या",
+    "target": "Also give policy/contact copies to traveling companions and relatives or friends back home willing to help.",
+    "output": "Marathi: \n  \"पॉलिसी / संपर्क यांच्या प्रती  सह प्रवाशांना आणि मागे घरी मदतीस इच्छुक असणाऱ्या मित्रमंडळी किंवा नातेवाईकांना देखील द्या\"",
+    "generation": "Marathi: \n  \"पॉलिसी / संपर्क यांच्या प्रती  सह प्रवाशांना आणि मागे घरी मदतीस इच्छुक असणाऱ्या मित्रमंडळी किंवा नातेवाईकांना देखील द्या\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 77,
+    "chrf_pp": 1.174616368491151
+  },
+  {
+    "id": "flores_mr_en_dev_162",
+    "source": "पॅन्थॉम रांचच्या शेजारील ब्राइट अॅन्गल कॅम्पग्राउंडसारख्या भागातील जागा साधारणत: त्या आरक्षणासाठी उघडतात, त्या पहिल्या दिवशीच मिळणाऱ्या विनंत्यांनी भरल्या जातात.",
+    "target": "Space for the most popular areas, such as the Bright Angel Campground adjacent to Phantom Ranch, generally fill up by the requests received on first date they are opened to reservations.",
+    "output": "Marathi: Pantānom Rānche's adjacent Bright Angel Camp is a part of the area that is allocated for him, where he is given the right to camp, the first day of the camp is marked by the letters he has sent.",
+    "generation": "Marathi: Pantānom Rānche's adjacent Bright Angel Camp is a part of the area that is allocated for him, where he is given the right to camp, the first day of the camp is marked by the letters he has sent.",
+    "finish_reason": "eos",
+    "n_new_tokens": 51,
+    "chrf_pp": 30.607296776257087
+  },
+  {
+    "id": "flores_mr_en_dev_163",
+    "source": "थंड हवामान हा कदाचित एकमात्र वास्तविक धोका आहे ज्याचा तयारी नसलेल्या व्यक्तीला सामना करावा लागेल.",
+    "target": "Cold weather is perhaps the only real danger the unprepared will face.",
+    "output": "Marathi: \"Thande Hawaamana hai kadachit ekamatah vishwasik dhokha hai jyacha tayarane nisale vyaaktaile lage. \"",
+    "generation": "Marathi: \"Thande Hawaamana hai kadachit ekamatah vishwasik dhokha hai jyacha tayarane nisale vyaaktaile lage. \"",
+    "finish_reason": "eos",
+    "n_new_tokens": 44,
+    "chrf_pp": 11.073243725981806
+  },
+  {
+    "id": "flores_mr_en_dev_164",
+    "source": "वास्तविक पाहता, प्रदेश कोडचा बेकायदेशीर कॉपी करण्यावर काहीही प्रभाव पडत नाही; डिस्कची संपूर्ण कॉपी कोणत्याही डिव्हाइसवर ओरिजिनल प्रमाणेच अगदी चांगली प्ले होईल.",
+    "target": "In fact, region codes have absolutely no effect on illegal copying; a bit-for-bit copy of a disk will play just fine on any device where the original will.",
+    "output": "Marathi: \"वास्तविक पाहता, प्रदेश कोडचा बेकायदेशीर कॉपी करण्यावर काहीही प्रभाव पडत नाही; डिस्कची संपूर्ण कॉपी कोणत्याही डिव्हाइसवर ओरिजिनल प्रमाणेच अगदी चांगली प्ले होईल.\"",
+    "generation": "Marathi: \"वास्तविक पाहता, प्रदेश कोडचा बेकायदेशीर कॉपी करण्यावर काहीही प्रभाव पडत नाही; डिस्कची संपूर्ण कॉपी कोणत्याही डिव्हाइसवर ओरिजिनल प्रमाणेच अगदी चांगली प्ले होईल.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 90,
+    "chrf_pp": 1.7744399745638044
+  },
+  {
+    "id": "flores_mr_en_dev_165",
+    "source": "तिने ती अटलांटामध्ये असताना समीक्षकांची वाहवा मिळवली होती आणि नावीन्यपूर्ण शहरी शिक्षणासाठी ओळखली जात होती.",
+    "target": "She gained critical acclaim during her time in Atlanta and was recognized for innovative urban education.",
+    "output": "Marathi: The town was visited by critics during its tenure and was considered as a new urban educational institution.",
+    "generation": "Marathi: The town was visited by critics during its tenure and was considered as a new urban educational institution.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 30.978771822675267
+  },
+  {
+    "id": "flores_mr_en_dev_166",
+    "source": "गॅस कंपनीच्या अधिकाऱ्याला शेजारील गॅस गळती बद्दल सांगितल्यानंतर तो घटनास्थळी पोहोचला.",
+    "target": "An official with the gas company was reporting to the scene after a neighbor called about a gas leak.",
+    "output": "After the gas company officials informed him about the gas leak near the gas station, he went to the scene.",
+    "generation": "After the gas company officials informed him about the gas leak near the gas station, he went to the scene.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 44.29960106008569
+  },
+  {
+    "id": "flores_mr_en_dev_167",
+    "source": "आणि नंतर पश्चिमकडून पुन्हा उत्तरेकडे, पुन्हा एकदा मारा नदी पार करत, एप्रिलच्या आसपास पावसानंतर.",
+    "target": "And then back to the north through the west, once again crossing the Mara river, after the rains in around April.",
+    "output": "And then from the west, again from the north, the Marathi river flows, after the rains, in April, the river flows once again.",
+    "generation": "And then from the west, again from the north, the Marathi river flows, after the rains, in April, the river flows once again.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 51.27977567246239
+  },
+  {
+    "id": "flores_mr_en_dev_168",
+    "source": "सकाळी अगदी 8:46 वाजता संपूर्ण शहरभर शांतता पसरली होती आणि पहिल्या विमानाने आपल्या लक्षाचा वेध घेतला, तो क्षण टिपलागेला.",
+    "target": "At exactly 8:46 a.m. a hush fell across the city, marking the exact moment the first jet struck its target.",
+    "output": "Marathi: \"सुद्धा 8:46 वाजता संपूर्ण शहरभर शांतता पसरली होती आणि पहिल्या विमानाने आपल्या लक्षाचा वेध घेतला, तो क्षण टिपलागेला. \"",
+    "generation": "Marathi: \"सुद्धा 8:46 वाजता संपूर्ण शहरभर शांतता पसरली होती आणि पहिल्या विमानाने आपल्या लक्षाचा वेध घेतला, तो क्षण टिपलागेला. \"",
+    "finish_reason": "eos",
+    "n_new_tokens": 73,
+    "chrf_pp": 4.356584471248298
+  },
+  {
+    "id": "flores_mr_en_dev_169",
+    "source": "त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे.",
+    "target": "They need to show the insurer's e-mail address and international phone numbers for advice/authorizations and making claims.",
+    "output": "Marathi: त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे.\n\nTranslation: \nMarathi: त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे.\n\nExplanation: \nThe Marathi text translates to English as follows:\n- \"त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे\" \n- \"विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर",
+    "generation": "Marathi: त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे.\n\nTranslation: \nMarathi: त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे.\n\nExplanation: \nThe Marathi text translates to English as follows:\n- \"त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे\" \n- \"विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 8.77677207909549
+  },
+  {
+    "id": "flores_mr_en_dev_170",
+    "source": "खटला व्हर्जिनियामध्ये चालवला जात होता, कारण ते आरोप करणाऱ्या AOL या इंटरनेट सेवा पुरवणाऱ्या अग्रगण्य कंपनीचे मूळ ठिकाण आहे.",
+    "target": "The case was prosecuted in Virginia because it is the home to the leading internet service provider AOL, the company who instigated the charges.",
+    "output": "Marathi: खटला व्हर्जिनियामध्ये चालवला जात होता, कारण ते आरोप करणाऱ्या AOL या इंटरनेट सेवा पुरवणाऱ्या अग्रगण्य कंपनीचे मूळ ठिकाण आहे .",
+    "generation": "Marathi: खटला व्हर्जिनियामध्ये चालवला जात होता, कारण ते आरोप करणाऱ्या AOL या इंटरनेट सेवा पुरवणाऱ्या अग्रगण्य कंपनीचे मूळ ठिकाण आहे .",
+    "finish_reason": "eos",
+    "n_new_tokens": 77,
+    "chrf_pp": 3.2626700118730416
+  },
+  {
+    "id": "flores_mr_en_dev_171",
+    "source": "इतर शास्त्रज्ञांचा असा तर्क आहे की ही झाडे अतिशय विषारी आहेत त्यामुळे कोणत्याही डायनासोरने ते खाल्लेच असण्याची शक्यता नाही, असे असले तरी आज स्लॉथ तसेच पोपटासारखे  (डायनासोरचा वंशज) इतर प्राणी विषारी पाने किंवा फळ खाऊ शकतात.",
+    "target": "Other scientists argue that these plants are very poisonous so it is unlikely that any dinosaur ate them, even though today the sloth and other animals like the parrot (a descendant of the dinosaurs) can eat poisonous leaves or fruit.",
+    "output": "Other scholars have argued that these plants are highly toxic, which means that no one can eat them or drink their sap. Although it is true that sloths and other primates are also toxic, they are not the same as the plants in question.",
+    "generation": "Other scholars have argued that these plants are highly toxic, which means that no one can eat them or drink their sap. Although it is true that sloths and other primates are also toxic, they are not the same as the plants in question.",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 34.39433922683854
+  },
+  {
+    "id": "flores_mr_en_dev_172",
+    "source": "पृथ्वीवर पडलेल्या अंदाजे 24,000 उल्कांपैकी, केवळ 34 मंगळावरून आल्याचे पडताळणीत सिद्ध झाले आहे.",
+    "target": "Out of the approximately 24,000 known meteorites to have fallen to Earth, only about 34 have been verified to be martian in origin.",
+    "output": "Marathi: \"पृथ्वीवर पडलेल्या अंदाजे 24,000 उल्कांपैकी, केवळ 34 मंगळावरून आल्याचे पडताळणीत सिद्ध झाले आहे.\"",
+    "generation": "Marathi: \"पृथ्वीवर पडलेल्या अंदाजे 24,000 उल्कांपैकी, केवळ 34 मंगळावरून आल्याचे पडताळणीत सिद्ध झाले आहे.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 61,
+    "chrf_pp": 5.780856896009821
+  },
+  {
+    "id": "flores_mr_en_dev_173",
+    "source": "सिंधू संस्कृती ही वायव्य भारतीय उपखंडातील कांस्य युग संस्कृती होती ज्यामध्ये  आधुनिक काळातील पाकिस्तान, वायव्य भारत आणि ईशान्य अफगाणिस्तानातील काही प्रदेशांचा समावेश होता.",
+    "target": "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.",
+    "output": "Marathi: The Sindhu cultural is a Bronze Age cultural of the Indian subcontinent, which included the Bronze Age culture in the Indo-Gangetic Plain, which included some regions of Pakistan, the Indian subcontinent, and the Eastern Afghanistan.",
+    "generation": "Marathi: The Sindhu cultural is a Bronze Age cultural of the Indian subcontinent, which included the Bronze Age culture in the Indo-Gangetic Plain, which included some regions of Pakistan, the Indian subcontinent, and the Eastern Afghanistan.",
+    "finish_reason": "eos",
+    "n_new_tokens": 49,
+    "chrf_pp": 40.29219881411071
+  },
+  {
+    "id": "flores_mr_en_dev_174",
+    "source": "ते स्वत:ला मोरीओरी म्हणवत असत तिथे अखेरीस  काही चकमकी झाल्या आणि मोरीओरी यांना साफ करण्यात आले.",
+    "target": "They called themselves the Moriori there were a few skirmishes and in the end, the Moriori were wiped out",
+    "output": "Marathi: \"ते स्वत:ला मोरीओरी म्हणवत असत तिथे अखेरीस काही चकमकी झाल्या आणि मोरीओरी यांना साफ करण्यात आले.\"",
+    "generation": "Marathi: \"ते स्वत:ला मोरीओरी म्हणवत असत तिथे अखेरीस काही चकमकी झाल्या आणि मोरीओरी यांना साफ करण्यात आले.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 61,
+    "chrf_pp": 1.1458200920851127
+  },
+  {
+    "id": "flores_mr_en_dev_175",
+    "source": "आरएसपीसीए न्यू साऊथ वेल्सचे प्रमुख निरीक्षक डेविड ओ' शानेसी यांनी एबीसीला सांगितले की कत्तलखान्यांचे सर्वेक्षण आणि तपासणी ऑस्ट्रेलियात सर्वत्र झाली पाहिजे.",
+    "target": "RSPCA New South Wales chief inspector David O'Shannessy told the ABC that surveillance and inspections of abattoirs should be commonplace in Australia.",
+    "output": "Marathi: ARSPCI New South Wales has stated that the survey and inspection of catfish in Australia must be done in all states.",
+    "generation": "Marathi: ARSPCI New South Wales has stated that the survey and inspection of catfish in Australia must be done in all states.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 36.19968292889265
+  },
+  {
+    "id": "flores_mr_en_dev_176",
+    "source": "गृहऊर्जा आणि वाणिज्य समितीच्या छत्राखाली असलेल्या, देखरेख आणि तपास उपसमितीच्या अध्यक्षाच्या भूमिकेत असताना नियोजित पालकत्वाच्या माध्यमातून करांचा उपयोग गर्भपात करण्यासाठी केला जातो का याची तपासणी स्टार्न्स करत आहेत.",
+    "target": "Stearns is investigating whether taxes are used to fund abortions through Planned Parenthood in his role as chairman of the Oversight and Investigations Subcommittee, which is under the umbrella of the House Energy and Commerce Committee.",
+    "output": "Marathi: The use of the Joint Committee of Home Energy and Trade (JCEHT) in the home, along with the review and scrutiny of the committee's leadership, led to the implementation of the policy of abortion in order to terminate pregnancy.",
+    "generation": "Marathi: The use of the Joint Committee of Home Energy and Trade (JCEHT) in the home, along with the review and scrutiny of the committee's leadership, led to the implementation of the policy of abortion in order to terminate pregnancy.",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 29.62504672195018
+  },
+  {
+    "id": "flores_mr_en_dev_177",
+    "source": "\"पूर्ण करण्यासाठी, तुर्की डान्स ग्रुप फायर ऑफ अ‍ॅनाटोलियाने \"\"ट्रॉय\"\" शो सादर केला.\"",
+    "target": "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".",
+    "output": "Here's the translation of the Marathi text to English:\n\n\"The completion of the dance group Turkish Dance Group 'Fire of Anatolia' performed the 'Tray' show.\"\n\nNote: Turkish Dance Group 'Fire of Anatolia' is a dance group known for their traditional Turkish dances. The term 'Fire of Anatolia' is a reference to the fire dance performances that are a part of Turkish culture.",
+    "generation": "Here's the translation of the Marathi text to English:\n\n\"The completion of the dance group Turkish Dance Group 'Fire of Anatolia' performed the 'Tray' show.\"\n\nNote: Turkish Dance Group 'Fire of Anatolia' is a dance group known for their traditional Turkish dances. The term 'Fire of Anatolia' is a reference to the fire dance performances that are a part of Turkish culture.",
+    "finish_reason": "eos",
+    "n_new_tokens": 81,
+    "chrf_pp": 34.33034927637371
+  },
+  {
+    "id": "flores_mr_en_dev_178",
+    "source": "शेकडो तासांच्या कार्यानंतर त्या बल्बचा फिलामेंट अखेर जळून जातो आणि तो लाईट बल्ब पुढे निकामी होतो.",
+    "target": "After hundreds of hours of operation the filament in the bulb eventually burns out and the light bulb no longer works.",
+    "output": "Marathi: शेकडो तासांच्या कार्यानंतर त्या बल्बचा फिलामेंट अखेर जळून जातो आणि तो लाईट बल्ब पुढे निकामी होतो.",
+    "generation": "Marathi: शेकडो तासांच्या कार्यानंतर त्या बल्बचा फिलामेंट अखेर जळून जातो आणि तो लाईट बल्ब पुढे निकामी होतो.",
+    "finish_reason": "eos",
+    "n_new_tokens": 61,
+    "chrf_pp": 2.017517610681343
+  },
+  {
+    "id": "flores_mr_en_dev_179",
+    "source": "28 वर्षाचा विडाल बार्का तीन (3) हंगामापूर्वी, सेविला कडून सामील झाला.",
+    "target": "28-year-old Vidal had joined Barça three seasons ago, from Sevilla.",
+    "output": "Marathi: 28 वर्षाचा विडाल बार्का तीन (3) हंगामापूर्वी, सेविला कडून सामील झाला.",
+    "generation": "Marathi: 28 वर्षाचा विडाल बार्का तीन (3) हंगामापूर्वी, सेविला कडून सामील झाला.",
+    "finish_reason": "eos",
+    "n_new_tokens": 40,
+    "chrf_pp": 5.114419254373799
+  },
+  {
+    "id": "flores_mr_en_dev_180",
+    "source": "अनेक संपूर्ण देश इंग्रजी भाषेत पारंगत आहेत आणि त्याहूनही अधिक देशांमध्ये - खासकरून तरुणांमध्ये तिच्या मर्यादित ज्ञानाची अपेक्षा तुम्ही करू शकता.",
+    "target": "Many entire nations are completely fluent in English, and in even more you can expect a limited knowledge - especially among younger people.",
+    "output": "Marathi: Many countries are fully English-speaking and are also among the many countries where the expectation is that you will have some knowledge of the subject.",
+    "generation": "Marathi: Many countries are fully English-speaking and are also among the many countries where the expectation is that you will have some knowledge of the subject.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 27.836648939969834
+  },
+  {
+    "id": "flores_mr_en_dev_181",
+    "source": "आपण काय आणू शकतो आणि काय आणू शकत नाही हे तुम्हाला माहित असल्याची आधी खात्री करून घ्या आणि जे काही कायदेशीर मर्यादेच्याबाहेर आहे ते सांगा.",
+    "target": "Make sure you know what you can and cannot bring in and declare anything over the legal limits.",
+    "output": "We can do what we want and what we can do is not known to you. So, let us first take care of you and what is left outside of these legal boundaries.",
+    "generation": "We can do what we want and what we can do is not known to you. So, let us first take care of you and what is left outside of these legal boundaries.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 24.252514227162948
+  },
+  {
+    "id": "flores_mr_en_dev_182",
+    "source": "पोलिसांचा पाहारा असलेल्या डाउनिंग स्ट्रिटच्या प्रवेशद्वारासमोर व्हाइटहॉल या पंतप्रधानांच्या शासकिय निवासस्थानावर स्थानिक वेळेनुसार (UTC+१) सुमारे ११ः०० वाजता आंदोलनाला सुरुवात झाली.",
+    "target": "The protest started around 11:00 local time (UTC+1) on Whitehall opposite the police-guarded entrance to Downing Street, the Prime Minister's official residence.",
+    "output": "Marathi: पोलिसांचा पाहारा असलेल्या डाउनिंग स्ट्रिटच्या प्रवेशद्वारासमोर व्हाइटहॉल या पंतप्रधानांच्या शासकिय निवासस्थानावर स्थानिक वेळेनुसार (UTC+१) सुमारे ११ः०० वाजता आंदोलनाला सुरुवात झाली.\n\nEnglish: The protest began at the Whitehall in the government's residential area, at a time determined by local time (UTC+1) around 11:00 AM.",
+    "generation": "Marathi: पोलिसांचा पाहारा असलेल्या डाउनिंग स्ट्रिटच्या प्रवेशद्वारासमोर व्हाइटहॉल या पंतप्रधानांच्या शासकिय निवासस्थानावर स्थानिक वेळेनुसार (UTC+१) सुमारे ११ः०० वाजता आंदोलनाला सुरुवात झाली.\n\nEnglish: The protest began at the Whitehall in the government's residential area, at a time determined by local time (UTC+1) around 11:00 AM.",
+    "finish_reason": "eos",
+    "n_new_tokens": 143,
+    "chrf_pp": 32.359317745585315
+  },
+  {
+    "id": "flores_mr_en_dev_183",
+    "source": "ते कक्षांसारखे दिसत होते. मृत पेशींचे निरीक्षण करणारे ते पहिले व्यक्ती होते.",
+    "target": "They looked like rooms. He was the first person to observe dead cells",
+    "output": "Marathi: \"These classrooms are like death. The first person to observe them is the one who has witnessed death.\"",
+    "generation": "Marathi: \"These classrooms are like death. The first person to observe them is the one who has witnessed death.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 44.46123462854054
+  },
+  {
+    "id": "flores_mr_en_dev_184",
+    "source": "गुन्हा आणि परदेशी लोकांविषयी वाईट भावना सामान्यत: ग्रीनलंडमध्ये अजिबात माहित देखील नाही. छोट्या गावात देखील, तिथे अशी क्षुब्ध क्षेत्रे' नाहीयेत.",
+    "target": "Crime, and ill-will toward foreigners in general, is virtually unknown in Greenland. Even in the towns, there are no \"rough areas.\"",
+    "output": "Marathi: The crime and foreign people's topic is not always known in Greenland. Even in small villages, there are no such areas.",
+    "generation": "Marathi: The crime and foreign people's topic is not always known in Greenland. Even in small villages, there are no such areas.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 43.71615625603312
+  },
+  {
+    "id": "flores_mr_en_dev_185",
+    "source": "जेव्हा लोकांना मूस धोकादायक वाटत नाही तेव्हा ते त्याच्या खूप जवळ जातात आणि स्वत:ला धोक्यात घालतात.",
+    "target": "When people don't see moose as potentially dangerous, they may approach too closely and put themselves at risk.",
+    "output": "Marathi: When the people are not afraid of the Mowas, they come close to them and take the danger themselves.",
+    "generation": "Marathi: When the people are not afraid of the Mowas, they come close to them and take the danger themselves.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 29.952811661551543
+  },
+  {
+    "id": "flores_mr_en_dev_186",
+    "source": "आगीनंतर, किल्ल्याचे जतन आणि संरक्षण करण्यात आले होते आणि तो भूतानच्या सर्वात खळबळजनक आकर्षणांपैकी एक बनला.",
+    "target": "After the fire, the fortress was preserved and protected, remaining to be one of Bhutan's most sensational attractions.",
+    "output": "Following the fort's fortification and conservation, it became one of the most popular attractions in the realm of the dead.",
+    "generation": "Following the fort's fortification and conservation, it became one of the most popular attractions in the realm of the dead.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 32.464502186358935
+  },
+  {
+    "id": "flores_mr_en_dev_187",
+    "source": "\"काही आठवड्यांपूर्वी, पत्रकार मॅकिस ट्रायमेटाफिलोपॉलोस यांनी त्यांच्या अल्फा टीव्हीवरील \"\"झोंगला\"\" या लोकप्रिय टेलिव्हिजन शोमध्ये माहिती दिल्यानंतर, खासदार आणि वकील पेट्रोस मॅन्टोव्हेलॉस यांनी त्यांच्या कार्यालयातील सदस्य बेकायदेशीर लाच आणि भ्रष्टाचारामध्ये सहभागी असल्यामुळे पदत्याग केला.\"",
+    "target": "A few weeks ago, after the information published by the journalist Makis Triantafylopoulos in his popular Television show \"Zoungla\" in Alpha TV, the member of Parliament and lawyer, Petros Mantouvalos was abdicated as members of his office had been involved in illegal graft and corruption.",
+    "output": "Marathi: \"काही आठवड्यांपूर्वी, पत्रकार मॅकिस ट्रायमेटाफिलोपॉलोस यांनी त्यांच्या अल्फा टीव्हीवरील \"झोंगला\" लोकप्रिय टेलिव्हिजन शोमध्ये माहिती दिल्यानंतर, खासदार आणि वकील पेट्रोस मॅन्टोव्हेलॉस यांनी त्यांच्या कार्यालयातील सदस्य बेकायदेशीर लाच आणि भ्रष्टाचारामध्ये सहभागी असल्यामुळे पदत्याग केला.\"\nEnglish: \"After being informed by a reporter, Macis Traymatisophylla and his colleague, the lawyer Petros Manthopoulos, were forced to resign from their office due to allegations of corruption and embezzlement in their television show 'Zongla'.",
+    "generation": "Marathi: \"काही आठवड्यांपूर्वी, पत्रकार मॅकिस ट्रायमेटाफिलोपॉलोस यांनी त्यांच्या अल्फा टीव्हीवरील \"झोंगला\" लोकप्रिय टेलिव्हिजन शोमध्ये माहिती दिल्यानंतर, खासदार आणि वकील पेट्रोस मॅन्टोव्हेलॉस यांनी त्यांच्या कार्यालयातील सदस्य बेकायदेशीर लाच आणि भ्रष्टाचारामध्ये सहभागी असल्यामुळे पदत्याग केला.\"\nEnglish: \"After being informed by a reporter, Macis Traymatisophylla and his colleague, the lawyer Petros Manthopoulos, were forced to resign from their office due to allegations of corruption and embezzlement in their television show 'Zongla'.",
+    "finish_reason": "eos",
+    "n_new_tokens": 220,
+    "chrf_pp": 26.299008085371405
+  },
+  {
+    "id": "flores_mr_en_dev_188",
+    "source": "तुटणाऱ्या बर्फाखेरीज, वाईट हवामानाच्या स्थितीमुळे बचाव कार्यात अडथळा येत आहे.",
+    "target": "In addition to the crushing ice, extreme weather conditions have been hampering rescue efforts.",
+    "output": "Marathi: \"Tutne aabharpakheerij, vaita havamana sthitimukh aadhyakrit vachit karya aadhaatah yetaa hai.\"",
+    "generation": "Marathi: \"Tutne aabharpakheerij, vaita havamana sthitimukh aadhyakrit vachit karya aadhaatah yetaa hai.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 48,
+    "chrf_pp": 11.073275897163782
+  },
+  {
+    "id": "flores_mr_en_dev_189",
+    "source": "ऑलिम्पिकमध्ये दोनवेळा सुवर्ण पदक पटकावणारा, जपानी ज्युडो खेळाडू हितोशी साइतो, याचे ५४ व्या वर्षी निधन झाले.",
+    "target": "Japanese judoka Hitoshi Saito, winner of two Olympic gold medals, has died at the age of 54.",
+    "output": "Marathi: Olympiad में दो घंटे सुवर्ण पदक पटकावणारे, ज्युडो खेलाडू हितोशी साइतो, ५४ व्या वर्षी निधन झाले.",
+    "generation": "Marathi: Olympiad में दो घंटे सुवर्ण पदक पटकावणारे, ज्युडो खेलाडू हितोशी साइतो, ५४ व्या वर्षी निधन झाले.",
+    "finish_reason": "eos",
+    "n_new_tokens": 55,
+    "chrf_pp": 7.519408374707753
+  },
+  {
+    "id": "flores_mr_en_dev_190",
+    "source": "\"खुणेला काही इजा झाली नव्हती; \"\"O\"\" ऐवजी स्मॉल \"\"e\"\" असे वाचता येण्यासाठी शांतता आणि हृदयाच्या चिन्हांसह सुशोभित केलेले काळे टार्पोलीन वापरून बदल करण्यात आला.\"",
+    "target": "The sign was not physically damaged; the modification was done using black tarpaulins decorated with signs of peace and heart to alter the \"O\" to read lowercase \"e\".",
+    "output": "Marathi: \"खुणेला काही इजा झाली नव्हती; \"\"O\"\" ऐवजी स्मॉल \"\"e\"\" असे वाचता येण्यासाठी शांतता आणि हृदयाच्या चिन्हांसह सुशोभित केलेले काळे टार्पोलीन वापरून बदल करण्यात आला.\"\nEnglish: \"I did not lose any of my hair; I have used the hair dye called \"O\" which is made of small \"e\" and is used to change the color of the hair.\"\n\nNote: \"O\" is a symbol for the letter \"O\" in Marathi.",
+    "generation": "Marathi: \"खुणेला काही इजा झाली नव्हती; \"\"O\"\" ऐवजी स्मॉल \"\"e\"\" असे वाचता येण्यासाठी शांतता आणि हृदयाच्या चिन्हांसह सुशोभित केलेले काळे टार्पोलीन वापरून बदल करण्यात आला.\"\nEnglish: \"I did not lose any of my hair; I have used the hair dye called \"O\" which is made of small \"e\" and is used to change the color of the hair.\"\n\nNote: \"O\" is a symbol for the letter \"O\" in Marathi.",
+    "finish_reason": "eos",
+    "n_new_tokens": 156,
+    "chrf_pp": 17.400101669824863
+  },
+  {
+    "id": "flores_mr_en_dev_191",
+    "source": "या विचारधारेतील सर्वात महत्वाचा घटक म्हणजेः अचूक उत्तर केवळ एकच असते. आपण केवळ दोन उत्तरांचा विचार करता, अनुक्रमे बरोबर किंवा चूक.",
+    "target": "The most important factor of this mindset is: there is only one correct answer. You only think of two answers, namely right or wrong.",
+    "output": "The core component of this thought is that the answer is only one. We only think of two answers in an order or reverse.",
+    "generation": "The core component of this thought is that the answer is only one. We only think of two answers in an order or reverse.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 43.946859446764684
+  },
+  {
+    "id": "flores_mr_en_dev_192",
+    "source": "विद्यार्थी व्हिसामध्ये सामान्य पर्यटक किंवा व्यावसायीक व्हिसा यापेक्षा सामान्यत: भिन्न आवश्यकता आणि अर्ज प्रक्रिया असतात.",
+    "target": "Student visas generally have different requirements and application procedures from normal tourist or business visas.",
+    "output": "Marathi: विद्यार्थी व्हिसामध्ये सामान्य पर्यटक किंवा व्यावसायीक व्हिसा यापेक्षा सामान्यत: भिन्न आवश्यकता आणि अर्ज प्रक्रिया असतात.",
+    "generation": "Marathi: विद्यार्थी व्हिसामध्ये सामान्य पर्यटक किंवा व्यावसायीक व्हिसा यापेक्षा सामान्यत: भिन्न आवश्यकता आणि अर्ज प्रक्रिया असतात.",
+    "finish_reason": "eos",
+    "n_new_tokens": 67,
+    "chrf_pp": 1.8229349493233646
+  },
+  {
+    "id": "flores_mr_en_dev_193",
+    "source": "हे चक्रीवादळ अकरा किमी प्रती तास वेगाने चीन कडे जाईल असा कयास आहे.",
+    "target": "The typhoon is estimated to be moving toward China at eleven kph.",
+    "output": "Marathi: \"चक्रीवादळ अकरा किमी प्रती तास वेगाने चीन कडे जाईल असा कयास आहे.\"\n\nTranslation: \"The chain of the 18th century has been moving towards China for 18 years, and this is the reason why people are saying this.\"",
+    "generation": "Marathi: \"चक्रीवादळ अकरा किमी प्रती तास वेगाने चीन कडे जाईल असा कयास आहे.\"\n\nTranslation: \"The chain of the 18th century has been moving towards China for 18 years, and this is the reason why people are saying this.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 74,
+    "chrf_pp": 22.16260327606291
+  },
+  {
+    "id": "flores_mr_en_dev_194",
+    "source": "हे अमेरिकेच्या नौदलाच्या सातव्या ताफ्याला नियुक्त केले गेले आहे आणि जपानमधील सासेबो, नागासाकी येथे आहे.",
+    "target": "It is assigned to the U.S. Navy’s Seventh Fleet and based in Sasebo, Nagasaki in Japan.",
+    "output": "Here is the translation of the Marathi text to English:\n\n\"We have been assigned to the Seventh Fleet of the United States Navy and are stationed in Japan at the Saesabu Naval Base.\"",
+    "generation": "Here is the translation of the Marathi text to English:\n\n\"We have been assigned to the Seventh Fleet of the United States Navy and are stationed in Japan at the Saesabu Naval Base.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 37.792781984652954
+  },
+  {
+    "id": "flores_mr_en_dev_195",
+    "source": "नडालचा कॅनेडियन विरुद्ध हेड टू हेड रेकॉर्ड 7-2 आहे.",
+    "target": "Nadal's head to head record against the Canadian is 7–2.",
+    "output": "Marathi: नडालचा कॅनेडियन विरुद्ध हेड टू हेड रेकॉर्ड 7-2 आहे.\n\nTranslation: Nandal's Canadian opposition has a 7-2 record.",
+    "generation": "Marathi: नडालचा कॅनेडियन विरुद्ध हेड टू हेड रेकॉर्ड 7-2 आहे.\n\nTranslation: Nandal's Canadian opposition has a 7-2 record.",
+    "finish_reason": "eos",
+    "n_new_tokens": 51,
+    "chrf_pp": 23.08780818505081
+  },
+  {
+    "id": "flores_mr_en_dev_196",
+    "source": "1 (एखाद्याच्या) विशिष्ट स्थानाला भेट देण्याचे उद्दीष्ट असल्यास त्याचा इतिहास आणि संस्कृती जाणून घेत असाल तर या प्रकारच्या पर्यटनाला सांस्कृतिक पर्यटन म्हणून ओळखले जाते.",
+    "target": "If the objective of one’s visit to a particular place is to get to know its history and culture then this type of tourism is known as cultural tourism.",
+    "output": "Marathi: 1 (एखाद्याच्या) विशिष्ट स्थानाला भेट देण्याचे उद्दीष्ट असल्यास त्याचा इतिहास आणि संस्कृती जाणून घेत असाल तर या प्रकारच्या पर्यटनाला सांस्कृतिक पर्यटन म्हणून ओळखले जाते.",
+    "generation": "Marathi: 1 (एखाद्याच्या) विशिष्ट स्थानाला भेट देण्याचे उद्दीष्ट असल्यास त्याचा इतिहास आणि संस्कृती जाणून घेत असाल तर या प्रकारच्या पर्यटनाला सांस्कृतिक पर्यटन म्हणून ओळखले जाते.",
+    "finish_reason": "eos",
+    "n_new_tokens": 96,
+    "chrf_pp": 1.5941184296147923
+  },
+  {
+    "id": "flores_mr_en_dev_197",
+    "source": "शल्यचिकित्सकांना खसखस पासून मिळणाऱ्या मोर्फिन आणि वनौषधी पासून स्कॉपोलामाईनसह अनेक उपशामक औषधांचे ज्ञान होते.",
+    "target": "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.",
+    "output": "Marathi: \n- शल्यचिकित्सकांना खसखस पासून मिळणाऱ्या मोर्फिन आणि वनौषधी पासून स्कॉपोलामाईनसह अनेक उपशामक औषधांचे ज्ञान होते.\n- मोर्फिन आणि वनौषधी पासून स्कॉपोलामाईनसह अनेक उपशामक औषधांचे ज्ञान होते.",
+    "generation": "Marathi: \n- शल्यचिकित्सकांना खसखस पासून मिळणाऱ्या मोर्फिन आणि वनौषधी पासून स्कॉपोलामाईनसह अनेक उपशामक औषधांचे ज्ञान होते.\n- मोर्फिन आणि वनौषधी पासून स्कॉपोलामाईनसह अनेक उपशामक औषधांचे ज्ञान होते.",
+    "finish_reason": "eos",
+    "n_new_tokens": 115,
+    "chrf_pp": 1.723869699545304
+  },
+  {
+    "id": "flores_mr_en_dev_198",
+    "source": "अशी चिंता व्यक्त होत आहे की फ्लूची लक्षणे सौम्य राहिली तर रुग्ण आपले दैनंदिन व्यवहार करत असताना अनेक लोकांना संक्रमित करत राहतील.",
+    "target": "There is concern that patients may continue to infect more people by going through their daily routines if the flu symptoms remain mild.",
+    "output": "Marathi: Ashi chinta vyaaptit hai ki flucide lakshmanon se soamya raahil, taaki rujan apne dinanandini vyavahar ko kartan, anek lokon aane ke liye sanchetit kart rahe.",
+    "generation": "Marathi: Ashi chinta vyaaptit hai ki flucide lakshmanon se soamya raahil, taaki rujan apne dinanandini vyavahar ko kartan, anek lokon aane ke liye sanchetit kart rahe.",
+    "finish_reason": "eos",
+    "n_new_tokens": 64,
+    "chrf_pp": 12.541732017404298
+  },
+  {
+    "id": "flores_mr_en_dev_199",
+    "source": "जगातील सर्वात श्रीमंत लोकांपैकी एक असलेले अॅलन यांनी घोषणा करून त्यांची संपत्ती सागरी शोधांमध्ये गुंतवली आहे आणि त्यांना युद्धामध्ये आजीवन असलेल्या आवडीमुळे त्यांनी मुसाशीचा शोध घेणे सुरू केले.",
+    "target": "One of the world's richest people, Allen has reportedly invested much of his wealth in marine exploration and began his quest to find the Musashi out of a lifelong interest in the war.",
+    "output": "Marathi: The richest people in the world, including Allen, have announced a declaration that they are investing in the oceanic research and have started searching for Mussa's cave.",
+    "generation": "Marathi: The richest people in the world, including Allen, have announced a declaration that they are investing in the oceanic research and have started searching for Mussa's cave.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 30.52146808984807
+  }
+]

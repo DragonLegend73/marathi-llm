@@ -5,9 +5,9 @@ import pytest
 
 def test_split_manifest_no_overlap():
     splits_dir = Path("data/splits")
-    train_path = splits_dir / "s0_train_ids.json"
-    dev_path = splits_dir / "s0_dev_ids.json"
-    test_path = splits_dir / "s0_test_ids.json"
+    train_path = splits_dir / "alpaca_mr_train_ids.json"
+    dev_path = splits_dir / "alpaca_mr_dev_ids.json"
+    test_path = splits_dir / "alpaca_mr_test_ids.json"
 
     assert train_path.exists(), "Train split manifest missing"
     assert dev_path.exists(), "Dev split manifest missing"

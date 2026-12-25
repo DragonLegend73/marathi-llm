@@ -51,12 +51,35 @@ def format_ci(val: Optional[float], ci: Optional[List[float]], fmt: str = ".2f")
     return val_str
 
 
+RUN_DISPLAY_NAMES: Dict[str, str] = {
+    "base_chat": "Qwen2.5-1.5B (base)",
+    "base_alpaca": "Qwen2.5-1.5B (base, alpaca)",
+    "base_qwen3_1p7b": "Qwen3-1.7B (base)",
+    "base_gemma3_1b": "Gemma-3-1B (base)",
+    "base_llama32_1b": "Llama-3.2-1B (base)",
+    "base_sarvam1": "Sarvam-1 (base)",
+    "qwen25_1p5b_alpaca_512": "Qwen2.5-1.5B + Alpaca-mr (cap=512)",
+    "qwen25_1p5b_alpaca_768": "Qwen2.5-1.5B + Alpaca-mr",
+    "qwen3_1p7b_alpaca_768": "Qwen3-1.7B + Alpaca-mr",
+    "gemma3_1b_alpaca_768": "Gemma-3-1B + Alpaca-mr",
+    "llama32_1b_alpaca_768": "Llama-3.2-1B + Alpaca-mr",
+    "sarvam1_alpaca_768": "Sarvam-1 + Alpaca-mr",
+    "qwen25_1p5b_indicalign_768": "Qwen2.5-1.5B + IndicAlign",
+    "qwen25_1p5b_sandlogic_768": "Qwen2.5-1.5B + SandLogic",
+    "qwen25_1p5b_aya_768": "Qwen2.5-1.5B + Aya-mr (1.2k)",
+    "qwen25_1p5b_mix_sandlogic_alpaca_768": "Qwen2.5-1.5B + 50/50 SandLogic+Alpaca",
+    "seqlen_indicalign_6k_cap512": "Qwen2.5-1.5B + IndicAlign 6k (cap=512)",
+    "seqlen_indicalign_6k_cap768": "Qwen2.5-1.5B + IndicAlign 6k (cap=768)",
+    "v0_alpaca": "Qwen2.5-1.5B + v0 Pilot (alpaca)",
+    "v0_chat": "Qwen2.5-1.5B + v0 Pilot (chat)",
+}
+
+
 def build_overview_table(runs: Dict[str, Dict[str, Any]]) -> str:
     """Constructs markdown summary table comparing headline metrics across runs."""
     headers = [
+        "System",
         "Run ID",
-        "Model",
-        "Adapter",
         "Prompt Format",
         "MILU Val Acc (%)",
         "Flores en→mr (chrF++)",
@@ -77,6 +100,10 @@ def build_overview_table(runs: Dict[str, Dict[str, Any]]) -> str:
         adapter_name = m.get("adapter", "none")
         if adapter_name and adapter_name != "none":
             adapter_name = adapter_name.split("/")[-1]
+        system_label = RUN_DISPLAY_NAMES.get(
+            run_id,
+            f"{model_name}" if adapter_name == "none" else f"{model_name} ({adapter_name})",
+        )
         prompt_fmt = m.get("prompt_format", "chat")
 
         milu_val = m.get("milu_mr", {}).get("acc")
@@ -112,9 +139,8 @@ def build_overview_table(runs: Dict[str, Dict[str, Any]]) -> str:
         ifeval_str = f"{ifeval_ground:.2f}%" if ifeval_ground is not None else "—"
 
         row = [
+            system_label,
             f"`{run_id}`",
-            model_name,
-            adapter_name,
             f"`{prompt_fmt}`",
             milu_str,
             en_mr_str,
@@ -369,9 +395,9 @@ def format_paired_table(paired: Dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def calculate_stage_a_ranking(runs: Dict[str, Dict[str, Any]]) -> str:
+def calculate_model_screening_ranking(runs: Dict[str, Dict[str, Any]]) -> str:
     """
-    Applies the pre-registered Stage A selection rule (EVAL.md Section 4):
+    Applies the pre-registered Model Screening selection rule (EVAL.md Section 4):
     1. Primary: Mean rank across MILU val acc, Flores en->mr, and Flores mr->en.
     2. Equivalence: Differences where 95% paired CI includes 0.0 count as tied.
     3. Tie-breaker: IndicIFEval Ground strict -> BPC (lower better) -> training speed.
@@ -428,14 +454,15 @@ def calculate_stage_a_ranking(runs: Dict[str, Dict[str, Any]]) -> str:
     rows.sort(key=lambda x: (x["mean_rank"], -x["ifeval"], x["bpc"]))
 
     lines = [
-        "### Pre-Registered Stage A Model Ranking (EVAL.md Protocol)",
+        "### Pre-Registered Model Screening Ranking (EVAL.md Protocol)",
         "",
-        "| Rank | Run ID | Mean Rank | MILU Rank | en→mr Rank | mr→en Rank | IFEval Ground (%) | Held-out BPC |",
-        "|---|---|---|---|---|---|---|---|",
+        "| Rank | System | Run ID | Mean Rank | MILU Rank | en→mr Rank | mr→en Rank | IFEval Ground (%) | Held-out BPC |",
+        "|---|---|---|---|---|---|---|---|---|",
     ]
     for overall_rank, r in enumerate(rows, 1):
+        sys_label = RUN_DISPLAY_NAMES.get(r["run_id"], r["run_id"])
         lines.append(
-            f"| **#{overall_rank}** | `{r['run_id']}` | **{r['mean_rank']:.2f}** | #{r['r_milu']} | #{r['r_en_mr']} | #{r['r_mr_en']} | {r['ifeval']:.2f}% | {r['bpc']:.4f} |"
+            f"| **#{overall_rank}** | {sys_label} | `{r['run_id']}` | **{r['mean_rank']:.2f}** | #{r['r_milu']} | #{r['r_en_mr']} | #{r['r_mr_en']} | {r['ifeval']:.2f}% | {r['bpc']:.4f} |"
         )
 
     return "\n".join(lines)

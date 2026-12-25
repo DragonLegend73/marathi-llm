@@ -1,4 +1,4 @@
-"""Sequentially rebuilds S3, S1, and S2 at max_seq_len=768 in isolated subprocesses."""
+"""Sequentially rebuilds Aya-mr, IndicAlign, and SandLogic at max_seq_len=768 in isolated subprocesses."""
 
 import os
 import subprocess
@@ -6,9 +6,9 @@ import sys
 
 
 CONFIGS = [
-    "configs/data/s3_aya.yaml",
-    "configs/data/s1_indicalign.yaml",
-    "configs/data/s2_sandlogic.yaml",
+    "configs/data/aya_mr.yaml",
+    "configs/data/indicalign.yaml",
+    "configs/data/sandlogic.yaml",
 ]
 
 

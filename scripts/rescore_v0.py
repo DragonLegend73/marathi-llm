@@ -1,5 +1,5 @@
 """
-scripts/rescore_v0.py — Task 0.5: Re-score base model vs v0 adapter on clean S0 test split (200 prompts)
+scripts/rescore_v0.py — Task 0.5: Re-score base model vs v0 adapter on clean Alpaca-mr test split (200 prompts)
 --------------------------------------------------------------------------------------------------------
 Evaluates:
 - Corpus chrF++ against clean test ground-truth responses
@@ -42,8 +42,8 @@ def compute_script_purity(text):
     return deva_count / len(chars)
 
 def main():
-    print("Loading test split IDs from data/splits/s0_test_200.json...")
-    with open("data/splits/s0_test_200.json", "r", encoding="utf-8") as f:
+    print("Loading test split IDs from data/splits/alpaca_mr_test_200.json...")
+    with open("data/splits/alpaca_mr_test_200.json", "r", encoding="utf-8") as f:
         meta = json.load(f)
     test_ids = set(meta["row_ids"])
     print(f"Total test prompts: {len(test_ids)}")

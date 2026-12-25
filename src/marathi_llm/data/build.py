@@ -11,10 +11,10 @@ import yaml
 
 from marathi_llm.progress import get_progress_bar
 from marathi_llm.data.load import (
-    stream_s0_alpaca,
-    stream_s1_indicalign,
-    stream_s2_sandlogic,
-    stream_s3_aya,
+    stream_alpaca_mr,
+    stream_indicalign,
+    stream_sandlogic,
+    stream_aya_mr,
 )
 from marathi_llm.data.clean import (
     count_training_tokens,
@@ -51,10 +51,10 @@ def build_mix_pipeline(
     print(f"==========================================\n")
 
     SOURCE_MAP = {
-        "S0": ("s0_alpaca_12k.jsonl", "s0_alpaca_dev500.jsonl"),
-        "S1": ("s1_indicalign_12k.jsonl", "s1_indicalign_dev500.jsonl"),
-        "S2": ("s2_sandlogic_12k.jsonl", "s2_sandlogic_dev500.jsonl"),
-        "S3": ("s3_aya_12k.jsonl", "s3_aya_dev500.jsonl"),
+        "alpaca_mr": ("alpaca_mr_12k.jsonl", "alpaca_mr_dev500.jsonl"),
+        "indicalign": ("indicalign_12k.jsonl", "indicalign_dev500.jsonl"),
+        "sandlogic": ("sandlogic_12k.jsonl", "sandlogic_dev500.jsonl"),
+        "aya_mr": ("aya_mr_12k.jsonl", "aya_mr_dev500.jsonl"),
     }
 
     train_pool = []
@@ -222,26 +222,26 @@ def build_dataset_pipeline(
     max_seq_len = clean_cfg.get("max_seq_len", 512)
 
     # 1. Select stream loader
-    if source_id == "S0" or "alpaca" in source_name:
-        stream = stream_s0_alpaca()
-    elif source_id == "S1" or "indicalign" in source_name:
-        stream = stream_s1_indicalign(
+    if "alpaca" in source_id or "alpaca" in source_name:
+        stream = stream_alpaca_mr()
+    elif "indicalign" in source_id or "indicalign" in source_name:
+        stream = stream_indicalign(
             configs=cfg.get("configs"),
             per_config_limit=cfg.get("per_config_limit"),
         )
-    elif source_id == "S2" or "sandlogic" in source_name:
-        stream = stream_s2_sandlogic(
+    elif "sandlogic" in source_id or "sandlogic" in source_name:
+        stream = stream_sandlogic(
             split=cfg.get("split", "marathi"),
             limit=cfg.get("sample_limit", 200000),
         )
-    elif source_id == "S3" or "aya" in source_name:
-        stream = stream_s3_aya()
+    elif "aya" in source_id or "aya" in source_name:
+        stream = stream_aya_mr()
     else:
         raise ValueError(f"Unknown source: {source_name}")
 
-    # Load frozen S3 held-out source_ids if present so exact held-out rows never enter S3 train/dev
-    frozen_s3_ids = set()
-    if source_id == "S3":
+    # Load frozen Aya held-out source_ids if present so exact held-out rows never enter Aya train/dev
+    frozen_aya_ids = set()
+    if "aya" in source_id or "aya" in source_name:
         for eval_p in (Path("data/eval/native_prompts.jsonl"), Path("data/eval/bpc_responses.jsonl")):
             if eval_p.exists():
                 with open(eval_p, "r", encoding="utf-8") as ef:
@@ -249,9 +249,9 @@ def build_dataset_pipeline(
                         if line.strip():
                             obj = json.loads(line)
                             if obj.get("source_id"):
-                                frozen_s3_ids.add(obj["source_id"])
-        if frozen_s3_ids:
-            print(f"Loaded {len(frozen_s3_ids)} frozen S3 held-out IDs from data/eval/ to exclude.")
+                                frozen_aya_ids.add(obj["source_id"])
+        if frozen_aya_ids:
+            print(f"Loaded {len(frozen_aya_ids)} frozen Aya held-out IDs from data/eval/ to exclude.")
 
     accepted_pool = []
     pbar = get_progress_bar(total=cfg.get("sample_limit") or 52000, desc=f"Processing {source_id}", unit="row")
@@ -260,7 +260,7 @@ def build_dataset_pipeline(
         tracker.counts["raw_ingested"] += 1
         pbar.update(1)
 
-        if frozen_s3_ids and raw_row.get("id") in frozen_s3_ids:
+        if frozen_aya_ids and raw_row.get("id") in frozen_aya_ids:
             tracker.log_rejection("decontamination", "frozen_aya_heldout_id")
             continue
 
@@ -335,7 +335,7 @@ def build_dataset_pipeline(
     random.seed(seed)
     random.shuffle(accepted_pool)
 
-    # Carve out S3 held-outs ONLY if they do not already exist (keep held-out eval sets frozen)
+    # Carve out Aya held-outs ONLY if they do not already exist (keep held-out eval sets frozen)
     native_eval_prompts = []
     bpc_eval_responses = []
     heldout_cfg = cfg.get("eval_heldout", {})
@@ -343,11 +343,11 @@ def build_dataset_pipeline(
     native_eval_file = eval_dir / "native_prompts.jsonl"
     bpc_eval_file = eval_dir / "bpc_responses.jsonl"
 
-    if source_id == "S3" and heldout_cfg:
+    if ("aya" in source_id or "aya" in source_name) and heldout_cfg:
         if native_eval_file.exists() and bpc_eval_file.exists():
             print(
                 "Keeping existing frozen held-out sets in data/eval/ "
-                "(matching S3 rows were already removed during decontamination)."
+                "(matching Aya rows were already removed during decontamination)."
             )
         else:
             n_native = min(heldout_cfg.get("native_prompts_count", 100), len(accepted_pool))
@@ -473,7 +473,7 @@ def build_dataset_pipeline(
 
 def main():
     parser = argparse.ArgumentParser(description="Marathi LLM Dataset Builder")
-    parser.add_argument("--config", default="configs/data/s0_alpaca.yaml")
+    parser.add_argument("--config", default="configs/data/alpaca_mr.yaml")
     parser.add_argument("--output-dir", default="data/processed")
     parser.add_argument("--tokenizer-name", default="unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit")
     parser.add_argument("--skip-tokenizer", action="store_true")

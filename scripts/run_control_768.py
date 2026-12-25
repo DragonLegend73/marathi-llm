@@ -1,4 +1,4 @@
-"""Trains and evaluates the max_seq_len=768 Stage A1 / Stage B1 control (A_qwen25_1p5b_768)."""
+"""Trains and evaluates the max_seq_len=768 Qwen2.5-1.5B + Alpaca-mr control (qwen25_1p5b_alpaca_768)."""
 
 import os
 import subprocess
@@ -27,24 +27,24 @@ def main():
     py = sys.executable
 
     run_step(
-        "1/2 Train A_qwen25_1p5b_768 (12k S0, 1500 steps, max_seq_len=768)",
+        "1/2 Train qwen25_1p5b_alpaca_768 (12k Alpaca-mr, 1500 steps, max_seq_len=768)",
         [
             py, "-m", "marathi_llm.train",
             "--config", "configs/models/qwen25_1p5b.yaml",
-            "--data", "data/processed/s0_alpaca_12k.jsonl",
-            "--run-id", "A_qwen25_1p5b_768",
+            "--data", "data/processed/alpaca_mr_12k.jsonl",
+            "--run-id", "qwen25_1p5b_alpaca_768",
         ],
     )
 
     run_step(
-        "2/2 Evaluate A_qwen25_1p5b_768 (MILU 810 + Full Flores 997 + BPC 997)",
+        "2/2 Evaluate qwen25_1p5b_alpaca_768 (MILU 810 + Full Flores 997 + BPC 997)",
         [
             py, "-m", "marathi_llm.eval.runner",
-            "--run-id", "A_qwen25_1p5b_768",
+            "--run-id", "qwen25_1p5b_alpaca_768",
             "--prompt-format", "chat",
             "--skip-ifeval",
             "--batch-size", "4",
-            "--adapter", "results/runs/A_qwen25_1p5b_768/adapter",
+            "--adapter", "results/runs/qwen25_1p5b_alpaca_768/adapter",
         ],
     )
 

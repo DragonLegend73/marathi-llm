@@ -49,3 +49,7 @@ plan*.md
 
 # External evaluation benchmark repos
 IndicIFEval/
+
+# Local agent instructions & skills
+AGENTS.md
+.agents/

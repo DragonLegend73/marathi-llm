@@ -198,8 +198,8 @@ def test_runner_force_does_not_duplicate_generations(tmp_path, monkeypatch):
     assert gens[0]["id"] == "new_0"
 
 
-def test_stage_a_passes_model_and_prequantized_flags(monkeypatch):
-    """Regression test: run_stage_a must pass --model and --prequantized/--no-prequantized to eval runner."""
+def test_model_screening_passes_model_and_prequantized_flags(monkeypatch):
+    """Regression test: run_model_screening must pass --model and --prequantized/--no-prequantized to eval runner."""
     import sys
     import runpy
     from pathlib import Path
@@ -214,18 +214,18 @@ def test_stage_a_passes_model_and_prequantized_flags(monkeypatch):
 
     import subprocess
     monkeypatch.setattr(subprocess, "run", fake_run)
-    monkeypatch.setattr(sys, "argv", ["run_stage_a.py", "--eval-only", "--force-eval"])
+    monkeypatch.setattr(sys, "argv", ["run_model_screening.py", "--eval-only", "--force-eval"])
 
-    script_path = Path("scripts/run_stage_a.py").resolve()
+    script_path = Path("scripts/run_model_screening.py").resolve()
     runpy.run_path(str(script_path), run_name="__main__")
 
     assert len(captured_cmds) == 5
-    # A2 should pass Qwen3 hf_id and --prequantized; A5 should pass sarvam-1 and --no-prequantized + --force
+    # qwen3_1p7b should pass Qwen3 hf_id and --prequantized; sarvam1 should pass sarvam-1 and --no-prequantized + --force
     cmds_by_run = {cmd[cmd.index("--run-id") + 1]: cmd for cmd in captured_cmds}
-    assert cmds_by_run["A2_qwen3_1p7b_768"][cmds_by_run["A2_qwen3_1p7b_768"].index("--model") + 1] == "unsloth/Qwen3-1.7B-unsloth-bnb-4bit"
-    assert "--prequantized" in cmds_by_run["A2_qwen3_1p7b_768"]
-    assert cmds_by_run["A5_sarvam1_768"][cmds_by_run["A5_sarvam1_768"].index("--model") + 1] == "sarvamai/sarvam-1"
-    assert "--no-prequantized" in cmds_by_run["A5_sarvam1_768"]
-    assert "--force" in cmds_by_run["A5_sarvam1_768"]
+    assert cmds_by_run["qwen3_1p7b_alpaca_768"][cmds_by_run["qwen3_1p7b_alpaca_768"].index("--model") + 1] == "unsloth/Qwen3-1.7B-unsloth-bnb-4bit"
+    assert "--prequantized" in cmds_by_run["qwen3_1p7b_alpaca_768"]
+    assert cmds_by_run["sarvam1_alpaca_768"][cmds_by_run["sarvam1_alpaca_768"].index("--model") + 1] == "sarvamai/sarvam-1"
+    assert "--no-prequantized" in cmds_by_run["sarvam1_alpaca_768"]
+    assert "--force" in cmds_by_run["sarvam1_alpaca_768"]
 
 

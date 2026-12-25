@@ -1,0 +1,101 @@
+{
+  "run_id": "base_sarvam1",
+  "git_commit": "46692498ded72daa0596c7ad7587ee944152a876",
+  "indicifeval_commit": "c8afd8ee6d8f260628554d5d5b5284a2a9ab83e8",
+  "model": "sarvamai/sarvam-1",
+  "adapter": "none",
+  "prompt_format": "chat",
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": null,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256
+  },
+  "environment": {
+    "torch": "2.14.1+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "sacrebleu": "2.6.0",
+    "device": "cuda:0",
+    "batch_size": 2
+  },
+  "quant": "4bit",
+  "adapter_loaded": false,
+  "milu_mr": {
+    "dataset": "ai4bharat/MILU",
+    "split": "validation",
+    "acc": 37.901234567901234,
+    "ci95": [
+      34.69135802469136,
+      41.11111111111111
+    ],
+    "chance_level": 25.0,
+    "mean_option_letters_prob_mass": 0.9889101004894869,
+    "n_domains": 8,
+    "n_subjects": 41,
+    "by_domain": {
+      "Arts & Humanities": 39.325842696629216,
+      "Business Studies": 30.0,
+      "Engineering & Tech": 38.333333333333336,
+      "Environmental Sciences": 40.50632911392405,
+      "Health & Medicine": 37.5,
+      "Law & Governance": 36.986301369863014,
+      "Science": 34.166666666666664,
+      "Social Sciences": 41.42857142857143
+    },
+    "pred_letter_dist": {
+      "A": 57.160493827160494,
+      "B": 20.0,
+      "C": 16.913580246913583,
+      "D": 5.9259259259259265
+    },
+    "n": 810,
+    "shots": 0
+  },
+  "flores": {
+    "split": "dev",
+    "en_mr_chrfpp": 31.076697753265915,
+    "mr_en_chrfpp": 21.451371785600035,
+    "ci95": {
+      "en_mr": [
+        29.046064228572998,
+        33.3204617935927
+      ],
+      "mr_en": [
+        18.604009161650534,
+        24.27431425623564
+      ]
+    },
+    "mean_sentence_chrfpp": {
+      "en_mr": 33.772955727602245,
+      "mr_en": 21.48135346597118
+    }
+  },
+  "heldout_bpc": {
+    "source": "flores",
+    "bpc": 1.5288262460529598,
+    "flores_mr_dev": 1.5288262460529598,
+    "flores_mr_dev_bpb": 0.5724860549765547,
+    "perplexity": 65.259628546518,
+    "n_sentences": 997,
+    "ci95": [
+      1.5477614404298001,
+      1.5905424222381486
+    ],
+    "corpus_ci95": [
+      1.5084591650843937,
+      1.5492318718178284
+    ],
+    "bos_token_id_used": 1
+  },
+  "auto": {
+    "script_purity": 95.46030848254232,
+    "lang_id_mr": 97.5,
+    "repeat_4gram": 17.0,
+    "distinct_4grams_ratio": 0.8573927162498061,
+    "eos_rate": 83.0,
+    "mean_len_tokens": 78.48,
+    "english_leak_ratio": 0.01895935661165476,
+    "empty_output_rate": 0.0
+  }
+}

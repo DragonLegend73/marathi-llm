@@ -302,7 +302,7 @@ def get_gpu_temp_c() -> Optional[float]:
 
 
 def resolve_profile_data_path(profile_data: Optional[str], max_seq_len: int) -> Optional[str]:
-    """Resolves `--profile-data worst_case` to the E1 worst-case JSONL pool for `max_seq_len`."""
+    """Resolves `--profile-data worst_case` to the length census worst-case JSONL pool for `max_seq_len`."""
     if not profile_data:
         return None
     if profile_data == "worst_case":
@@ -666,7 +666,7 @@ def main():
         "--model", "--config", dest="model", required=True,
         help="Path to model YAML config (e.g. configs/models/qwen25_1p5b.yaml)",
     )
-    parser.add_argument("--data", default=None, help="Path to training JSONL (e.g. data/processed/s0_alpaca_12k.jsonl)")
+    parser.add_argument("--data", default=None, help="Path to training JSONL (e.g. data/processed/alpaca_mr_12k.jsonl)")
     parser.add_argument("--profile-data", default=None, help="'worst_case' or path to JSONL for --profile-only runs")
     parser.add_argument("--eval-data", default=None, help="Optional dev JSONL (auto-inferred if sibling *_dev500.jsonl exists)")
     parser.add_argument("--run-id", required=True, help="Unique run identifier under results/runs/<run_id>")

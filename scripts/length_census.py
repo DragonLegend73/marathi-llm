@@ -1,10 +1,10 @@
-"""E1 Sequence-Length Census (plan_2.md Section 2.5).
+"""Sequence-Length Census (plan_2.md Section 2.5).
 
-Streams S0-S3 through load -> normalize -> quality filters (skipping dedup/LSH
+Streams all instruction sources through load -> normalize -> quality filters (skipping dedup/LSH
 and decontamination for bounded RAM), measures exact chat-template training
 lengths (prompt + response + EOS), saves per-source length arrays and summary
-tables, builds worst-case 0.9*cap..cap pools for E2 GPU profiling, and computes
-kept-% coverage across Stage A tokenizers on a 2,000-row sample per source.
+tables, builds worst-case 0.9*cap..cap pools for GPU profiling, and computes
+kept-% coverage across Model Screening tokenizers on a 2,000-row sample per source.
 """
 
 import argparse
@@ -20,10 +20,10 @@ from transformers import AutoTokenizer
 
 from marathi_llm.data.clean import normalize_marathi_text, validate_example
 from marathi_llm.data.load import (
-    stream_s0_alpaca,
-    stream_s1_indicalign,
-    stream_s2_sandlogic,
-    stream_s3_aya,
+    stream_alpaca_mr,
+    stream_indicalign,
+    stream_sandlogic,
+    stream_aya_mr,
 )
 from marathi_llm.progress import get_progress_bar
 from marathi_llm.train import build_prompt_completion_records, format_record_for_length_check
@@ -33,13 +33,13 @@ CAPS = [384, 512, 768, 1024, 1536, 2048]
 PROFILE_CAPS = [512, 768, 1024, 1536, 2048]
 
 SOURCE_CONFIGS = {
-    "s0": "configs/data/s0_alpaca.yaml",
-    "s1": "configs/data/s1_indicalign.yaml",
-    "s2": "configs/data/s2_sandlogic.yaml",
-    "s3": "configs/data/s3_aya.yaml",
+    "alpaca_mr": "configs/data/alpaca_mr.yaml",
+    "indicalign": "configs/data/indicalign.yaml",
+    "sandlogic": "configs/data/sandlogic.yaml",
+    "aya_mr": "configs/data/aya_mr.yaml",
 }
 
-DEFAULT_STAGE_A_TOKENIZERS = [
+DEFAULT_SCREENING_TOKENIZERS = [
     ("qwen25_1p5b", "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit", None),
     ("qwen3_1p7b", "unsloth/Qwen3-1.7B-unsloth-bnb-4bit", False),
     ("gemma3_1b", "unsloth/gemma-3-1b-it-unsloth-bnb-4bit", None),
@@ -82,21 +82,21 @@ def summarize_lengths(lengths: List[int], caps: List[int] = CAPS) -> Dict[str, A
 
 
 def open_source_stream(source_key: str, cfg: Dict[str, Any]):
-    """Opens the configured raw row stream for s0/s1/s2/s3."""
-    if source_key == "s0":
-        return stream_s0_alpaca()
-    if source_key == "s1":
-        return stream_s1_indicalign(
+    """Opens the configured raw row stream for a source key."""
+    if source_key == "alpaca_mr":
+        return stream_alpaca_mr()
+    if source_key == "indicalign":
+        return stream_indicalign(
             configs=cfg.get("configs"),
             per_config_limit=cfg.get("per_config_limit"),
         )
-    if source_key == "s2":
-        return stream_s2_sandlogic(
+    if source_key == "sandlogic":
+        return stream_sandlogic(
             split=cfg.get("split", "marathi"),
             limit=cfg.get("sample_limit", 100000),
         )
-    if source_key == "s3":
-        return stream_s3_aya()
+    if source_key == "aya_mr":
+        return stream_aya_mr()
     raise ValueError(f"Unknown source key: {source_key}")
 
 
@@ -192,7 +192,7 @@ def run_source_census(
             "qwen25_chat_tokens": tok_len,
         }
 
-        # Reservoir sample for cross-tokenizer Stage A coverage
+        # Reservoir sample for cross-tokenizer Model Screening coverage
         if len(reservoir) < sample_size:
             reservoir.append(row_payload)
         else:
@@ -200,7 +200,7 @@ def run_source_census(
             if j < sample_size:
                 reservoir[j] = row_payload
 
-        # Collect worst-case rows (0.9 * cap <= tok_len <= cap) for E2 GPU profiling
+        # Collect worst-case rows (0.9 * cap <= tok_len <= cap) for GPU profiling
         for cap in PROFILE_CAPS:
             lo = int(0.9 * cap)
             if lo <= tok_len <= cap and len(worst_case_pools[cap]) < worst_case_target:
@@ -226,14 +226,14 @@ def run_source_census(
     return result, reservoir
 
 
-def evaluate_stage_a_tokenizers(
+def evaluate_screening_tokenizers(
     samples_by_source: Dict[str, List[Dict[str, Any]]],
     tokenizer_specs: List[Tuple[str, str, Optional[bool]]],
 ) -> Dict[str, Any]:
-    """Measures kept % at 512 / 768 / 1024 under each Stage A tokenizer."""
+    """Measures kept % at 512 / 768 / 1024 under each Model Screening tokenizer."""
     coverage: Dict[str, Any] = {}
     for name, hf_id, enable_thinking in tokenizer_specs:
-        print(f"\n[Stage A Tokenizer Coverage] Loading {name} ({hf_id})...")
+        print(f"\n[Model Screening Tokenizer Coverage] Loading {name} ({hf_id})...")
         try:
             tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
         except Exception as e:
@@ -266,10 +266,23 @@ def evaluate_stage_a_tokenizers(
 
 def format_summary_markdown(
     source_results: Dict[str, Dict[str, Any]],
-    stage_a_coverage: Dict[str, Any],
+    screening_coverage: Dict[str, Any],
 ) -> str:
-    """Formats clean Markdown tables for E1 length census."""
-    lines: List[str] = ["# E1 Sequence-Length Census (Qwen2.5 Chat Template)\n"]
+    """Formats clean Markdown tables for Sequence-Length Census."""
+    source_labels = {
+        "alpaca_mr": "Alpaca-mr",
+        "indicalign": "IndicAlign",
+        "sandlogic": "SandLogic",
+        "aya_mr": "Aya-mr",
+    }
+    model_labels = {
+        "qwen25_1p5b": "Qwen2.5-1.5B",
+        "qwen3_1p7b": "Qwen3-1.7B",
+        "gemma3_1b": "Gemma-3-1B",
+        "llama32_1b": "Llama-3.2-1B",
+        "sarvam1": "Sarvam-1",
+    }
+    lines: List[str] = ["# Sequence-Length Census (Qwen2.5 Chat Template)\n"]
 
     lines.append("## 1. All Sources × Caps (Qwen2.5-1.5B Chat Template + EOS)\n")
     lines.append(
@@ -279,18 +292,19 @@ def format_summary_markdown(
     for k, res in source_results.items():
         s = res["summary"]
         bc = s["by_cap"]
+        src_name = f"{source_labels[k]} (`{res['source']}`)" if k in source_labels else res["source"]
         lines.append(
-            f"| **{res['source']}** | {s['n']:,} | {s['p50']:.0f} | {s['p90']:.0f} | {s['p99']:.0f} "
+            f"| **{src_name}** | {s['n']:,} | {s['p50']:.0f} | {s['p90']:.0f} | {s['p99']:.0f} "
             f"| {bc['384']['kept_pct']:.1f}% | {bc['512']['kept_pct']:.1f}% | {bc['768']['kept_pct']:.1f}% "
             f"| {bc['1024']['kept_pct']:.1f}% | {bc['1536']['kept_pct']:.1f}% | {bc['2048']['kept_pct']:.1f}% "
             f"| {bc['512']['mean_tokens_kept']:.1f} | {bc['768']['mean_tokens_kept']:.1f} | {bc['1024']['mean_tokens_kept']:.1f} |"
         )
 
-    if "s1" in source_results and source_results["s1"]["by_subconfig"]:
-        lines.append("\n## 2. S1 IndicAlign Kept % by Sub-Config\n")
+    if "indicalign" in source_results and source_results["indicalign"]["by_subconfig"]:
+        lines.append("\n## 2. IndicAlign Kept % by Sub-Config\n")
         lines.append("| Sub-Config | Pass Clean | p50 | p90 | ≤512 | ≤768 | ≤1024 | ≤1536 | ≤2048 |")
         lines.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|")
-        for tag, sub in source_results["s1"]["by_subconfig"].items():
+        for tag, sub in source_results["indicalign"]["by_subconfig"].items():
             bc = sub["by_cap"]
             lines.append(
                 f"| `{tag}` | {sub['n']:,} | {sub['p50']:.0f} | {sub['p90']:.0f} "
@@ -298,16 +312,17 @@ def format_summary_markdown(
                 f"| {bc['1024']['kept_pct']:.1f}% | {bc['1536']['kept_pct']:.1f}% | {bc['2048']['kept_pct']:.1f}% |"
             )
 
-    if stage_a_coverage:
-        lines.append("\n## 3. Stage A Tokenizer Coverage at ≤512 / ≤768 / ≤1024 (2,000-row Sample per Source)\n")
+    if screening_coverage:
+        lines.append("\n## 3. Model Screening Tokenizer Coverage at ≤512 / ≤768 / ≤1024 (2,000-row Sample per Source)\n")
         src_keys = list(source_results.keys())
-        header = "| Model / Tokenizer | " + " | ".join(f"{k.upper()} (≤512 / ≤768 / ≤1024)" for k in src_keys) + " |"
+        header = "| Model / Tokenizer | " + " | ".join(f"{source_labels.get(k, k.upper())} (≤512 / ≤768 / ≤1024)" for k in src_keys) + " |"
         sep = "|---|" + "|".join(["---:"] * len(src_keys)) + "|"
         lines.append(header)
         lines.append(sep)
-        for m_name, cov in stage_a_coverage.items():
+        for m_name, cov in screening_coverage.items():
+            disp_name = model_labels.get(m_name, f"`{m_name}`")
             if "error" in cov:
-                lines.append(f"| `{m_name}` | " + " | ".join(["*(failed)*"] * len(src_keys)) + " |")
+                lines.append(f"| {disp_name} | " + " | ".join(["*(failed)*"] * len(src_keys)) + " |")
                 continue
             cells = []
             for k in src_keys:
@@ -318,19 +333,19 @@ def format_summary_markdown(
                     )
                 else:
                     cells.append("-")
-            lines.append(f"| `{m_name}` | " + " | ".join(cells) + " |")
+            lines.append(f"| {disp_name} | " + " | ".join(cells) + " |")
 
     return "\n".join(lines) + "\n"
 
 
 def main():
-    parser = argparse.ArgumentParser(description="E1 Sequence-Length Census (plan_2.md §2.5)")
-    parser.add_argument("--sources", nargs="+", default=["s0", "s1", "s2", "s3"])
+    parser = argparse.ArgumentParser(description="Sequence-Length Census (plan_2.md §2.5)")
+    parser.add_argument("--sources", nargs="+", default=["alpaca_mr", "indicalign", "sandlogic", "aya_mr"])
     parser.add_argument("--tokenizer", default="unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit")
     parser.add_argument("--out", default="results/length_census")
     parser.add_argument("--worst-case-target", type=int, default=200)
     parser.add_argument("--sample-size", type=int, default=2000)
-    parser.add_argument("--skip-stage-a-tokenizers", action="store_true")
+    parser.add_argument("--skip-screening-tokenizers", action="store_true")
     args = parser.parse_args()
 
     out_dir = Path(args.out)
@@ -361,7 +376,7 @@ def main():
             json.dump(res, f, indent=2)
         print(f"Saved {src_out} (n={res['summary']['n']:,}, p50={res['summary']['p50']}, p90={res['summary']['p90']})")
 
-    # Save worst-case pools for E2 GPU profiling
+    # Save worst-case pools for GPU profiling
     for cap, rows in worst_case_pools.items():
         pool_path = pools_dir / f"worst_case_{cap}.jsonl"
         with open(pool_path, "w", encoding="utf-8") as f:
@@ -369,20 +384,20 @@ def main():
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
         print(f"Saved worst-case pool for cap={cap}: {len(rows)} rows -> {pool_path}")
 
-    # Stage A tokenizer coverage
-    stage_a_coverage: Dict[str, Any] = {}
-    if not args.skip_stage_a_tokenizers:
-        stage_a_coverage = evaluate_stage_a_tokenizers(samples_by_source, DEFAULT_STAGE_A_TOKENIZERS)
-        with open(out_dir / "stage_a_tokenizer_coverage.json", "w", encoding="utf-8") as f:
-            json.dump(stage_a_coverage, f, indent=2)
+    # Model Screening tokenizer coverage
+    screening_coverage: Dict[str, Any] = {}
+    if not args.skip_screening_tokenizers:
+        screening_coverage = evaluate_screening_tokenizers(samples_by_source, DEFAULT_SCREENING_TOKENIZERS)
+        with open(out_dir / "screening_tokenizer_coverage.json", "w", encoding="utf-8") as f:
+            json.dump(screening_coverage, f, indent=2)
 
-    md = format_summary_markdown(source_results, stage_a_coverage)
+    md = format_summary_markdown(source_results, screening_coverage)
     summary_path = out_dir / "summary.md"
     with open(summary_path, "w", encoding="utf-8") as f:
         f.write(md)
 
     print("\n" + md)
-    print(f"Full E1 summary written to {summary_path}")
+    print(f"Full length-census summary written to {summary_path}")
 
 
 if __name__ == "__main__":

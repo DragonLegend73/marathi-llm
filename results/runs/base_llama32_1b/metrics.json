@@ -1,0 +1,101 @@
+{
+  "run_id": "base_llama32_1b",
+  "git_commit": "46692498ded72daa0596c7ad7587ee944152a876",
+  "indicifeval_commit": "c8afd8ee6d8f260628554d5d5b5284a2a9ab83e8",
+  "model": "unsloth/Llama-3.2-1B-Instruct-bnb-4bit",
+  "adapter": "none",
+  "prompt_format": "chat",
+  "decoding": {
+    "strategy": "greedy",
+    "temperature": null,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256
+  },
+  "environment": {
+    "torch": "2.14.1+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "sacrebleu": "2.6.0",
+    "device": "cuda:0",
+    "batch_size": 4
+  },
+  "quant": "prequantized-bnb-4bit",
+  "adapter_loaded": false,
+  "milu_mr": {
+    "dataset": "ai4bharat/MILU",
+    "split": "validation",
+    "acc": 26.79012345679012,
+    "ci95": [
+      23.824074074074076,
+      29.876543209876544
+    ],
+    "chance_level": 25.0,
+    "mean_option_letters_prob_mass": 0.12017536026065993,
+    "n_domains": 8,
+    "n_subjects": 41,
+    "by_domain": {
+      "Arts & Humanities": 29.213483146067414,
+      "Business Studies": 16.666666666666664,
+      "Engineering & Tech": 25.0,
+      "Environmental Sciences": 27.848101265822784,
+      "Health & Medicine": 17.5,
+      "Law & Governance": 27.397260273972602,
+      "Science": 26.666666666666668,
+      "Social Sciences": 31.428571428571427
+    },
+    "pred_letter_dist": {
+      "A": 91.48148148148148,
+      "B": 2.0987654320987654,
+      "C": 4.074074074074074,
+      "D": 2.345679012345679
+    },
+    "n": 810,
+    "shots": 0
+  },
+  "flores": {
+    "split": "dev",
+    "en_mr_chrfpp": 17.610212309087505,
+    "mr_en_chrfpp": 25.641920753272572,
+    "ci95": {
+      "en_mr": [
+        16.689472033887434,
+        18.539394271047147
+      ],
+      "mr_en": [
+        23.164346124536664,
+        27.9478773293812
+      ]
+    },
+    "mean_sentence_chrfpp": {
+      "en_mr": 17.978080086984264,
+      "mr_en": 25.186291536485324
+    }
+  },
+  "heldout_bpc": {
+    "source": "flores",
+    "bpc": 2.3113336277774517,
+    "flores_mr_dev": 2.3113336277774517,
+    "flores_mr_dev_bpb": 0.8655046796306274,
+    "perplexity": 16.590075906538708,
+    "n_sentences": 997,
+    "ci95": [
+      2.3380243615641394,
+      2.3920255243378867
+    ],
+    "corpus_ci95": [
+      2.287526089820252,
+      2.336321612114372
+    ],
+    "bos_token_id_used": 128000
+  },
+  "auto": {
+    "script_purity": 97.34105373699249,
+    "lang_id_mr": 97.0,
+    "repeat_4gram": 28.999999999999996,
+    "distinct_4grams_ratio": 0.7725286578208191,
+    "eos_rate": 71.0,
+    "mean_len_tokens": 148.62,
+    "english_leak_ratio": 0.026563555894323968,
+    "empty_output_rate": 0.0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "run_id": "profile_sarvam1_768",
+  "git_commit": "46692498ded72daa0596c7ad7587ee944152a876",
+  "model": "sarvamai/sarvam-1",
+  "quant": "load_in_4bit-on-load",
+  "data": "alpaca_mr_12k",
+  "max_seq_len": 768,
+  "seed": 0,
+  "profile_only": true,
+  "train": {
+    "steps": 100,
+    "elapsed_s": 637.48,
+    "final_train_loss": 1.87816,
+    "final_dev_loss": null,
+    "pct_examples_kept": 100.0,
+    "mean_tokens_kept": 88.65,
+    "per_device_batch": 1,
+    "grad_accum": 8,
+    "peak_vram_gb": 1.951,
+    "peak_vram_reserved_gb": 1.992,
+    "gpu_temp_c": 60.12,
+    "steps_per_s": 0.1569,
+    "samples_per_s": 1.2549,
+    "tokens_per_s": 111.3,
+    "full_1epoch_steps": 1500,
+    "full_1epoch_eta_min": 159.4,
+    "response_only_loss": true
+  }
+}

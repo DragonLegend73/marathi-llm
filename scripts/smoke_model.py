@@ -156,7 +156,7 @@ def main():
     parser = argparse.ArgumentParser(description="Smoke test candidate models before training")
     parser.add_argument("--model", default=None, help="Specific Hugging Face model ID")
     parser.add_argument("--config", default=None, help="Path to model config YAML")
-    parser.add_argument("--all", action="store_true", help="Run smoke tests on all default Stage A candidates")
+    parser.add_argument("--all", action="store_true", help="Run smoke tests on all default Model Screening candidates")
     args = parser.parse_args()
 
     targets: List[Dict[str, Any]] = []

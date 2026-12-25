@@ -1,0 +1,29 @@
+{
+  "run_id": "profile_qwen3_1p7b_768",
+  "git_commit": "46692498ded72daa0596c7ad7587ee944152a876",
+  "model": "unsloth/Qwen3-1.7B-unsloth-bnb-4bit",
+  "quant": "prequantized-bnb-4bit",
+  "data": "alpaca_mr_12k",
+  "max_seq_len": 768,
+  "seed": 0,
+  "profile_only": true,
+  "train": {
+    "steps": 100,
+    "elapsed_s": 566.46,
+    "final_train_loss": 0.9986,
+    "final_dev_loss": null,
+    "pct_examples_kept": 100.0,
+    "mean_tokens_kept": 307.5,
+    "per_device_batch": 2,
+    "grad_accum": 4,
+    "peak_vram_gb": 1.676,
+    "peak_vram_reserved_gb": 1.727,
+    "gpu_temp_c": 60.34,
+    "steps_per_s": 0.1765,
+    "samples_per_s": 1.4123,
+    "tokens_per_s": 434.3,
+    "full_1epoch_steps": 1500,
+    "full_1epoch_eta_min": 141.6,
+    "response_only_loss": true
+  }
+}

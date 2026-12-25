@@ -1,10 +1,10 @@
-"""Unit tests verifying BOS token count and prompt templates across all Stage A candidate tokenizers."""
+"""Unit tests verifying BOS token count and prompt templates across all Model Screening candidate tokenizers."""
 
 import pytest
 from transformers import AutoTokenizer
 from marathi_llm.generate import prepare_prompt, PLAIN_PROMPT, format_plain_prompt
 
-STAGE_A_MODELS = [
+SCREENING_MODELS = [
     "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit",
     "unsloth/Qwen3-1.7B-unsloth-bnb-4bit",
     "unsloth/gemma-3-1b-it-unsloth-bnb-4bit",
@@ -13,7 +13,7 @@ STAGE_A_MODELS = [
 ]
 
 
-@pytest.mark.parametrize("model_id", STAGE_A_MODELS)
+@pytest.mark.parametrize("model_id", SCREENING_MODELS)
 def test_exactly_one_bos_in_encoded_prompt(model_id: str):
     """
     Verifies that when prepare_prompt and tokenization occur:

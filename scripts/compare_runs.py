@@ -103,8 +103,8 @@ def main():
 
     # Generate Markdown summary
     lines = [
-        f"# Paired Run Comparison: `{run_b_id}` (B) vs `{run_a_id}` (A)\n",
-        "| Metric | Arm A | Arm B | Paired Δ (B − A) | Paired 95% CI | CI Excludes 0? |",
+        f"# Paired Run Comparison: `{run_b_id}` (Candidate) vs `{run_a_id}` (Baseline)\n",
+        "| Metric | Baseline | Candidate | Paired Δ (Candidate − Baseline) | Paired 95% CI | CI Excludes 0? |",
         "|---|---:|---:|---:|---|---|",
     ]
 
@@ -136,8 +136,8 @@ def main():
     lines.extend([
         "",
         "### Generation Auto-Metrics Comparison",
-        f"- **Arm A (`{run_a_id}`)**: script_purity={results['auto_a'].get('script_purity', 0.0):.2f}%, lang_id_mr={results['auto_a'].get('lang_id_mr', 0.0):.2f}%, repeat_4gram={results['auto_a'].get('repeat_4gram', 0.0):.2f}%, eos_rate={results['auto_a'].get('eos_rate', 0.0):.2f}%, mean_len={results['auto_a'].get('mean_len_tokens', 0.0):.1f} tok",
-        f"- **Arm B (`{run_b_id}`)**: script_purity={results['auto_b'].get('script_purity', 0.0):.2f}%, lang_id_mr={results['auto_b'].get('lang_id_mr', 0.0):.2f}%, repeat_4gram={results['auto_b'].get('repeat_4gram', 0.0):.2f}%, eos_rate={results['auto_b'].get('eos_rate', 0.0):.2f}%, mean_len={results['auto_b'].get('mean_len_tokens', 0.0):.1f} tok",
+        f"- **Baseline (`{run_a_id}`)**: script_purity={results['auto_a'].get('script_purity', 0.0):.2f}%, lang_id_mr={results['auto_a'].get('lang_id_mr', 0.0):.2f}%, repeat_4gram={results['auto_a'].get('repeat_4gram', 0.0):.2f}%, eos_rate={results['auto_a'].get('eos_rate', 0.0):.2f}%, mean_len={results['auto_a'].get('mean_len_tokens', 0.0):.1f} tok",
+        f"- **Candidate (`{run_b_id}`)**: script_purity={results['auto_b'].get('script_purity', 0.0):.2f}%, lang_id_mr={results['auto_b'].get('lang_id_mr', 0.0):.2f}%, repeat_4gram={results['auto_b'].get('repeat_4gram', 0.0):.2f}%, eos_rate={results['auto_b'].get('eos_rate', 0.0):.2f}%, mean_len={results['auto_b'].get('mean_len_tokens', 0.0):.1f} tok",
     ])
 
     md_out = "\n".join(lines) + "\n"

@@ -1,0 +1,51 @@
+run_id: profile_sarvam1_768
+git_commit: 46692498ded72daa0596c7ad7587ee944152a876
+model_config: configs/models/sarvam1.yaml
+hf_id: sarvamai/sarvam-1
+quant: load_in_4bit-on-load
+data_path: data/processed/alpaca_mr_12k.jsonl
+eval_data_path: data/processed/alpaca_mr_dev500.jsonl
+max_seq_len: 768
+has_chat_template: true
+enable_thinking: null
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.0
+  use_rslora: false
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+train:
+  lr: 0.0002
+  epochs: 1.0
+  max_steps: 100
+  per_device_batch: 1
+  grad_accum: 8
+  effective_batch: 8
+  gradient_checkpointing: unsloth
+  response_only_loss: true
+  seed: 0
+  save_steps: 250
+  eval_steps: 250
+  bf16: true
+  fp16: false
+train_length_stats:
+  total: 12000
+  kept: 12000
+  dropped: 0
+  pct_examples_kept: 100.0
+  mean_tokens_kept: 88.65
+  max_seq_len: 768
+eval_length_stats:
+  total: 500
+  kept: 500
+  dropped: 0
+  pct_examples_kept: 100.0
+  mean_tokens_kept: 89.59
+  max_seq_len: 768

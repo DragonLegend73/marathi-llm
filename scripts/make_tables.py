@@ -3,7 +3,7 @@
 Outputs:
 - results/tables/baseline_matrix.md
 - results/tables/control_768.md
-- results/tables/stage_b_screening.md
+- results/tables/dataset_screening.md
 """
 
 import json
@@ -54,8 +54,8 @@ def make_baseline_matrix(runs_dir: Path, out_dir: Path) -> str:
 
 def make_control_table(runs_dir: Path, out_dir: Path) -> str:
     base = load_metrics(runs_dir / "base_chat")
-    c512 = load_metrics(runs_dir / "A_qwen25_1p5b")
-    c768 = load_metrics(runs_dir / "A_qwen25_1p5b_768")
+    c512 = load_metrics(runs_dir / "qwen25_1p5b_alpaca_512")
+    c768 = load_metrics(runs_dir / "qwen25_1p5b_alpaca_768")
 
     milu_b = base["milu_mr"]["acc"]
     milu_512 = c512["milu_mr"]["acc"]
@@ -82,7 +82,7 @@ def make_control_table(runs_dir: Path, out_dir: Path) -> str:
     eos_768 = c768["auto"]["eos_rate"]
 
     lines = [
-        "| Metric | Base (Zero-shot `chat`) | Control 512 (`A_qwen25_1p5b`) | **Control 768 (`A_qwen25_1p5b_768`)** | Δ vs Base | Δ vs Control 512 |",
+        "| Metric | Base (Zero-shot `chat`) | Control 512 (`Qwen2.5-1.5B`) | **Control 768 (`Qwen2.5-1.5B`)** | Δ vs Base | Δ vs Control 512 |",
         "|---|---:|---:|---:|---:|---:|",
         f"| **MILU dev acc (%)** *(n=810)* | {milu_b:.2f} `[{base['milu_mr']['ci95'][0]:.2f}, {base['milu_mr']['ci95'][1]:.2f}]` | {milu_512:.2f} `[{c512['milu_mr']['ci95'][0]:.2f}, {c512['milu_mr']['ci95'][1]:.2f}]` | **{milu_768:.2f}** `[{c768['milu_mr']['ci95'][0]:.2f}, {c768['milu_mr']['ci95'][1]:.2f}]` | {milu_768 - milu_b:+.2f} pp | {milu_768 - milu_512:+.2f} pp |",
         f"| **Flores en→mr chrF++** *(n=997)* | {em_b:.2f} `[{base['flores']['ci95']['en_mr'][0]:.2f}, {base['flores']['ci95']['en_mr'][1]:.2f}]` | {em_512:.2f} `[{c512['flores']['ci95']['en_mr'][0]:.2f}, {c512['flores']['ci95']['en_mr'][1]:.2f}]` | **{em_768:.2f}** `[{c768['flores']['ci95']['en_mr'][0]:.2f}, {c768['flores']['ci95']['en_mr'][1]:.2f}]` | **{em_768 - em_b:+.2f}** | **{em_768 - em_512:+.2f}** |",
@@ -115,32 +115,32 @@ def compute_flores_200_ci(records_path: Path) -> List[float]:
     return [round(lo, 2), round(hi, 2)]
 
 
-def make_stage_b_screening_table(runs_dir: Path, out_dir: Path) -> str:
-    b1_dir = runs_dir / "A_qwen25_1p5b_768"
-    b2_dir = runs_dir / "B2_s1_indicalign_12k"
-    b3_dir = runs_dir / "B3_s2_sandlogic_12k"
-    b4_dir = runs_dir / "B4_s3_aya_1p2k"
+def make_dataset_screening_table(runs_dir: Path, out_dir: Path) -> str:
+    alpaca_dir = runs_dir / "qwen25_1p5b_alpaca_768"
+    indicalign_dir = runs_dir / "qwen25_1p5b_indicalign_768"
+    sandlogic_dir = runs_dir / "qwen25_1p5b_sandlogic_768"
+    aya_dir = runs_dir / "qwen25_1p5b_aya_768"
 
-    m1 = load_metrics(b1_dir)
-    m2 = load_metrics(b2_dir)
-    m3 = load_metrics(b3_dir)
-    m4 = load_metrics(b4_dir)
+    m1 = load_metrics(alpaca_dir)
+    m2 = load_metrics(indicalign_dir)
+    m3 = load_metrics(sandlogic_dir)
+    m4 = load_metrics(aya_dir)
 
-    # Compute B1 n=200 Flores scores and CIs for exact alignment with B2-B4
-    b1_en_mr_recs = b1_dir / "flores_en_mr_records.json"
-    b1_mr_en_recs = b1_dir / "flores_mr_en_records.json"
-    b1_em_ci = compute_flores_200_ci(b1_en_mr_recs)
-    b1_me_ci = compute_flores_200_ci(b1_mr_en_recs)
+    # Compute Alpaca-mr control n=200 Flores scores and CIs for exact alignment with candidate sources
+    alpaca_en_mr_recs = alpaca_dir / "flores_en_mr_records.json"
+    alpaca_mr_en_recs = alpaca_dir / "flores_mr_en_records.json"
+    b1_em_ci = compute_flores_200_ci(alpaca_en_mr_recs)
+    b1_me_ci = compute_flores_200_ci(alpaca_mr_en_recs)
 
-    with open(b1_en_mr_recs) as f:
+    with open(alpaca_en_mr_recs) as f:
         recs_em = json.load(f)[:200]
-    with open(b1_mr_en_recs) as f:
+    with open(alpaca_mr_en_recs) as f:
         recs_me = json.load(f)[:200]
     b1_em_200 = sacrebleu.corpus_chrf([r["output"] for r in recs_em], [[r["target"] for r in recs_em]], word_order=2).score
     b1_me_200 = sacrebleu.corpus_chrf([r["output"] for r in recs_me], [[r["target"] for r in recs_me]], word_order=2).score
 
     lines = [
-        "| Metric | B1: S0 Alpaca-mr (12k) | B2: S1 IndicAlign (12k) | B3: S2 SandLogic (12k) | B4: S3 Aya-mr (1.2k) |",
+        "| Metric | Alpaca-mr (12k) | IndicAlign (12k) | SandLogic (12k) | Aya-mr (1.2k) |",
         "|---|---:|---:|---:|---:|",
         "| **Examples / Steps** | 12,000 / 1,500 | 12,000 / 1,500 | 12,000 / 1,500 | 1,203 / 151 |",
         "| **Total Train Tokens** | 3.89M | 3.85M | 4.99M | 0.23M |",
@@ -159,7 +159,7 @@ def make_stage_b_screening_table(runs_dir: Path, out_dir: Path) -> str:
         f"| Clean EOS Rate (%) | **{m1['auto']['eos_rate']:.2f}** | {m2['auto']['eos_rate']:.2f} | {m3['auto']['eos_rate']:.2f} | {m4['auto']['eos_rate']:.2f} |",
     ]
     md = "\n".join(lines) + "\n"
-    (out_dir / "stage_b_screening.md").write_text(md, encoding="utf-8")
+    (out_dir / "dataset_screening.md").write_text(md, encoding="utf-8")
     return md
 
 
@@ -174,8 +174,8 @@ def main():
     print("Generating results/tables/control_768.md...")
     make_control_table(runs_dir, out_dir)
 
-    print("Generating results/tables/stage_b_screening.md...")
-    make_stage_b_screening_table(runs_dir, out_dir)
+    print("Generating results/tables/dataset_screening.md...")
+    make_dataset_screening_table(runs_dir, out_dir)
 
     print("All tables successfully generated in results/tables/!")
 

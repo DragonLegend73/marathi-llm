@@ -1,0 +1,29 @@
+{
+  "run_id": "profile_gemma3_1b_768",
+  "git_commit": "46692498ded72daa0596c7ad7587ee944152a876",
+  "model": "unsloth/gemma-3-1b-it-unsloth-bnb-4bit",
+  "quant": "prequantized-bnb-4bit",
+  "data": "alpaca_mr_12k",
+  "max_seq_len": 768,
+  "seed": 0,
+  "profile_only": true,
+  "train": {
+    "steps": 100,
+    "elapsed_s": 1404.12,
+    "final_train_loss": 2.47624,
+    "final_dev_loss": null,
+    "pct_examples_kept": 100.0,
+    "mean_tokens_kept": 99.82,
+    "per_device_batch": 2,
+    "grad_accum": 4,
+    "peak_vram_gb": 1.134,
+    "peak_vram_reserved_gb": 1.154,
+    "gpu_temp_c": 53.59,
+    "steps_per_s": 0.0712,
+    "samples_per_s": 0.5698,
+    "tokens_per_s": 56.9,
+    "full_1epoch_steps": 1500,
+    "full_1epoch_eta_min": 351.0,
+    "response_only_loss": true
+  }
+}

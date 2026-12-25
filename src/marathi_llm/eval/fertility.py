@@ -2,9 +2,9 @@
 
 Measures:
 - Tokens per word on native/human Marathi (Flores-IN dev)
-- Tokens per word on translated Marathi (S0 Alpaca dev responses)
+- Tokens per word on translated Marathi (Alpaca-mr dev responses)
 - Tokens per character
-- % of full S0 training examples exceeding sequence length limits (512 tokens)
+- % of full Alpaca-mr training examples exceeding sequence length limits (512 tokens)
 """
 
 import json
@@ -16,7 +16,7 @@ from transformers import AutoTokenizer
 
 
 def extract_instruction_and_response(translated_text: str) -> Tuple[str, str]:
-    """Extracts Marathi instruction and response from S0 Alpaca translated_text."""
+    """Extracts Marathi instruction and response from Alpaca-mr translated_text."""
     inst = ""
     resp = ""
     if "### प्रतिसाद:" in translated_text:
@@ -32,10 +32,10 @@ def extract_instruction_and_response(translated_text: str) -> Tuple[str, str]:
 
 def load_marathi_eval_data(
     flores_path: str = None,
-    s0_dev_ids_path: str = "data/splits/s0_dev_ids.json",
-    s0_dataset_name: str = "rachittshah/alpaca-marahti",
+    alpaca_dev_ids_path: str = "data/splits/alpaca_mr_dev_ids.json",
+    alpaca_dataset_name: str = "rachittshah/alpaca-marahti",
 ) -> Dict[str, List[str]]:
-    """Loads Flores Marathi sentences, S0 Marathi responses, and full S0 examples."""
+    """Loads Flores Marathi sentences, Alpaca-mr Marathi responses, and full Alpaca-mr examples."""
     flores_sentences = []
 
     # 1. Flores-IN Marathi source sentences (human-written reference)
@@ -59,16 +59,16 @@ def load_marathi_eval_data(
                 if src:
                     flores_sentences.append(src)
 
-    # 2. S0 dev split: extract Marathi response and full example from translated_text
-    s0_responses = []
-    s0_full_examples = []
-    s0_file = Path(s0_dev_ids_path)
+    # 2. Alpaca-mr dev split: extract Marathi response and full example from translated_text
+    alpaca_responses = []
+    alpaca_full_examples = []
+    alpaca_file = Path(alpaca_dev_ids_path)
 
-    if s0_file.exists():
+    if alpaca_file.exists():
         try:
             from datasets import load_dataset
-            ds = load_dataset(s0_dataset_name, split="train")
-            with open(s0_file, "r", encoding="utf-8") as f:
+            ds = load_dataset(alpaca_dataset_name, split="train")
+            with open(alpaca_file, "r", encoding="utf-8") as f:
                 raw_ids = json.load(f)
                 dev_ids = set(raw_ids.get("row_ids", []) if isinstance(raw_ids, dict) else raw_ids)
 
@@ -78,16 +78,16 @@ def load_marathi_eval_data(
                     trans_text = raw_row.get("translated_text", "")
                     inst, resp = extract_instruction_and_response(trans_text)
                     if resp:
-                        s0_responses.append(resp)
+                        alpaca_responses.append(resp)
                     if trans_text:
-                        s0_full_examples.append(trans_text)
+                        alpaca_full_examples.append(trans_text)
         except Exception as e:
-            print(f"Warning: could not load S0 dev responses: {e}")
+            print(f"Warning: could not load Alpaca-mr dev responses: {e}")
 
     return {
         "flores": flores_sentences,
-        "s0_responses": s0_responses,
-        "s0_full_examples": s0_full_examples,
+        "alpaca_responses": alpaca_responses,
+        "alpaca_full_examples": alpaca_full_examples,
     }
 
 
@@ -141,22 +141,22 @@ def analyze_tokenizers(
         try:
             tokenizer = AutoTokenizer.from_pretrained(tid, trust_remote_code=True)
             flores_res = compute_text_fertility(tokenizer, data["flores"])
-            s0_res = compute_text_fertility(tokenizer, data["s0_responses"])
-            all_texts = data["flores"] + data["s0_responses"]
+            alpaca_res = compute_text_fertility(tokenizer, data["alpaca_responses"])
+            all_texts = data["flores"] + data["alpaca_responses"]
             combined_res = compute_text_fertility(tokenizer, all_texts)
-            trunc_512 = compute_truncation_rate(tokenizer, data["s0_full_examples"], max_len=512)
-            trunc_768 = compute_truncation_rate(tokenizer, data["s0_full_examples"], max_len=max_len)
+            trunc_512 = compute_truncation_rate(tokenizer, data["alpaca_full_examples"], max_len=512)
+            trunc_768 = compute_truncation_rate(tokenizer, data["alpaca_full_examples"], max_len=max_len)
 
             results[tid] = {
                 "flores_tokens_per_word": flores_res["tokens_per_word"],
-                "s0_tokens_per_word": s0_res["tokens_per_word"],
+                "alpaca_tokens_per_word": alpaca_res["tokens_per_word"],
                 "combined_tokens_per_word": combined_res["tokens_per_word"],
                 "combined_tokens_per_char": combined_res["tokens_per_char"],
                 "pct_exceeding_512": trunc_512,
                 "pct_exceeding_768": trunc_768,
                 "n_flores": len(data["flores"]),
-                "n_s0_responses": len(data["s0_responses"]),
-                "n_s0_full_examples": len(data["s0_full_examples"]),
+                "n_alpaca_responses": len(data["alpaca_responses"]),
+                "n_alpaca_full_examples": len(data["alpaca_full_examples"]),
             }
         except Exception as e:
             print(f"Failed to analyze tokenizer {tid}: {e}")
@@ -166,12 +166,12 @@ def analyze_tokenizers(
 def format_markdown_table(results: Dict[str, Dict[str, Any]]) -> str:
     """Formats fertility results as a markdown table."""
     lines = [
-        "| Model / Tokenizer | Flores T/W | S0-mr T/W | Combined T/W | Combined T/Char | % S0 > 512 |",
+        "| Model / Tokenizer | Flores T/W | Alpaca-mr T/W | Combined T/W | Combined T/Char | % Alpaca > 512 |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for name, r in results.items():
         lines.append(
-            f"| `{name}` | {r['flores_tokens_per_word']:.2f} | {r['s0_tokens_per_word']:.2f} | "
+            f"| `{name}` | {r['flores_tokens_per_word']:.2f} | {r['alpaca_tokens_per_word']:.2f} | "
             f"{r['combined_tokens_per_word']:.2f} | {r['combined_tokens_per_char']:.2f} | {r['pct_exceeding_512']:.1f}% |"
         )
     return "\n".join(lines)
@@ -190,13 +190,13 @@ def main():
         help="List of tokenizer IDs",
     )
     parser.add_argument("--flores", default=None)
-    parser.add_argument("--s0-dev", default="data/splits/s0_dev_ids.json")
+    parser.add_argument("--alpaca-dev", default="data/splits/alpaca_mr_dev_ids.json")
     parser.add_argument("--output", default="results/fertility.json")
     args = parser.parse_args()
 
-    data = load_marathi_eval_data(args.flores, args.s0_dev)
-    print(f"Loaded {len(data['flores'])} Flores sentences, {len(data['s0_responses'])} S0 Marathi responses, "
-          f"and {len(data['s0_full_examples'])} full S0 examples.")
+    data = load_marathi_eval_data(args.flores, args.alpaca_dev)
+    print(f"Loaded {len(data['flores'])} Flores sentences, {len(data['alpaca_responses'])} Alpaca-mr responses, "
+          f"and {len(data['alpaca_full_examples'])} full Alpaca-mr examples.")
 
     results = analyze_tokenizers(args.tokenizers, data)
     print("\n" + format_markdown_table(results) + "\n")

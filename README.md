@@ -8,11 +8,11 @@ Marathi is spoken by over 83 million people but remains under-represented in ope
 
 - **Done**:
   - Reproducible evaluation harness (`MILU-Marathi`, `Flores-IN`, held-out `BPC`, script purity / lang-ID / repetition / EOS checks) and matched-format 4-way pilot `v0` benchmark.
-  - Data pipeline audit, Devanagari word-tokenization fix, widened decontamination index, and `pipeline_version: 2.2` dataset rebuild at `max_seq_len = 768` (`S0`–`S3` + `B5` mix).
-  - Sequence-length study (`E1`–`E4`), `A_qwen25_1p5b_768` control retraining, and tokenizer fertility/coverage profiling across 5 candidate architectures.
-  - Dataset source screening (`B1`–`B4`: Alpaca-mr, IndicAlign, SandLogic, Aya-mr) and 50/50 `S2 + S0` mix (`B5`) on `Qwen2.5-1.5B-Instruct`.
+  - Data pipeline audit, Devanagari word-tokenization fix, widened decontamination index, and `pipeline_version: 2.2` dataset rebuild at `max_seq_len = 768` (`Alpaca-mr`, `IndicAlign`, `SandLogic`, `Aya-mr`, and `50/50 SandLogic+Alpaca` mix).
+  - Sequence-length study (`512`–`2048` cap probes & `IndicAlign` 6k paired comparison), `Qwen2.5-1.5B` (`cap=768`) control retraining, and tokenizer fertility/coverage profiling across 5 candidate architectures.
+  - Dataset screening (`Alpaca-mr`, `IndicAlign`, `SandLogic`, `Aya-mr`, and `50/50 SandLogic+Alpaca` mix) on `Qwen2.5-1.5B`.
 - **In Progress / Planned**:
-  - Multi-architecture model screening on `S0` at `max_seq_len = 768` (`Qwen3-1.7B`, `Gemma-3-1B-it`, `Llama-3.2-1B-Instruct`, `Sarvam-1` vs. `Qwen2.5-1.5B-Instruct` control) — *Planned* (configs ready in [`configs/models/`](configs/models/) and [`scripts/run_stage_a.py`](scripts/run_stage_a.py)).
+  - Multi-architecture model screening on `Alpaca-mr` at `max_seq_len = 768` (`Qwen3-1.7B`, `Gemma-3-1B`, `Llama-3.2-1B`, `Sarvam-1` vs. `Qwen2.5-1.5B` control) — *In Progress* (configs ready in [`configs/models/`](configs/models/) and [`scripts/run_model_screening.py`](scripts/run_model_screening.py)).
   - Final full-scale training, held-out test evaluation using the newer AI4Bharat `Indic-LLM-Eval-Suite` (`MILU-1.5`, `Indic-IFEval-1.5`, `Indic-Bias`, plus `Flores-IN` test & `XQuAD-IN`), and GGUF export — *Implemented in harness; evaluation runs Planned*.
 
 ---
@@ -61,11 +61,11 @@ Full per-run outputs are saved in [`results/runs/`](results/runs/):
 
 ## Data Pipeline Audit & Fix
 
-> While auditing the data pipeline I found that word tokenization used `\w+`, which splits Devanagari words at vowel signs, so the "8-word" overlap check actually matched ~3-word spans and rejected 11,378 rows (~22%) as false benchmark contamination. I fixed tokenization (shared [`text.py`](src/marathi_llm/data/text.py) helper excluding danda punctuation `।`/`॥`), widened the decontamination index to MILU val/test, Flores, XQuAD-IN, IndicIFEval, and native prompts, and enforced sequence length bounds. Re-auditing the v0 training data with the fixed matcher found 1 overlapping row out of 52,002 (an IndicIFEval riddle prompt at n=8, no overlap detected with Flores or MILU). Regression tests cover the tokenizer bug and prompt-template parity. The initial 512-token cleaned build (30,509 pool after filtering 51,973 ingested rows) is archived in [`data/processed/archive_cap512/`](data/processed/archive_cap512/); the active Phase 3/4 pipeline uses `pipeline_version: 2.2` with `max_seq_len = 768` and the chat-template counter (44,644 clean pool for S0; built into [`data/processed/s0_alpaca_12k.jsonl`](data/processed/s0_alpaca_12k.jsonl)).
+> While auditing the data pipeline I found that word tokenization used `\w+`, which splits Devanagari words at vowel signs, so the "8-word" overlap check actually matched ~3-word spans and rejected 11,378 rows (~22%) as false benchmark contamination. I fixed tokenization (shared [`text.py`](src/marathi_llm/data/text.py) helper excluding danda punctuation `।`/`॥`), widened the decontamination index to MILU val/test, Flores, XQuAD-IN, IndicIFEval, and native prompts, and enforced sequence length bounds. Re-auditing the v0 training data with the fixed matcher found 1 overlapping row out of 52,002 (an IndicIFEval riddle prompt at n=8, no overlap detected with Flores or MILU). Regression tests cover the tokenizer bug and prompt-template parity. The initial 512-token cleaned build (30,509 pool after filtering 51,973 ingested rows) is archived in [`data/processed/archive_cap512/`](data/processed/archive_cap512/); the active pipeline uses `pipeline_version: 2.2` with `max_seq_len = 768` and the chat-template counter (44,644 clean pool for Alpaca-mr; built into [`data/processed/alpaca_mr_12k.jsonl`](data/processed/alpaca_mr_12k.jsonl)).
 
 Audit artifacts:
 - [`results/audit_v0_contamination.json`](results/audit_v0_contamination.json)
-- [`data/processed/s0_alpaca.stats.json`](data/processed/s0_alpaca.stats.json)
+- [`data/processed/alpaca_mr.stats.json`](data/processed/alpaca_mr.stats.json)
 
 ---
 
@@ -97,17 +97,17 @@ Detailed telemetry is logged in [`results/hw_profile.json`](results/hw_profile.j
 
 ## Sequence-Length Study & Rebuild (`max_seq_len = 768`)
 
-Before screening models and data sources, we conducted a sequence-length study (E1–E4) to avoid truncating long conversational rows:
-- **E1 Census**: Under the chat template, `cap=512` rejected 53% of S1 (IndicAlign) and 71% of S2 (SandLogic).
-- **E2 Worst-Case Probes**: Tested 100 worst-case steps (`batch=2 × accum=4`) on the RTX 3050 Ti Laptop GPU (4 GB VRAM) across sequence caps `{512, 768, 1024, 1536, 2048}`. Peak reserved VRAM grew by only ~40–100 MB per step (`1.42 GB` at 512 → `1.70 GB` at 2048) with zero OOMs.
-- **E3 Paired Mini-Experiment (S1-6k)**: Paired item-level evaluation showed held-out Marathi BPC improved significantly (`2.3245 → 2.2879`, paired 95% CI `[−0.0408, −0.0323]`), Flores mr→en gained `+3.09` chrF++ (`[+0.76, +5.23]`), and MILU had zero regressions.
-- **Pre-Registered Decision**: **Adopted `max_seq_len = 768`**. S0–S3 datasets were rebuilt under `pipeline_version: "2.2"` using chat-template length counting and uniform sampling for S1.
+Before screening models and data sources, we conducted a sequence-length study to avoid truncating long conversational rows:
+- **Length Census**: Under the chat template, `cap=512` rejected 53% of IndicAlign and 71% of SandLogic.
+- **Worst-Case Memory Probes**: Tested 100 worst-case steps (`batch=2 × accum=4`) on the RTX 3050 Ti Laptop GPU (4 GB VRAM) across sequence caps `{512, 768, 1024, 1536, 2048}`. Peak reserved VRAM grew by only ~40–100 MB per step (`1.42 GB` at 512 → `1.70 GB` at 2048) with zero OOMs.
+- **Paired Mini-Experiment (`IndicAlign` 6k, `cap=768` vs `cap=512`)**: Paired item-level evaluation showed held-out Marathi BPC improved significantly (`2.3245 → 2.2879`, paired 95% CI `[−0.0408, −0.0323]`), Flores mr→en gained `+3.09` chrF++ (`[+0.76, +5.23]`), and MILU had zero regressions.
+- **Pre-Registered Decision**: **Adopted `max_seq_len = 768`**. All four datasets were rebuilt under `pipeline_version: "2.2"` using chat-template length counting and uniform sampling for IndicAlign.
 
-### Stage A Control & Baseline Retraining (`A_qwen25_1p5b_768`)
+### Baseline Control Retraining (`Qwen2.5-1.5B` at `cap=768`)
 
-The baseline control was retrained from scratch at `max_seq_len = 768` (12k S0, 1,500 steps, response-only loss, `batch=2 × accum=4`, seed 0) and fully evaluated on dev (`n=810` MILU, full `n=997` Flores, `n=997` BPC):
+The `Qwen2.5-1.5B` baseline control was retrained from scratch at `max_seq_len = 768` (12k Alpaca-mr, 1,500 steps, response-only loss, `batch=2 × accum=4`, seed 0) and fully evaluated on dev (`n=810` MILU, full `n=997` Flores, `n=997` BPC):
 
-| Metric | Base (Zero-shot `chat`) | Control 512 (`A_qwen25_1p5b`) | **Control 768 (`A_qwen25_1p5b_768`)** | Δ vs Base | Δ vs Control 512 |
+| Metric | Base (Zero-shot `chat`) | Control (`cap=512`) | **Control (`cap=768`)** | Δ vs Base | Δ vs Control 512 |
 |---|---:|---:|---:|---:|---:|
 | **MILU dev acc (%)** *(n=810)* | 27.16 `[24.20, 30.37]` | 28.64 `[25.68, 31.98]` | **29.14** `[25.93, 32.22]` | +1.98 pp | +0.49 pp |
 | **Flores en→mr chrF++** *(n=997)* | 9.45 `[9.16, 9.73]` | 10.70 `[10.40, 11.03]` | **11.20** `[10.86, 11.56]` | **+1.75** | **+0.50** |
@@ -118,11 +118,11 @@ The baseline control was retrained from scratch at `max_seq_len = 768` (12k S0, 
 
 ---
 
-## Dataset Source Screening (`B1`–`B5`, `Qwen2.5-1.5B` at `max_seq_len = 768`)
+## Dataset Source Screening (`Qwen2.5-1.5B` at `max_seq_len = 768`)
 
 Each source was trained for 1 epoch (seed 0, response-only loss) on `Qwen2.5-1.5B-Instruct` at `cap=768` and evaluated on MILU dev (`n=810`), Flores-IN dev (`n=200` screening subset), and held-out Marathi BPC (`n=997`):
 
-| Metric | B1: S0 Alpaca-mr (12k) | B2: S1 IndicAlign (12k) | B3: S2 SandLogic (12k) | B4: S3 Aya-mr (1.2k) | B5: 50% S2 + 50% S0 (12k) |
+| Metric | Alpaca-mr (12k) | IndicAlign (12k) | SandLogic (12k) | Aya-mr (1.2k) | 50/50 SandLogic+Alpaca (12k) |
 |---|---:|---:|---:|---:|---:|
 | **Examples / Steps** | 12,000 / 1,500 | 12,000 / 1,500 | 12,000 / 1,500 | 1,203 / 151 | 12,000 / 1,500 |
 | **Total Train Tokens** | 3.89M | 3.85M | 4.99M | 0.23M | 4.42M |
@@ -137,23 +137,23 @@ Each source was trained for 1 epoch (seed 0, response-only loss) on `Qwen2.5-1.5
 | Clean EOS Rate (%) | **42.43** | 16.50 | 33.00 | 13.50 | 35.00 |
 
 *Key takeaways:*
-- **S2 (SandLogic)** boosted MILU (`30.12%`) and mr→en (`29.67`), but introduced a `15.61%` English leak on Marathi generation.
-- **B5 (50% S2 + 50% S0)** achieved the highest MILU accuracy (`31.60%`) and lowest held-out BPC (`2.1550`) among the `cap=768` runs while reducing English leakage from `15.61%` down to `0.08%` (`99.92%` script purity).
-- Full per-run summaries and tables are saved in [`results/summary.md`](results/summary.md) and [`results/tables/stage_b_screening.md`](results/tables/stage_b_screening.md).
+- **SandLogic** boosted MILU (`30.12%`) and mr→en (`29.67`), but introduced a `15.61%` English leak on Marathi generation.
+- **50/50 SandLogic+Alpaca** achieved the highest MILU accuracy (`31.60%`) and lowest held-out BPC (`2.1550`) among the `cap=768` runs while reducing English leakage from `15.61%` down to `0.08%` (`99.92%` script purity).
+- Full per-run summaries and tables are saved in [`results/summary.md`](results/summary.md) and [`results/tables/dataset_screening.md`](results/tables/dataset_screening.md).
 
 ---
 
-## Tokenizer Fertility & Candidate Model Coverage *(Model Screening Planned)*
+## Tokenizer Fertility & Candidate Model Coverage *(Model Screening In Progress)*
 
-To prepare for multi-architecture screening, we profiled Marathi tokenizer fertility ([`results/fertility.json`](results/fertility.json)) and `cap=768` sequence retention across 2,000 samples per dataset ([`results/length_census/stage_a_tokenizer_coverage.json`](results/length_census/stage_a_tokenizer_coverage.json)):
+To prepare for multi-architecture screening, we profiled Marathi tokenizer fertility ([`results/fertility.json`](results/fertility.json)) and `cap=768` sequence retention across 2,000 samples per dataset ([`results/length_census/screening_tokenizer_coverage.json`](results/length_census/screening_tokenizer_coverage.json)):
 
-- **Tokenizer Fertility** (combined Flores + S0): `Qwen2.5-1.5B-Instruct` requires **6.60 tokens/word** (`0.95` tokens/char), whereas `Sarvam-1` requires only **1.77 tokens/word** (`0.26` tokens/char).
-- **Retention at `max_seq_len = 768`** (`S0` / `S1` / `S2` / `S3` kept %):
-  - `Qwen2.5-1.5B-Instruct` *(control, done)*: `94.3%` / `59.6%` / `47.6%` / `88.8%`
-  - `Qwen3-1.7B` *(planned)*: `94.8%` / `60.0%` / `48.7%` / `88.9%`
-  - `Gemma-3-1B-it` *(planned)*: `100.0%` / `90.5%` / `98.8%` / `97.6%`
-  - `Llama-3.2-1B-Instruct` *(planned)*: `99.0%` / `72.0%` / `67.6%` / `90.5%`
-  - `Sarvam-1` *(planned)*: `100.0%` / `91.2%` / `99.6%` / `98.0%`
+- **Tokenizer Fertility** (combined Flores + Alpaca-mr): `Qwen2.5-1.5B` and `Qwen3-1.7B` require **6.60 tokens/word** (`0.95` tok/char), `Llama-3.2-1B` requires **3.92 tokens/word** (`0.57` tok/char), `Gemma-3-1B` requires **1.97 tokens/word** (`0.28` tok/char), and `Sarvam-1` requires only **1.77 tokens/word** (`0.26` tok/char).
+- **Retention at `max_seq_len = 768`** (`Alpaca-mr` / `IndicAlign` / `SandLogic` / `Aya-mr` kept %):
+  - `Qwen2.5-1.5B` *(control, done)*: `94.3%` / `59.6%` / `47.6%` / `88.8%`
+  - `Qwen3-1.7B`: `94.8%` / `60.0%` / `48.7%` / `88.9%`
+  - `Gemma-3-1B`: `100.0%` / `90.5%` / `98.8%` / `97.6%`
+  - `Llama-3.2-1B`: `99.0%` / `72.0%` / `67.6%` / `90.5%`
+  - `Sarvam-1`: `100.0%` / `91.2%` / `99.6%` / `98.0%`
 
 ---
 
@@ -163,9 +163,9 @@ To prepare for multi-architecture screening, we profiled Marathi tokenizer ferti
 marathi-llm/
 ├── configs/             # Model, data, and training YAML configs
 ├── data/
-│   ├── processed/       # Cleaned 768-token datasets & stats (pipeline_version 2.2, S0–S3)
+│   ├── processed/       # Cleaned 768-token datasets & stats (pipeline_version 2.2)
 │   │   └── archive_cap512/ # Archived 512-token datasets
-│   ├── splits/          # Committed split manifests (s0_test_ids.json, etc.)
+│   ├── splits/          # Committed split manifests (alpaca_mr_test_ids.json, etc.)
 │   └── eval/            # Evaluation benchmarks (Flores, MILU, native prompts, BPC responses)
 ├── docs/                # EVAL.md, DATA_CARD.md, replication docs
 │   └── legacy/          # Original v0 notes and leakage audit
@@ -210,10 +210,10 @@ source .venv/bin/activate.fish
 .venv/bin/python -m marathi_llm.eval.runner --run-id v0_chat     --prompt-format chat      --skip-ifeval --adapter DragonLegend/marathi-qwen2.5-lora
 ```
 
-### 4. Rebuild S0 Dataset & Run Contamination Audit
+### 4. Rebuild Alpaca-mr Dataset & Run Contamination Audit
 
 ```bash
-.venv/bin/python -m marathi_llm.data.build --config configs/data/s0_alpaca.yaml
+.venv/bin/python -m marathi_llm.data.build --config configs/data/alpaca_mr.yaml
 .venv/bin/python scripts/audit_v0_contamination.py
 ```
 

@@ -6,9 +6,9 @@ from typing import Generator, Dict, Any, Optional, List
 from datasets import load_dataset
 
 
-def extract_s0_alpaca_row(row: Dict[str, Any], row_idx: int) -> Optional[Dict[str, Any]]:
-    """Extracts cleaned Marathi instruction and response from S0 Alpaca row."""
-    # S0 has 'translated_text' formatted as:
+def extract_alpaca_mr_row(row: Dict[str, Any], row_idx: int) -> Optional[Dict[str, Any]]:
+    """Extracts cleaned Marathi instruction and response from Alpaca-mr row."""
+    # Alpaca-mr has 'translated_text' formatted as:
     # "खाली एक सूचना आहे ... ### सूचना:\n...\n\n### प्रतिसाद:\n..."
     trans = row.get("translated_text", "")
     instruction = ""
@@ -47,25 +47,25 @@ def extract_s0_alpaca_row(row: Dict[str, Any], row_idx: int) -> Optional[Dict[st
         input_text = ""
 
     return {
-        "id": f"s0_{row_idx}",
+        "id": f"alpaca_mr_{row_idx}",
         "row_id": row_idx,
         "instruction": instruction,
         "input": input_text,
         "response": response,
-        "source": "S0_alpaca",
+        "source": "alpaca_mr",
     }
 
 
-def stream_s0_alpaca(dataset_name: str = "rachittshah/alpaca-marahti") -> Generator[Dict[str, Any], None, None]:
-    """Streams rows from S0 Alpaca dataset."""
+def stream_alpaca_mr(dataset_name: str = "rachittshah/alpaca-marahti") -> Generator[Dict[str, Any], None, None]:
+    """Streams rows from Alpaca-mr dataset."""
     ds = load_dataset(dataset_name, split="train")
     for idx, row in enumerate(ds):
-        extracted = extract_s0_alpaca_row(row, idx)
+        extracted = extract_alpaca_mr_row(row, idx)
         if extracted:
             yield extracted
 
 
-def stream_s1_indicalign(
+def stream_indicalign(
     dataset_name: str = "ai4bharat/indic-align",
     configs: Optional[List[str]] = None,
     streaming: bool = True,
@@ -98,11 +98,11 @@ def stream_s1_indicalign(
                         a_msg = str(turn[1]).strip()
                         if u_msg and a_msg:
                             yield {
-                                "id": f"s1_{cfg}_{idx}_{turn_idx}",
+                                "id": f"indicalign_{cfg}_{idx}_{turn_idx}",
                                 "instruction": u_msg,
                                 "input": "",
                                 "response": a_msg,
-                                "source": f"S1_{cfg}",
+                                "source": f"indicalign_{cfg}",
                             }
                             cfg_count += 1
                             if per_config_limit and cfg_count >= per_config_limit:
@@ -113,7 +113,7 @@ def stream_s1_indicalign(
             print(f"Warning: could not stream IndicAlign config '{cfg}': {e}")
 
 
-def stream_s2_sandlogic(
+def stream_sandlogic(
     dataset_name: str = "SandLogicTechnologies/Indic_Chat_Dataset",
     split: str = "marathi",
     limit: Optional[int] = 200000,
@@ -141,11 +141,11 @@ def stream_s2_sandlogic(
 
             if u_msg and a_msg:
                 yield {
-                    "id": f"s2_{idx}",
+                    "id": f"sandlogic_{idx}",
                     "instruction": u_msg,
                     "input": "",
                     "response": a_msg,
-                    "source": "S2_sandlogic",
+                    "source": "sandlogic",
                 }
                 count += 1
                 if limit and count >= limit:
@@ -154,7 +154,7 @@ def stream_s2_sandlogic(
         print(f"Warning: could not stream SandLogic dataset: {e}")
 
 
-def stream_s3_aya(
+def stream_aya_mr(
     dataset_name: str = "CohereForAI/aya_dataset",
     split: str = "train",
     streaming: bool = True,
@@ -170,11 +170,11 @@ def stream_s3_aya(
                 a_msg = str(row.get("targets", "")).strip()
                 if u_msg and a_msg:
                     yield {
-                        "id": f"s3_{idx}",
+                        "id": f"aya_mr_{idx}",
                         "instruction": u_msg,
                         "input": "",
                         "response": a_msg,
-                        "source": "S3_aya",
+                        "source": "aya_mr",
                     }
                     idx += 1
     except Exception as e:

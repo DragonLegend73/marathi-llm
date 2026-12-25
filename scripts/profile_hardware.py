@@ -78,7 +78,7 @@ def main():
     )
 
     print("3. Loading training split...")
-    with open("data/splits/s0_train_ids.json", "r", encoding="utf-8") as f:
+    with open("data/splits/alpaca_mr_train_ids.json", "r", encoding="utf-8") as f:
         train_meta = json.load(f)
     train_ids = set(train_meta["row_ids"][:2000])
 

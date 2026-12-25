@@ -1,7 +1,7 @@
 import json
 import pytest
 from pathlib import Path
-from marathi_llm.aggregate import load_all_runs, build_overview_table, calculate_stage_a_ranking
+from marathi_llm.aggregate import load_all_runs, build_overview_table, calculate_model_screening_ranking
 
 
 def test_aggregate_load_and_format(tmp_path):
@@ -59,6 +59,6 @@ def test_aggregate_load_and_format(tmp_path):
     assert "27.16" in table
     assert "30.50" in table
 
-    ranking = calculate_stage_a_ranking(runs)
+    ranking = calculate_model_screening_ranking(runs)
     assert "#1" in ranking
     assert "run_b" in ranking

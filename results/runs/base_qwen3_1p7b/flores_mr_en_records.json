@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "flores_mr_en_dev_0",
+    "source": "जगात 5,000 हून अधिक विविध भाषा आहेत, ज्यामध्ये वीस पेक्षा जास्त भाषा 50 दशलक्ष किंवा अधिक भाषिक बोलतात.",
+    "target": "The world has over 5,000 different languages, including more than twenty with 50 million or more speakers.",
+    "output": "There are more than 5,000 different languages in the world, of which more than 50 million people speak more than 50 languages.",
+    "generation": "There are more than 5,000 different languages in the world, of which more than 50 million people speak more than 50 languages.",
+    "finish_reason": "eos",
+    "n_new_tokens": 33,
+    "chrf_pp": 49.30519947840503
+  },
+  {
+    "id": "flores_mr_en_dev_1",
+    "source": "माजी यू.एस. सभापती न्यूट गिंगरिच 32 टक्क्यांसह दुसर्‍या स्थानावर आले.",
+    "target": "Former U.S. Speaker of the House Newt Gingrich came in second with 32 percent.",
+    "output": "Former US President Newt Gingrich 32 percent 2nd place.",
+    "generation": "Former US President Newt Gingrich 32 percent 2nd place.",
+    "finish_reason": "eos",
+    "n_new_tokens": 15,
+    "chrf_pp": 37.16228624505199
+  },
+  {
+    "id": "flores_mr_en_dev_2",
+    "source": "त्यानंतर उपलब्ध यजमानांची यादी छापलेल्या स्वरुपात आणि/किंवा ऑनलाइन, कधीकधी इतर प्रवाशांच्या संदर्भांसह आणि परीक्षणांसह पुरवली जाते.",
+    "target": "A listing of available hosts is then provided either in print and/or online, sometimes with references and reviews by other travelers.",
+    "output": "After that, the list of available travelers is provided in the format as it is printed and/or online, sometimes together with other travelers' references and examinations.",
+    "generation": "After that, the list of available travelers is provided in the format as it is printed and/or online, sometimes together with other travelers' references and examinations.",
+    "finish_reason": "eos",
+    "n_new_tokens": 31,
+    "chrf_pp": 55.1115305618209
+  },
+  {
+    "id": "flores_mr_en_dev_3",
+    "source": "अॅड  इतर समूहाशी असणाऱ्या संबधावर परिणाम करते कारण इतर मुलांना कळत नाही की ते तसे का वागले आणि त्यांनी ते तशा प्रकारे स्पेल का केले किंवा त्यांची परिपक्वता पटली ही वेगळी आहे.",
+    "target": "ADD affects relationships with other peers because other children can not understand why they act the way that they do or why they spell they way they do or that their maturity level is different.",
+    "output": "This is the result of the connection with other groups, because other children do not know that they behaved in such a way and that they spelled it in such a way, or that their maturity was already over. This is a different thing.",
+    "generation": "This is the result of the connection with other groups, because other children do not know that they behaved in such a way and that they spelled it in such a way, or that their maturity was already over. This is a different thing.",
+    "finish_reason": "eos",
+    "n_new_tokens": 48,
+    "chrf_pp": 45.19092713062376
+  },
+  {
+    "id": "flores_mr_en_dev_4",
+    "source": "प्रवासादरम्यान स्वयंसेवक म्हणून काम करणे हा बदल घडवून आणण्याचा उत्तम मार्ग असू शकतो मात्र ते म्हणजे फक्त देणे नव्हे.",
+    "target": "Volunteering while travelling is a great way to make a difference but it's not just about giving.",
+    "output": "It may be the best way to change the way of life, but it is not enough to just give it.",
+    "generation": "It may be the best way to change the way of life, but it is not enough to just give it.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 23.366938346232903
+  },
+  {
+    "id": "flores_mr_en_dev_5",
+    "source": "क्रोएशियाची राजधानी झगरेबमध्ये जन्मलेल्या बॉबेकने पार्टीझन बेलग्रेडसाठी खेळताना प्रसिद्धी मिळवली.",
+    "target": "Born in the Croatian capital, Zagreb, Bobek gained fame while playing for Partizan Belgrade.",
+    "output": "The famous player who was born in Zagreb, Croatia, Bobek, played for Belgrade Partizan and won fame.",
+    "generation": "The famous player who was born in Zagreb, Croatia, Bobek, played for Belgrade Partizan and won fame.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 41.05525573237532
+  },
+  {
+    "id": "flores_mr_en_dev_6",
+    "source": "मात्र, निराकरण करण्यासाठी ही एक अतिशय कठीण समस्या आहे आणि आपण उपयुक्त फ्युजन रिअॅक्टर बांधलेले पाहण्यापूर्वी अनेक वर्षे जातील.",
+    "target": "This, however, is a very hard problem to solve and will take many years before we see useful fusion reactors built.",
+    "output": "However, this is an extremely difficult problem and many years will pass before we can see the construction of the appropriate fast breeder reactor.",
+    "generation": "However, this is an extremely difficult problem and many years will pass before we can see the construction of the appropriate fast breeder reactor.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 36.51972338629055
+  },
+  {
+    "id": "flores_mr_en_dev_7",
+    "source": "पोलिसांनी सांगितलं की लो पिकोलो वरचढ होता कारण तो प्रोवेनझानोचा पालेर्मोमधला उजवा हात होता आणि त्याच्या व्यापक अनुभवामुळे त्याला ज्येष्ठांच्या वृद्ध पिढीचा आदर जिंकता आला कारण त्यांनी आपले ताकदीचे नेटवर्क बळकट करताना शक्य तितके कमी प्रसिद्धीत राहण्याचे प्रोवेनझानोचे धोरण पुढे चालवले होते.",
+    "target": "Police said Lo Piccolo had the upper hand because he had been Provenzano's right-hand man in Palermo and his greater experience won him the respect of the older generation of bosses as they pursued Provenzano's policy of keeping as low as possible while strengthening their power network.",
+    "output": "Police said that the man was tall and strong, and he had a strong right hand, which was a result of his long experience, and he was respected by the elderly generation, because when he was building his network of connections, he was following the proven method of the old generation.",
+    "generation": "Police said that the man was tall and strong, and he had a strong right hand, which was a result of his long experience, and he was respected by the elderly generation, because when he was building his network of connections, he was following the proven method of the old generation.",
+    "finish_reason": "eos",
+    "n_new_tokens": 57,
+    "chrf_pp": 33.41298933773493
+  },
+  {
+    "id": "flores_mr_en_dev_8",
+    "source": "19 व्या शतकापासूनच प्रवासी  कंपन्या अस्तित्वात आहेत. एक प्रवास एजंट हा अशा प्रवाशांसाठी उत्तम पर्याय असतो जेव्हा एखादा प्रवास प्रवाशाच्या निसर्ग, संस्कृती, भाषा किंवा कमी उत्पन्न देश यांच्या विषयीच्या मागील अनुभवाच्या पार असतो.",
+    "target": "Travel agencies have been around since the 19th century. A travel agent is usually a good option for a journey which extends beyond a traveller's previous experience of nature, culture, language or low-income countries.",
+    "output": "From the 19th century onwards, travel agencies have existed. An agent for a journey is the best option when the journey is undertaken by a person whose nature, culture, language, or country of origin is different from the one they are traveling to.",
+    "generation": "From the 19th century onwards, travel agencies have existed. An agent for a journey is the best option when the journey is undertaken by a person whose nature, culture, language, or country of origin is different from the one they are traveling to.",
+    "finish_reason": "eos",
+    "n_new_tokens": 52,
+    "chrf_pp": 45.47122529026277
+  },
+  {
+    "id": "flores_mr_en_dev_9",
+    "source": "उन्हाळ्यात, विशेषतः, तुम्ही वर्षावनातून पदयात्रा करण्याचे ठरवले तर डासांपासून सुरक्षित राहण्याची गरज आहे.",
+    "target": "In summer, especially, you'll need to watch out for mosquitoes if you decide to hike through the rainforest.",
+    "output": "In the summer, especially, if you are to make a pilgrimage to the temple, you must be protected from the Dasa's attacks.",
+    "generation": "In the summer, especially, if you are to make a pilgrimage to the temple, you must be protected from the Dasa's attacks.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 33.753218339556355
+  },
+  {
+    "id": "flores_mr_en_dev_10",
+    "source": "हा अतिशय सामान्य उपक्रम असला तरीही डिस्नेद्वारे यावर प्रतिबंधित आहे: तिकिटे हस्तांतरणीय नाहीत.",
+    "target": "While this is a very common activity, it is prohibited by Disney: the tickets are non-transferable.",
+    "output": "Even though this is an extremely common effort, it is prohibited by Disney: tickets are not transferable.",
+    "generation": "Even though this is an extremely common effort, it is prohibited by Disney: tickets are not transferable.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 62.550858233077896
+  },
+  {
+    "id": "flores_mr_en_dev_11",
+    "source": "कोपनहेगन येथे ऑक्टोबरमध्ये होणाऱ्या बैठकीत संपूर्ण आयओसीद्वारे मतदानास अद्याप मान्यता देणे आवश्यक आहे.",
+    "target": "The vote must still be ratified by the full IOC at it's October meeting in Copenhagen.",
+    "output": "At the meeting held in Copenhagen in October, it is still necessary to recognize the right to vote by the people.",
+    "generation": "At the meeting held in Copenhagen in October, it is still necessary to recognize the right to vote by the people.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 37.290609626692664
+  },
+  {
+    "id": "flores_mr_en_dev_12",
+    "source": "एका दिवसाच्या हायकिंगमध्ये एका मैलापेक्षा कमी ते एका दिवसात कापता येईल इतक्या अंतराचा समावेश असतो.",
+    "target": "Day hiking involves distances of less than a mile up to longer distances that can be covered in a single day.",
+    "output": "In a single day, one can only carry a little less than a mile.",
+    "generation": "In a single day, one can only carry a little less than a mile.",
+    "finish_reason": "eos",
+    "n_new_tokens": 16,
+    "chrf_pp": 30.738246513101373
+  },
+  {
+    "id": "flores_mr_en_dev_13",
+    "source": "जर लॅपटॉप किंवा टॅब्लेटसह प्रवास करीत असल्यास एक प्रत मेमरी किंवा डिस्कमध्ये (जी इंटरनेटशिवाय उपलब्ध होईल) स्टोअर करा.",
+    "target": "If traveling with a laptop or tablet, store a copy in its memory or disc (accessible without the internet).",
+    "output": "If you are traveling with a laptop or tablet, store your data (which is available via the internet) on a memory or disk.",
+    "generation": "If you are traveling with a laptop or tablet, store your data (which is available via the internet) on a memory or disk.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 58.69531724200381
+  },
+  {
+    "id": "flores_mr_en_dev_14",
+    "source": "कदाचित एक दिवस, आपली नातवंडे त्यांच्या प्राचीन पूर्वजांबद्दल विचार करून एखाद्या एलियन सारख्या परक्या जगाच्या सोबत उभी राहतील?",
+    "target": "Maybe one day, your great grandchildren will be standing atop an alien world wondering about their ancient ancestors?",
+    "output": "Is it possible that one day, your relatives would meet an alien-like realm in the midst of their ancient ancestors?",
+    "generation": "Is it possible that one day, your relatives would meet an alien-like realm in the midst of their ancient ancestors?",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 40.999534447024075
+  },
+  {
+    "id": "flores_mr_en_dev_15",
+    "source": "हंगी भोजन हे जमिनीमधील एका गरम खड्ड्यात शिजवले जाते.",
+    "target": "A Hangi Meal is cooked in a hot pit in the ground.",
+    "output": "This food is eaten in a hot stone.",
+    "generation": "This food is eaten in a hot stone.",
+    "finish_reason": "eos",
+    "n_new_tokens": 9,
+    "chrf_pp": 22.094839814827022
+  },
+  {
+    "id": "flores_mr_en_dev_16",
+    "source": "इनलँड अंटार्क्टिका हे एक निर्जन पठार आहे जे 2-3 km बर्फाने आच्छादित आहे.",
+    "target": "Inland Antarctica is a desolate plateau covered by 2-3 km of ice.",
+    "output": "India is a land of extremes, with the Arctic being a vast, frozen plain covered in snow.",
+    "generation": "India is a land of extremes, with the Arctic being a vast, frozen plain covered in snow.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 25.85549602039807
+  },
+  {
+    "id": "flores_mr_en_dev_17",
+    "source": "देशाच्या स्वातंत्र्याच्या सुरुवातीच्या काळात, सिंगापूरच्या बोटॅनिक गार्डनच्या तज्ज्ञांनी बेटाला उष्णकटिबंधीय गार्डन सिटीमध्ये रूपांतरित करण्यात मदत केली.",
+    "target": "Early in the nation's independence, Singapore Botanic Gardens' expertise helped to transform the island into a tropical Garden City.",
+    "output": "In the beginning of the country's independence, the experts of Botanical Gardens in Singapore helped to transform the city into a green city.",
+    "generation": "In the beginning of the country's independence, the experts of Botanical Gardens in Singapore helped to transform the city into a green city.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 52.13149359644548
+  },
+  {
+    "id": "flores_mr_en_dev_18",
+    "source": "प्रोवेन्झानो न या बॉस ना लगाम घातला होता जेव्हा त्याने रीना ने राज्या बरोबर चालू केलेले युद्ध ह्यामध्ये माफिया धर्मयोद्धा  जीवोवानी फाल्कन आणि पावलो बोर्सेलीनो यांच्या आयुष्याचा 1992 मध्ये  बळी घेतला.",
+    "target": "These bosses had been reined in by Provenzano when he put an end to the Riina-driven war against the state that claimed the lives of Mafia crusaders Giovanni Falcone and Paolo Borsellino in 1992.\"",
+    "output": "It was not the case that the mafia had been spared in the war that the boss had started with Reinा, when the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the",
+    "generation": "It was not the case that the mafia had been spared in the war that the boss had started with Reinा, when the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the mafia had been spared in the war that the boss had started with Reinा, and the life of the",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 12.960369454943605
+  },
+  {
+    "id": "flores_mr_en_dev_19",
+    "source": "व्हिक्टोरिया फॉल हे झिम्बाब्वेच्या पश्चिम भागातील शहर आहे, ते लिव्हिंगस्टोन, झाम्बिया आणि बोट्स्वानाजवळ सीमेवर वसलेले आहे.",
+    "target": "Victoria Falls is a town in the western portion of Zimbabwe, across the border from Livingstone, Zambia, and near Botswana.",
+    "output": "Victoria is the capital of the western part of Zambia and is located on the border with Livingstone, Zambia and Botswana.",
+    "generation": "Victoria is the capital of the western part of Zambia and is located on the border with Livingstone, Zambia and Botswana.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 47.62276229293157
+  },
+  {
+    "id": "flores_mr_en_dev_20",
+    "source": "टिप्पणी, टेलिव्हिजनवर लाइव्ह, पहिल्यांदाच इराणच्या ज्येष्ठ स्त्रोतांनी मान्य केले आहे की मंजुरीचा परिणाम होत आहे.",
+    "target": "The comments, live on television, were the first time that senior Iranian sources have admitted that the sanctions are having any effect.",
+    "output": "Comment, live television, first in the world, Iran's senior sources have acknowledged that the approval has been issued.",
+    "generation": "Comment, live television, first in the world, Iran's senior sources have acknowledged that the approval has been issued.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 38.160812544068065
+  },
+  {
+    "id": "flores_mr_en_dev_21",
+    "source": "हे वादळ जे मियामी, फ्लोरिडापासून अंदाजे 3,000 मैल अंतरावर स्थित आहे त्यामध्ये 40 मैल प्रती तास (64 किमी प्रती तास) कमाल सतत वारा आहे.",
+    "target": "The storm, located approximately 3,000 miles from Miami, Florida, has maximum sustained winds of 40 mph (64 kph).",
+    "output": "This storm, which is about 3,000 miles from Miami, Florida, is moving at a steady 40 miles per hour (64 kilometers per hour) continuously.",
+    "generation": "This storm, which is about 3,000 miles from Miami, Florida, is moving at a steady 40 miles per hour (64 kilometers per hour) continuously.",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 42.56266829164502
+  },
+  {
+    "id": "flores_mr_en_dev_22",
+    "source": "यामुळे स्केटर वळू शकतो. स्केट्स उजवीकडे झुकल्यास स्केटर उजवीकडे वळतो, स्केट्स डावीकडे झुकल्यास स्केटर डावीकडे वळतो.",
+    "target": "This causes the skater to turn. If the skates tilt to the right, the skater turns right, if the skates tilt to the left, the skater turns left.",
+    "output": "Thus, the skater can skate forward. When the skates are angled forward, the skater skates forward; when the skates are angled backward, the skater skates backward.",
+    "generation": "Thus, the skater can skate forward. When the skates are angled forward, the skater skates forward; when the skates are angled backward, the skater skates backward.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 35.69183979147356
+  },
+  {
+    "id": "flores_mr_en_dev_23",
+    "source": "\"मी सोमवारी माझ्या ड्यूटीवर परत येण्याची अपेक्षा करतो,\"\" असे एरियस यांनी एका निवेदनात म्हटले आहे.\"",
+    "target": "I expect to return to all my duties on Monday,\" Arias said in a statement.",
+    "output": "\"Erica has expressed her desire to return to work on Monday,\" said Erica.",
+    "generation": "\"Erica has expressed her desire to return to work on Monday,\" said Erica.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 36.253233074822624
+  },
+  {
+    "id": "flores_mr_en_dev_24",
+    "source": "\"तुम्ही प्रवास करता तेव्हा गोष्टी \"\"घरी असल्याप्रमाणे\"\" असाव्यात अशी अपेक्षा करू नका. शिष्टाचार, कायदे, भोजन, रहदारी, निवास व्यवस्था, मानक, भाषा इत्यादी गोष्टी काही प्रमाणात तुम्ही राहता त्याठिकाणापेक्षा भिन्न असतील.\"",
+    "target": "When you travel, expect things not to be like they are \"back home\". Manners, laws, food, traffic, lodging, standards, language and so on will to some extent differ from where you live.",
+    "output": "\"Don't expect that things like home, rules, food, shelter, living arrangements, standards, and language will be different from what you're used to.\"",
+    "generation": "\"Don't expect that things like home, rules, food, shelter, living arrangements, standards, and language will be different from what you're used to.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 31,
+    "chrf_pp": 35.20542301806587
+  },
+  {
+    "id": "flores_mr_en_dev_25",
+    "source": "दिवसाच्या उष्णतेमध्ये, प्रवाशांना मृगजळाचा अनुभव येऊ शकतो, जे पाणी असल्याचा भास निर्माण करतात (किंवा इतर वस्तू).",
+    "target": "In the heat of the day, travelers can experience mirages that give the illusion of water (or other things).",
+    "output": "In the heat of the day, one may experience a sense of being in a forest (or other objects).",
+    "generation": "In the heat of the day, one may experience a sense of being in a forest (or other objects).",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 44.21907380641461
+  },
+  {
+    "id": "flores_mr_en_dev_26",
+    "source": "केवळ प्राण्यांना मेंदू असतो (तथापि सर्व प्राण्यांना देखील नसतो; उदाहरणार्थ, जेलीफिशला, मेंदू नसतो).",
+    "target": "Only animals have brains (though not even all animals do; jellyfish, for example, do not have brains).",
+    "output": "Only the living have a brain (although it is not true for all living beings; for example, the jellyfish does not have a brain).",
+    "generation": "Only the living have a brain (although it is not true for all living beings; for example, the jellyfish does not have a brain).",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 40.78377488871442
+  },
+  {
+    "id": "flores_mr_en_dev_27",
+    "source": "या आवश्यकता दोन्ही देशांच्या दरम्यान ऑर्गनाइझ माइग्रेटरी फ्लो प्रदान करण्यासाठी डिझाईन केल्या आहेत.",
+    "target": "These requirements are designed to provide an organized migratory flow between both countries.",
+    "output": "These two countries have designed the organizational migration flow to provide the necessary requirements.",
+    "generation": "These two countries have designed the organizational migration flow to provide the necessary requirements.",
+    "finish_reason": "eos",
+    "n_new_tokens": 15,
+    "chrf_pp": 50.34265207322418
+  },
+  {
+    "id": "flores_mr_en_dev_28",
+    "source": "एखादे स्वतंत्र जीपीएस उपकरण घेणे किंवा एखाद्या जीपी एस साठी नवे नकाशे घेण्याचे पैसे एखाद्या कार कंपनी कडून भाड्याने 1 कार  घेणे  वाचवते",
+    "target": "It can save money over buying new maps for a GPS, or a standalone GPS device or renting one from a car rental company.",
+    "output": "Buying a self-owned GPS device or buying a new GPS for a car is expensive.",
+    "generation": "Buying a self-owned GPS device or buying a new GPS for a car is expensive.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 28.642173463691513
+  },
+  {
+    "id": "flores_mr_en_dev_29",
+    "source": "सन १९७० मध्ये, वैद्यकीय डॉक्टर आणि संशोधन वैज्ञानिक, रेमंड डमेडियन यांनी वैद्यकीय निदानाचे साधन म्हणून चुंबकीय प्रतिध्वनी इमेजिंग वापरण्याच्या आधाराचा शोध लावला.",
+    "target": "In the year 1970, Raymond Damadian, a medical doctor and research scientist, discovered the basis for using magnetic resonance imaging as a tool for medical diagnosis.",
+    "output": "In 1970, the medical doctor and research scientist, Raymond Demediann, developed the basis for using magnetic resonance imaging as a medical diagnosis tool.",
+    "generation": "In 1970, the medical doctor and research scientist, Raymond Demediann, developed the basis for using magnetic resonance imaging as a medical diagnosis tool.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 74.49583224423634
+  },
+  {
+    "id": "flores_mr_en_dev_30",
+    "source": "हिल स्टेशन्ससाठी पर्यटकांचा सीझन भारतात सामान्यतः उन्हाळ्यात वाढतो.",
+    "target": "The tourist season for the hill stations generally peaks during the Indian summer.",
+    "output": "For tourists, the season for hill stations in India usually increases during the summer.",
+    "generation": "For tourists, the season for hill stations in India usually increases during the summer.",
+    "finish_reason": "eos",
+    "n_new_tokens": 16,
+    "chrf_pp": 54.98222893075021
+  },
+  {
+    "id": "flores_mr_en_dev_31",
+    "source": "पांढरा समुद्र - बाल्टिक कालवा आर्क्टिक महासागरास बाल्टिक समुद्राशी ओनेगातलाव, लाडोगा तलाव आणि सेंट पीटर्सबर्ग  बहुतांश नद्या आणि तलावाद्वारे जोडला गेलेला आहे.",
+    "target": "The White Sea–Baltic Canal connects the Arctic Ocean to the Baltic Sea, via Lake Onega, Lake Ladoga and Saint Petersburg, mostly by rivers and lakes.",
+    "output": "Baltic Sea - connected to the Arctic Ocean through the Baltic Sea, the Ladozhsky Lake and the Saint Petersburg.",
+    "generation": "Baltic Sea - connected to the Arctic Ocean through the Baltic Sea, the Ladozhsky Lake and the Saint Petersburg.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 43.85777339192477
+  },
+  {
+    "id": "flores_mr_en_dev_32",
+    "source": "तुम्ही हा पूल ओलांडून गेला किंवा धबधब्याजवळ वाऱ्याच्या कडेने चालला तर तुम्ही नक्की भिजाल.",
+    "target": "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls.",
+    "output": "If you have gone away from the place or have come towards the people's side, then you are certainly not sincere.",
+    "generation": "If you have gone away from the place or have come towards the people's side, then you are certainly not sincere.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 20.136806578325675
+  },
+  {
+    "id": "flores_mr_en_dev_33",
+    "source": "\"एक पेशी म्हणजे काय? हा शब्द लॅटिन \"\"सेला\"\" या शब्दापासून बनला आहे, ज्याचा अर्थ \"\"लहान जागा\"\" असा आहे आणि कॉर्कच्या संरचनेचे सूक्ष्मदर्शकाखाली निरीक्षण करण्यातून प्रथम तयार करण्यात आला. \"",
+    "target": "What is a cell? The word cell comes from the Latin word \"cella\", meaning \"small room\", and it was first coined by a microscopist observing the structure of cork.",
+    "output": "What does \"a gathering\" mean? This word comes from the Latin \"cella,\" which means \"small place,\" and was first used to describe it by observing the microscopic structure of cork.",
+    "generation": "What does \"a gathering\" mean? This word comes from the Latin \"cella,\" which means \"small place,\" and was first used to describe it by observing the microscopic structure of cork.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 52.060396485855506
+  },
+  {
+    "id": "flores_mr_en_dev_34",
+    "source": "\"हाँगकाँगमध्ये जन्मलेल्या मा ने न्यूयॉर्क युनिव्हर्सिटी आणि हार्वर्ड लॉ स्कूलमध्ये शिक्षण घेतले तसेच एकदा अमेरिकन कायम रहिवासी \"\"ग्रीन कार्ड\"\" प्राप्त केले.\"",
+    "target": "Born in Hong Kong, Ma studied at New York University and Harvard Law School and once held an American permanent resident \"green card\".",
+    "output": "Yes, I was educated at the New York University and Harvard Law School, and I obtained the \"Green Card\" as an American permanent resident.",
+    "generation": "Yes, I was educated at the New York University and Harvard Law School, and I obtained the \"Green Card\" as an American permanent resident.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 57.74736733064657
+  },
+  {
+    "id": "flores_mr_en_dev_35",
+    "source": "खड्डा आगीतील गरम दगडांनी गरम केला जातो किंवा काही ठिकाणी भूगर्भातील उष्णता जमिनीचा भाग नैसर्गिकपणे गरम करते.",
+    "target": "The pit is either heated with hot stones from a fire, or in some places geothermal heat makes areas of ground naturally hot.",
+    "output": "The stones are heated by the hot sand or naturally warm the ground in some places.",
+    "generation": "The stones are heated by the hot sand or naturally warm the ground in some places.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 35.1322728064739
+  },
+  {
+    "id": "flores_mr_en_dev_36",
+    "source": "भारत आणि चीनसारख्या देशांना उत्सर्जनाची उद्दिष्ट्ये बंधनकारक नसताना, ऑस्ट्रेलियाच्या माजी पुराणमतवादी सरकारने क्योटोच्या निर्यातीवर मोठ्या प्रमाणात अवलंबून राहून अर्थव्यवस्थेचे नुकसान होईल असे सांगून क्योटोला मान्यता देण्यास नकार दिला.",
+    "target": "Australia's former conservative government refused to ratify Kyoto, saying it would damage the economy with its heavy reliance on coal exports, while countries like India and China were not bound by emissions targets.",
+    "output": "In the absence of the goals of emission reduction for countries like India and China, the former government of Australia, which had been influenced by the traditionalist ideology, was heavily dependent on the exports of Kyoto, leading to a significant damage to the economy.",
+    "generation": "In the absence of the goals of emission reduction for countries like India and China, the former government of Australia, which had been influenced by the traditionalist ideology, was heavily dependent on the exports of Kyoto, leading to a significant damage to the economy.",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 43.159412494098845
+  },
+  {
+    "id": "flores_mr_en_dev_37",
+    "source": "जागतिक कीर्तीचा समूह सर्क्यु ड्यू सोलेल यांच्या विशेष कार्यक्रमाने सोहळ्याची सुरवात झाली.",
+    "target": "The celebrations started with a special show by the world-renowned group Cirque du Soleil.",
+    "output": "The beginning of the gathering was made by the special program of the group of the Circumflex Sol.",
+    "generation": "The beginning of the gathering was made by the special program of the group of the Circumflex Sol.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 24.96975517961055
+  },
+  {
+    "id": "flores_mr_en_dev_38",
+    "source": "फ्नोम क्रोम, सिएम रिपच्या नैऋत्येस १२ किमी वर असणारे डोंगर माथ्यावरील हे मंदिर ९व्या शतकात, राजा यासोवर्मन यांच्या शासनकाळात बांधण्यात आले होते.",
+    "target": "Phnom Krom, 12 km southwest of Siem Reap. This hilltop temple was built at the end of the 9th century, during the reign of King Yasovarman.",
+    "output": "This is a Marathi text that needs to be translated into English. The original text is:\n\n\"फ्नोम क्रोम, सिएम रिपच्या नैऋत्येस १२ किमी वर असणारे डोंगर माथ्यावरील हे मंदिर ९व्या शतकात, राजा यासोवर्मन यांच्या शासनकाळात बांधण्यात आले होते.\"\n\nThe translation of this text into English is:\n\n\"Mount Crom, at a height of 12 km above the sea level, is this temple on the mountain of the 9th century, built during the reign of King Yasovarma.\"\n\nLet me know if you need a more formal or simplified version.",
+    "generation": "This is a Marathi text that needs to be translated into English. The original text is:\n\n\"फ्नोम क्रोम, सिएम रिपच्या नैऋत्येस १२ किमी वर असणारे डोंगर माथ्यावरील हे मंदिर ९व्या शतकात, राजा यासोवर्मन यांच्या शासनकाळात बांधण्यात आले होते.\"\n\nThe translation of this text into English is:\n\n\"Mount Crom, at a height of 12 km above the sea level, is this temple on the mountain of the 9th century, built during the reign of King Yasovarma.\"\n\nLet me know if you need a more formal or simplified version.",
+    "finish_reason": "eos",
+    "n_new_tokens": 223,
+    "chrf_pp": 36.31796335000046
+  },
+  {
+    "id": "flores_mr_en_dev_39",
+    "source": "हे जास्त वेगवान नाही म्हणून या ट्रेलला पठारावर येण्यासाठी ट्रान्सअंटार्क्टिक माऊंटन्सच्या भोवती एक लांब वळसा घ्यावा लागेल.",
+    "target": "These aren't very nimble so the trail has to take a long swerve around the Transantarctic Mountains to come onto the plateau.",
+    "output": "This is not a faster-than-average trail, so a long descent along the Transantarctic Mountains will be required.",
+    "generation": "This is not a faster-than-average trail, so a long descent along the Transantarctic Mountains will be required.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 36.51494791020563
+  },
+  {
+    "id": "flores_mr_en_dev_40",
+    "source": "तुम्हाला काही देशांच्या कमी कालावधीच्या भेटींकरिता पर्यटक म्हणून किंवा व्यवसायासाठी व्हिसाची आवश्यकता नसली तरी आंतरराष्ट्रीय स्तरावर तेथे विद्यार्थी म्हणून जाण्यासाठी सहसा प्रासंगिक पर्यटकापेक्षा जास्त काळ मुक्काम करावा लागतो.",
+    "target": "While you may not need a visa for short visits to certain countries as a tourist or for business, going there as an international student generally requires a longer stay than going there just as a casual tourist.",
+    "output": "Even if there is no need for a visitor in the form of a tourist, on an international level, the students are required to stay there for a longer time than they would otherwise be required to, in the form of a student.",
+    "generation": "Even if there is no need for a visitor in the form of a tourist, on an international level, the students are required to stay there for a longer time than they would otherwise be required to, in the form of a student.",
+    "finish_reason": "eos",
+    "n_new_tokens": 47,
+    "chrf_pp": 34.07691496172345
+  },
+  {
+    "id": "flores_mr_en_dev_41",
+    "source": "नियोजन करताना दक्षिण आफ्रिका स्थिर असली तरी सर्व शेजारी देश स्थिर नाहीत हे लक्षात ठेवा.",
+    "target": "Keep in mind while planning that although Southern Africa is stable not all neighboring countries are.",
+    "output": "When considering the South Africa, it is not stable, but all the countries are not stable.",
+    "generation": "When considering the South Africa, it is not stable, but all the countries are not stable.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 34.39333218168352
+  },
+  {
+    "id": "flores_mr_en_dev_42",
+    "source": "यशाचे मुल्यांकन करताना आणि अपयशाविषयी जागरूक होताना, व्यक्ती आणि सहभाग घेणाऱ्या संपूर्ण व्यक्ती त्या संघटनेच्या मूल्यांना, ध्येयांना आणि सुचालन करणाऱ्या शक्तींना अधिक खोलपणे जाणून घेतात.",
+    "target": "While assessing the successes and becoming aware of failures, individuals and the whole of the participating persons discover more deeply the values, mission, and driving forces of the organization.",
+    "output": "When people are evaluating the value of their children and when they are aware of failure, they fully understand the values, the ideals, and the powers that shape the organization.",
+    "generation": "When people are evaluating the value of their children and when they are aware of failure, they fully understand the values, the ideals, and the powers that shape the organization.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 36.94802736721855
+  },
+  {
+    "id": "flores_mr_en_dev_43",
+    "source": "स्टॅनफोर्ड युनिव्हर्सिटी स्कूल ऑफ मेडिसीनमधील शास्त्रज्ञांनी पेशींचे प्रकारानुसार विभाजन करणाऱ्या निदान साधनाचा शोध लावल्याचे सोमवारी जाहीर केलेः सामान्य इंकजेट प्रिंटरचा वापर करून एका लहान प्रिंट करता येणाऱ्या चीपचे उत्पादन अंदाजे एक U.S. प्रति सेंट खर्चून केले जाऊ शकते.",
+    "target": "On Monday, scientists from the Stanford University School of Medicine announced the invention of a new diagnostic tool that can sort cells by type: a tiny printable chip that can be manufactured using standard inkjet printers for possibly about one U.S. cent each.",
+    "output": "On Saturday, the University of Stanford announced the discovery of a method for diagnosing diseases, categorised by the type of presentation, that could be done with a small chip, for an estimated U.S. $1 per patient.",
+    "generation": "On Saturday, the University of Stanford announced the discovery of a method for diagnosing diseases, categorised by the type of presentation, that could be done with a small chip, for an estimated U.S. $1 per patient.",
+    "finish_reason": "eos",
+    "n_new_tokens": 46,
+    "chrf_pp": 30.747909052025456
+  },
+  {
+    "id": "flores_mr_en_dev_44",
+    "source": "हे क्रिव्हसेसने भरलेले कॉम्पॅक्टेड बर्फ आहे आणि ध्वजांनी चिन्हांकित केलेले आहे. येथे केवळ इंधन आणि पुरवठ्यासह खास ट्रॅक्टर्स, हॉलिंग स्लेजद्वारे प्रवास केला जाऊ शकतो.",
+    "target": "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.",
+    "output": "This is compacted frozen food that is marked with flags. Only fuel and delivery vehicles can be transported by means of a hoist.",
+    "generation": "This is compacted frozen food that is marked with flags. Only fuel and delivery vehicles can be transported by means of a hoist.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 29.06496359862423
+  },
+  {
+    "id": "flores_mr_en_dev_45",
+    "source": "झंझावाती वादळाने झाडे उन्मळून पडतात, इमारतींमधून बोर्ड तुटून पडतात आणि कार आकाशात फेकल्या जातात. सर्वात भयंकर 2 वादळे 3 तासांपेक्षा जास्त काळ टिकतात.",
+    "target": "Tornadoes uproot trees, rip boards from buildings, and fling cars up into the sky. The most violent two percent of tornadoes last more than three hours.",
+    "output": "The trees fall down by the storm in Zanzibar, the buildings break apart and fall from the structures, and the cars are thrown into the sky. The storms last longer than three hours, the most dangerous ones.",
+    "generation": "The trees fall down by the storm in Zanzibar, the buildings break apart and fall from the structures, and the cars are thrown into the sky. The storms last longer than three hours, the most dangerous ones.",
+    "finish_reason": "eos",
+    "n_new_tokens": 45,
+    "chrf_pp": 41.4065666091413
+  },
+  {
+    "id": "flores_mr_en_dev_46",
+    "source": "बेल्टवे, शहराच्या पर्यायी मार्गावर कोणताही भारी रहदारी विलंब नोंदविला गेला नाही.",
+    "target": "There were no heavy traffic delays reported on the beltway, the city's alternate route.",
+    "output": "No heavy traffic has been recorded on any of the major routes around the city.",
+    "generation": "No heavy traffic has been recorded on any of the major routes around the city.",
+    "finish_reason": "eos",
+    "n_new_tokens": 16,
+    "chrf_pp": 31.98683281351481
+  },
+  {
+    "id": "flores_mr_en_dev_47",
+    "source": "त्याने स्वत:ला 1998 दस्तऐवजीकृत केले.",
+    "target": "He documented himself in a 1998 book.",
+    "output": "He made it 1998.",
+    "generation": "He made it 1998.",
+    "finish_reason": "eos",
+    "n_new_tokens": 9,
+    "chrf_pp": 14.447446969573164
+  },
+  {
+    "id": "flores_mr_en_dev_48",
+    "source": "जगभरात निदर्शने झाली, अनेक गुन्हेगारांना शिक्षा झाली आणि आईसलँड आणि पाकिस्तान सरकारांच्या दोन्ही प्रमुखांनी राजीनामे दिले.",
+    "target": "There were protests worldwide, several criminal prosecutions, and the leaders of the governments of Iceland and Pakistan both resigned.",
+    "output": "The entire world saw evidence, many criminals were punished, and both the Prime Ministers of the United Kingdom and Pakistan delivered their resignations.",
+    "generation": "The entire world saw evidence, many criminals were punished, and both the Prime Ministers of the United Kingdom and Pakistan delivered their resignations.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 38.110077781924
+  },
+  {
+    "id": "flores_mr_en_dev_49",
+    "source": "याचा अर्थ असा की आपण इतर मानव काय समजून घेतात, त्यांचा काय हेतु आहे, विश्वास आहे किंवा इच्छा आहे, माहिती आहे याचे आपण यशस्वीरित्या पूर्वानुमान करू शकतो.",
+    "target": "That means we are able to successfully predict what other humans perceive, intend, believe, know or desire.",
+    "output": "The meaning of this is that we can successfully foretell what others understand, what they believe, what they desire, and what they know.",
+    "generation": "The meaning of this is that we can successfully foretell what others understand, what they believe, what they desire, and what they know.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 36.58929592049655
+  },
+  {
+    "id": "flores_mr_en_dev_50",
+    "source": "यामुळे विद्यार्थी त्यांच्या गतीने काम करु शकतात आणि सूचनात्मक माहितीची गती नियंत्रित करु शकतात.",
+    "target": "It allows students the ability to work at their own pace and control the pace of instructional information.",
+    "output": "Thus, the students can perform their tasks in the manner they are and control the speed of the information.",
+    "generation": "Thus, the students can perform their tasks in the manner they are and control the speed of the information.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 37.82299917772565
+  },
+  {
+    "id": "flores_mr_en_dev_51",
+    "source": "क्रुश्चेव्ह अखेरीस शिस्त प्रस्थापित करण्यासाठी रणगाडे जरी पाठवले, त्याने काही आर्थिक मागण्यांंना जागा ठेवली आणि नवीन पंतप्रधान म्हणून लोकप्रिय लेदिस्लो गोमुल्का यांची नेमणूक करण्याचे काबुल केले.",
+    "target": "Although in the end, Krushchev sent in tanks to restore order, he did give way to some economic demands and agreed to appoint the popular Wladyslaw Gomulka as the new prime minister.",
+    "output": "If the army was sent, it would have given them a place in the economic matters and the selection of the new Prime Minister, Lelislo Gomulka, would have been made.",
+    "generation": "If the army was sent, it would have given them a place in the economic matters and the selection of the new Prime Minister, Lelislo Gomulka, would have been made.",
+    "finish_reason": "eos",
+    "n_new_tokens": 40,
+    "chrf_pp": 28.142450970620498
+  },
+  {
+    "id": "flores_mr_en_dev_52",
+    "source": "तुम्हाला अधिक रोमांचक वाटत असल्यास, ज्यूस किंवा स्मूदी तयार करण्याची संधी सोडू नका:",
+    "target": "If you're feeling more adventurous, take the opportunity to juice or blend up some smoothies:",
+    "output": "If you want something more exciting, don't forget to prepare your juice or smoothie:",
+    "generation": "If you want something more exciting, don't forget to prepare your juice or smoothie:",
+    "finish_reason": "eos",
+    "n_new_tokens": 18,
+    "chrf_pp": 31.80798606863998
+  },
+  {
+    "id": "flores_mr_en_dev_53",
+    "source": "तुमच्या स्वत:च्या कारमध्ये बसणे आणि दूरच्या प्रवासासाठी जायला निघणे यास साधेपणाचे एक अंतर्निहित आवाहन असते.",
+    "target": "Getting into your own car and heading off on a long road trip has an intrinsic appeal in its simplicity.",
+    "output": "To be seated in one's own car and to go on a long journey is a matter of simplicity.",
+    "generation": "To be seated in one's own car and to go on a long journey is a matter of simplicity.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 33.74082131373926
+  },
+  {
+    "id": "flores_mr_en_dev_54",
+    "source": "साधारण क्रियांमध्ये सहभागी होणाऱ्या लोकांना सामान्य क्रियांमुळे अनुभवास येणारी अस्वस्थता आणि दीर्घकालीन दुखणे यांमध्ये फरक करणाऱ्या नकारात्मक दृष्बाटीकोनाबाबत जास्त आधाराची आवश्यकता लागली.",
+    "target": "Those participating in regular activity required more support in terms of negative perception of pain distinguishing the differences of chronic pain and discomfort feel from normal physical movement.",
+    "output": "There is a need for more foundation in the negative perspectives regarding the common actions and the persistent suffering and discomfort experienced by those who participate in common activities.",
+    "generation": "There is a need for more foundation in the negative perspectives regarding the common actions and the persistent suffering and discomfort experienced by those who participate in common activities.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 32.35890121115969
+  },
+  {
+    "id": "flores_mr_en_dev_55",
+    "source": "अन्य प्रकरणी, केवळ प्रवासी निवासांच्या बाहेर राहणाऱ्यांनी नोंदणी करणे गरजेचे आहे. परंतु, यामुळे हा कायदा अधिकच धूसर बनतो, म्हणून आधीच माहिती करुन घ्यावी.",
+    "target": "In other cases, only those staying outside of tourist accommodations need to register.  However, this makes the law much more obscure, so find out beforehand.",
+    "output": "In addition, it is necessary for people who live outside the places of residence of travelers to make a registration. However, this law will become more strict as a result, so the information should be obtained beforehand.",
+    "generation": "In addition, it is necessary for people who live outside the places of residence of travelers to make a registration. However, this law will become more strict as a result, so the information should be obtained beforehand.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 37.69735382731403
+  },
+  {
+    "id": "flores_mr_en_dev_56",
+    "source": "बफेलोमध्ये जन्म झालेल्या ३० वर्षीय पतीचा गोळीबारात मृत्युमुखी पडलेल्या चार जणांमध्ये समावेश होता, मात्र त्याच्या पत्नीला दुखापत झाली नाही.",
+    "target": "The 30-year-old husband, who was born in Buffalo, was one of the four killed in the shooting, but his wife was not hurt.",
+    "output": "Among the four people who died in the shooting, the woman was not affected by any pain.",
+    "generation": "Among the four people who died in the shooting, the woman was not affected by any pain.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 31.401013500125085
+  },
+  {
+    "id": "flores_mr_en_dev_57",
+    "source": "आपण सूक्ष्मदर्शकाखाली सजीव पाहिले तर, ते लहान चौकोन किंवा चेंडूंपासून बनलेले असल्याचे तुम्हाला दिसेल.",
+    "target": "If you look at living things under a microscope, you will see that they are made of small squares or balls.",
+    "output": "If you look at the living things under the microscope, you will see them as small as a grain of sand or a grain.",
+    "generation": "If you look at the living things under the microscope, you will see them as small as a grain of sand or a grain.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 60.44376516066422
+  },
+  {
+    "id": "flores_mr_en_dev_58",
+    "source": "अनेकदा या सर्विसेस करिता ऍक्सेस टोल-फ्री टेलिफोन नंबरद्वारे केला जातो ज्यास बहुतांश फोनवरून विना-शुल्क कॉल केला जाऊ शकतो.",
+    "target": "Access to these services is often through a toll-free telephone number that can be called from most phones without charge.",
+    "output": "Many times, the access to these services is done via toll-free telephone numbers, and calls to these numbers can be made without charge.",
+    "generation": "Many times, the access to these services is done via toll-free telephone numbers, and calls to these numbers can be made without charge.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 55.91559538382258
+  },
+  {
+    "id": "flores_mr_en_dev_59",
+    "source": "स्टार्कच्या लोकांनी वसाहतीच्या सदस्यांच्या स्थानाच्या उत्तरेकडील कुंपणाच्या बाजूने स्थान घेतले.",
+    "target": "Stark's men took positions along the fence on the north end of the Colonist's position.",
+    "output": "The people of Stark chose their place in the land to the south of the valley.",
+    "generation": "The people of Stark chose their place in the land to the south of the valley.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 19.52633358568747
+  },
+  {
+    "id": "flores_mr_en_dev_60",
+    "source": "आंतरराष्ट्रीय ऑलिम्पिक समितीने आज बर्लिनमधील कार्यकारी मंडळाच्या बैठकीत खेळांना समाविष्ट करण्यासाठी मतदान केले. ऑलिम्पिकमध्ये भाग घेण्याकरिता विचारत घेतलेल्या इतर 5 खेळांमधून रग्बी, विशेषतः रग्बी युनियन आणि गोल्फ निवडले गेले.",
+    "target": "The International Olympic Committee voted to include the sports at its executive board meeting in Berlin today. Rugby, specifically rugby union, and golf were selected over five other sports to be considered to participate in the Olympics.",
+    "output": "International Olympic Committee members voted today to include sports in the Berlin meeting of the working committee. From the other five sports that have been considered for inclusion in the Olympics, rugby and golf were selected.",
+    "generation": "International Olympic Committee members voted today to include sports in the Berlin meeting of the working committee. From the other five sports that have been considered for inclusion in the Olympics, rugby and golf were selected.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 52.6617802360728
+  },
+  {
+    "id": "flores_mr_en_dev_61",
+    "source": "11:20 वाजता, पोलिसांनी आंदोलनकर्त्यांना पुन्हा फुटपाथवर जाण्यास सांगितले, तसेच रहदारी आणि निषेधाच्या अधिकाराचा समतोल साधण्याची गरज असल्याचे नमूद केले.",
+    "target": "At 11:20, the police asked the protesters to move back on to the pavement, stating that they needed to balance the right to protest with the traffic building up.",
+    "output": "11:20, the police were told to allow the demonstrators to return to the street, and it was noted that the need for a balance between the road and the prohibition of the authority had arisen.",
+    "generation": "11:20, the police were told to allow the demonstrators to return to the street, and it was noted that the need for a balance between the road and the prohibition of the authority had arisen.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 36.2947892604009
+  },
+  {
+    "id": "flores_mr_en_dev_62",
+    "source": "वितरित न झालेल्या नवीन वर्षाच्या ४२९ पोस्टकार्डांसह पोस्टाची ६०० पेक्षा अधिक कागदपत्रे मुलाने लपवून ठेवल्याचे समजल्यानंतर, काल पोस्ट ऑफिसने नागरिक आणि प्रसारमाध्यमांसमोर त्यांचा माफिनामा प्रसिद्ध केला.",
+    "target": "Yesterday, the post office released their apology to citizens and the media after discovering that the boy had hidden more than 600 postal documents, including 429 New Year postcards, which weren't delivered to their intended recipients.",
+    "output": "After the new year's 429 postcards were not distributed, the post office, in the presence of citizens and media, has made the matter public.",
+    "generation": "After the new year's 429 postcards were not distributed, the post office, in the presence of citizens and media, has made the matter public.",
+    "finish_reason": "eos",
+    "n_new_tokens": 33,
+    "chrf_pp": 27.766271578472196
+  },
+  {
+    "id": "flores_mr_en_dev_63",
+    "source": "शीख धर्म हा भारतीय उपखंडातील एक धर्म आहे. हा धर्म 15 व्या शतकात पंजाब प्रदेशात हिंदू परंपरेतील सांप्रदायिक विभाजनापासून उदयाला आला.",
+    "target": "Sikhism is a religion from the Indian sub-continent. It originated in the Punjab region during the 15th century from a sectarian split within the Hindu tradition.",
+    "output": "The Sikh religion is one of the religions of the Indian state. This religion emerged in the 15th century during the Hindu tradition's division.",
+    "generation": "The Sikh religion is one of the religions of the Indian state. This religion emerged in the 15th century during the Hindu tradition's division.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 44.1814887212163
+  },
+  {
+    "id": "flores_mr_en_dev_64",
+    "source": "थाय लोकांनी 18 व्या शतकात कंबोडियावर अनेकदा हल्ले केले आणि 1772 मध्ये त्यांनी नोम पेन नष्ट केले.",
+    "target": "The Thais invaded Cambodia several times in the 18th century and in 1772 they destroyed Phnom Phen.",
+    "output": "The Thais attacked Cambodia many times in the 18th century and in 1772 they destroyed the Nom Pen.",
+    "generation": "The Thais attacked Cambodia many times in the 18th century and in 1772 they destroyed the Nom Pen.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 69.65086602499962
+  },
+  {
+    "id": "flores_mr_en_dev_65",
+    "source": "2009 सिझनच्या उर्वरित भागांमध्ये मस्सा बाहेर पडणार आहे.",
+    "target": "Massa is due to be out for at least the rest of the 2009 season.",
+    "output": "In the subsequent parts of the 2009 season, Massa will be leaving the track.",
+    "generation": "In the subsequent parts of the 2009 season, Massa will be leaving the track.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 39.503568830279065
+  },
+  {
+    "id": "flores_mr_en_dev_66",
+    "source": "काही कार्ड कुठेही कॉल करण्यासाठी चांगली असतात, तर काही विशिष्ट देशांच्या गटांसाठी खास अनुकूल कॉलदर प्रदान करतात.",
+    "target": "While most cards are good for calling anywhere, some specialise in providing favourable call rates to specific groups of countries.",
+    "output": "Some cards are good for making calls anywhere, but they are specially designed for certain countries' groups.",
+    "generation": "Some cards are good for making calls anywhere, but they are specially designed for certain countries' groups.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 39.34968152174773
+  },
+  {
+    "id": "flores_mr_en_dev_67",
+    "source": "मुख्यतः आपण देऊ करत असलेल्या मदतीचे सूचनेची पत्रके लावणे, गोदीत स्थिरस्थावर होणे, नौकांची साफसफाई करत असलेल्यालोकांशी संपर्क साधणे, बारमधील ना विकांशी संपर्क साधण्याचाप्रयत्न करणे, इत्यादि करत असाल.",
+    "target": "Basically you'll be putting up notices offering your help, pacing the docks, approaching people cleaning their yachts, trying to make contact with sailors in the bar, etc.",
+    "output": "Mainly, the sending of letters of credit for the help that we are providing, the establishment of contact with the people who are in a stable position, the cleaning of the boats, and the effort to establish contact with the people in the middle of the area, etc.",
+    "generation": "Mainly, the sending of letters of credit for the help that we are providing, the establishment of contact with the people who are in a stable position, the cleaning of the boats, and the effort to establish contact with the people in the middle of the area, etc.",
+    "finish_reason": "eos",
+    "n_new_tokens": 55,
+    "chrf_pp": 29.15453088520477
+  },
+  {
+    "id": "flores_mr_en_dev_68",
+    "source": "जर एखाद्या विकसनशील देशामध्ये पहिल्यान्दः प्रवास करीत असाल - किंवा जगाच्या नवीन भागात - तर सांस्कृतिक धक्का बसण्याच्या शक्यते ला नाकारू नका.",
+    "target": "If traveling in a developing country for the first time – or in a new part of the world – don't underestimate the potential culture shock.",
+    "output": "If a person is moving to a developing country for the first time - or to a new part of the world - then do not let them be affected by a cultural shock.",
+    "generation": "If a person is moving to a developing country for the first time - or to a new part of the world - then do not let them be affected by a cultural shock.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 54.9429713292933
+  },
+  {
+    "id": "flores_mr_en_dev_69",
+    "source": "पण आपला कल्पनाविस्तार वास्तवावर आधारित आहे का? खरे तर किल्ले का बांधले गेले? त्यांची रचना आणि बांधणी कशा प्रकारे केली गेली?",
+    "target": "But is our imagination based on reality? Why were castles built in the first place? How were they designed and built?",
+    "output": "But is it based on reality? Why were the houses built? How were they built?",
+    "generation": "But is it based on reality? Why were the houses built? How were they built?",
+    "finish_reason": "eos",
+    "n_new_tokens": 18,
+    "chrf_pp": 50.17159979425381
+  },
+  {
+    "id": "flores_mr_en_dev_70",
+    "source": "आज रेड लेक समाजात बातम्या पसरल्या आहेत की 21 मार्च रोजी झालेल्या शाळेच्या येथील गोळीबार प्रकरणी जेफ वेइस आणि नऊ जणांपैकी तीन जणांवर अंत्यसंस्कार करण्यात आले आहेत तसेच दुसर्‍या विद्यार्थ्याला अटक करण्यात आली आहे.",
+    "target": "News spread in the Red Lake community today as funerals for Jeff Weise and three of the nine victims were held that another student was arrested in connection with the school shootings of March 21.",
+    "output": "Today, it has been reported in the Red Lake community that the final rites were performed on the three persons including Jeff Weiss and three others. Also, a second student was arrested.",
+    "generation": "Today, it has been reported in the Red Lake community that the final rites were performed on the three persons including Jeff Weiss and three others. Also, a second student was arrested.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 42.904895091870735
+  },
+  {
+    "id": "flores_mr_en_dev_71",
+    "source": "नैराश्य आणि भीती नव्हे तर केवळ आपत्तिजनक परिणाम हे नियमित साप्ताहिक संरचित पीए सत्र सशर्त होते.",
+    "target": "Only the effects of catastrophizing, not depression and fear was conditional of regular weekly structured PA sessions.",
+    "output": "It is not sorrow and fear, but only the consequences of dissatisfaction that are regular and weekly organized PE sessions.",
+    "generation": "It is not sorrow and fear, but only the consequences of dissatisfaction that are regular and weekly organized PE sessions.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 35.98943807527885
+  },
+  {
+    "id": "flores_mr_en_dev_72",
+    "source": "उत्तर रॉक बँक 2008 मध्ये युके सरकार कडून  कंपनीस आपत्कालीन मदत मिळाली हे उघड झाल्यानंतर   राष्ट्रीयीकृत करण्यात आली होती.",
+    "target": "The Northern Rock bank had been nationalised in 2008 following the revelation that the company had received emergency support from the UK Government.",
+    "output": "In 2008, the European Union (EU) had to provide company assistance to the United Kingdom, which was later nationalized.",
+    "generation": "In 2008, the European Union (EU) had to provide company assistance to the United Kingdom, which was later nationalized.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 22.12603673910535
+  },
+  {
+    "id": "flores_mr_en_dev_73",
+    "source": "ब्राझिलच्या नॅशनल काँग्रेसने 10 वर्षे कायदा बनवण्यावर चर्चा केली आणि असे कायदेशीर विवाह सध्या केवळ रिओ ग्रँडे दो सुल इथे कायदेशीर आहेत.",
+    "target": "The National Congress of Brazil has debated legalization for 10 years, and such civil marriages are currently only legal in Rio Grande do Sul.",
+    "output": "Brazilian National Congress has been discussing the law for 10 years and the only legally binding marriage is between two people here in Rio Grande.",
+    "generation": "Brazilian National Congress has been discussing the law for 10 years and the only legally binding marriage is between two people here in Rio Grande.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 42.85968602943607
+  },
+  {
+    "id": "flores_mr_en_dev_74",
+    "source": "थंड हवामानात श्वसनाच्या समस्या, उष्ण हवामानात आतड्यांसंबंधी समस्या बर्‍यापैकी सामान्य असतात तसेच अनेक बाबतीत स्पष्टपणे त्रासदायक असतात परंतु वास्तविक धोकादायक नसतात.",
+    "target": "As with respiratory problems in colder climates, intestinal problems in hot climates are fairly common and in most cases are distinctly annoying but not really dangerous.",
+    "output": "In cold weather, the problem of breathing is common, and in hot weather, the problem of coughs is common. However, these are not the most serious problems, and they are not the most dangerous.",
+    "generation": "In cold weather, the problem of breathing is common, and in hot weather, the problem of coughs is common. However, these are not the most serious problems, and they are not the most dangerous.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 29.702788700870208
+  },
+  {
+    "id": "flores_mr_en_dev_75",
+    "source": "सॅन फ्रान्सिस्को हे कोरियन, थाई, भारतीय आणि जपानी अशा इतर आशियाई पाककृतींसाठी देखील देशातील 1 सर्वोत्कृष्ट ठिकाण आहे.",
+    "target": "San Francisco is also one of the best places in the nation for other Asian cuisine: Korean, Thai, Indian, and Japanese.",
+    "output": "San Francisco is also considered one of the top places in the world for the Korean, Thai, and Japanese communities.",
+    "generation": "San Francisco is also considered one of the top places in the world for the Korean, Thai, and Japanese communities.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 57.18002143889295
+  },
+  {
+    "id": "flores_mr_en_dev_76",
+    "source": "जरी अभ्यासकांच्या दृष्टीने आता कोरड्या पडलेल्या सरस्वती नदीच्या खोऱ्यात असल्याने या संस्कृतीला सिंधू-सरस्वती संस्कृती म्हटले पाहिजे असे असले तरी, काहीजण त्याला हडप्पा संस्कृती म्हणतात, जिचे पहिले अवशेष १९२० च्या दशकात सापडले होते.",
+    "target": "Although some scholars speculate that since the civilisation also existed in the basins of the now dried up Sarasvati River, it should be aptly called the Indus-Sarasvati Civilization, while some call it the Harappan Civilization after Harappa, the first of its sites to be excavated in the 1920s.",
+    "output": "Even if the people of the present time call it the Sindhu-Saraswati civilization, some people call it the Harappan civilization, which had its first remains discovered in the 1920s.",
+    "generation": "Even if the people of the present time call it the Sindhu-Saraswati civilization, some people call it the Harappan civilization, which had its first remains discovered in the 1920s.",
+    "finish_reason": "eos",
+    "n_new_tokens": 44,
+    "chrf_pp": 32.217821712514485
+  },
+  {
+    "id": "flores_mr_en_dev_77",
+    "source": "\"तो पुढे म्हणाला की, \"\"हे प्रकरण गंभीर आहे. आमची सिस्टम तिने करावे असे उत्तम काम करत आहे याबद्दल खात्री बाळगा.\"\"\"",
+    "target": "He went on to say, \"This case is serious. Rest assured that our system is working as well as it should.\"",
+    "output": "He said, \"This case is serious. The system is doing an excellent job in carrying out the task of handling this case, and you should take the assurance that this is being handled properly.\"",
+    "generation": "He said, \"This case is serious. The system is doing an excellent job in carrying out the task of handling this case, and you should take the assurance that this is being handled properly.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 40.43491225375953
+  },
+  {
+    "id": "flores_mr_en_dev_78",
+    "source": "तथापी काही पुरावे हे सुचवतात के मोरीओरी हा मुख्य भागातील मावरींचा समूह होता जो न्यूझीलंड मधून चाथम बेटावर स्थलांतरीत झाले, त्यांची  स्वत:चे असे वेगळे, शांततापूर्ण संस्कृती विकसित करणारे.",
+    "target": "However, new evidence suggests that the Moriori were a group of mainland Maori who migrated from New Zealand to the Chatham Islands, developing their own distinctive, peaceful culture.",
+    "output": "But still, some evidence suggests that the Moriori were a group of people who had developed a separate, peaceful culture.",
+    "generation": "But still, some evidence suggests that the Moriori were a group of people who had developed a separate, peaceful culture.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 45.95000735789452
+  },
+  {
+    "id": "flores_mr_en_dev_79",
+    "source": "आफ्रिकेच्या बाहेरील सर्व स्थानांसाठी अतिरिक्त व्हिसा, निर्गमन कर, भू वाहतूक इत्यादीचा वाढीव खर्च मोजण्यास विसरू नका.",
+    "target": "Don't forget to add in the extra costs of additional visas, departure taxes, ground transportation, etc. for all those places outside of Africa.",
+    "output": "Do not neglect to assess the increasing cost of travel expenses such as fuel, tolls, etc. for all the countries outside Africa.",
+    "generation": "Do not neglect to assess the increasing cost of travel expenses such as fuel, tolls, etc. for all the countries outside Africa.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 31.751041283498743
+  },
+  {
+    "id": "flores_mr_en_dev_80",
+    "source": "चीनने मागील ३ दशकांत अधिकृतपणे कम्युनिस्ट राज्य असूनही मार्केट इकोनॉमी विकसित केली आहे.",
+    "target": "During the last three decades, despite officially remaining a communist state, China has developed a market economy.",
+    "output": "China has developed a market economy despite being an officially communist state for the last three decades.",
+    "generation": "China has developed a market economy despite being an officially communist state for the last three decades.",
+    "finish_reason": "eos",
+    "n_new_tokens": 18,
+    "chrf_pp": 70.87673067874822
+  },
+  {
+    "id": "flores_mr_en_dev_81",
+    "source": "2010 मध्ये राष्ट्रीयकरण केले असताना सध्याची हाय स्ट्रीट बँक नॉर्दर्न रॉक पीएलसी ही ‘बॅड बँक’, नॉर्दर्न रॉक (अ‍ॅसेट मॅनेजमेंट) पासून विभक्त झाली.",
+    "target": "In 2010, while nationalised, the current high street bank Northern Rock plc was split from the ‘bad bank’, Northern Rock (Asset Management).",
+    "output": "In 2010, during the nationalization, the High Street Bank North Rock PLC, which was previously known as North Rock (Asset Management), was divided into 'Bad Bank', North Rock (Asset Management).",
+    "generation": "In 2010, during the nationalization, the High Street Bank North Rock PLC, which was previously known as North Rock (Asset Management), was divided into 'Bad Bank', North Rock (Asset Management).",
+    "finish_reason": "eos",
+    "n_new_tokens": 44,
+    "chrf_pp": 43.53133680331307
+  },
+  {
+    "id": "flores_mr_en_dev_82",
+    "source": "त्या म्हणाल्या, ''त्वरित हल्ला होण्याची शक्यता वर्तवण्यासाठी कोणतीही गुप्तचर यंत्रणा नाही.",
+    "target": "She said, \"There is no intelligence to suggest that an attack is expected imminently.",
+    "output": "That said, \"There is no means of secrecy to prevent the possibility of an immediate attack.\"",
+    "generation": "That said, \"There is no means of secrecy to prevent the possibility of an immediate attack.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 37.18709692228208
+  },
+  {
+    "id": "flores_mr_en_dev_83",
+    "source": "\"18 मार्च 1965 रोजी त्याने अवकाश यानाच्या बाहेर बारा मिनिटांपेक्षा अधिक राहून सर्वप्रथम मानवी एक्स्ट्राव्हेईक्युलर अॅक्टिविटी (इव्हीए) किंवा \"\"स्पेसवॉक\"\" केली. \"",
+    "target": "On March 18, 1965, he performed the first manned extravehicular activity (EVA), or \"spacewalk\", remaining alone outside the spacecraft for just over twelve minutes.",
+    "output": "On March 18, 1965, he spent more than six minutes outside and first performed a human extracellular activity (IEA) or \"Spacewalk.\"",
+    "generation": "On March 18, 1965, he spent more than six minutes outside and first performed a human extracellular activity (IEA) or \"Spacewalk.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 42.83860584658418
+  },
+  {
+    "id": "flores_mr_en_dev_84",
+    "source": "\"रोगालँड आणि अग्देरमध्ये त्यांना सामान्यतः \"\"हेई\"\" म्हटले जाते ज्याचा अर्थ हेदरने आच्छादित वृक्षविरहित मूरलँड असा आहे. \"",
+    "target": "In Rogaland and Agder they are usually called \"hei\" meaning a treeless moorland often covered in heather.",
+    "output": "\"In the regions of Roga and Agder, they are commonly referred to as 'Heye', meaning a open forested land.\"",
+    "generation": "\"In the regions of Roga and Agder, they are commonly referred to as 'Heye', meaning a open forested land.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 32.37260375170399
+  },
+  {
+    "id": "flores_mr_en_dev_85",
+    "source": "विश्वास ठेवणारा थेट अनुभव, अंतर्ज्ञान किंवा दैवी वास्तविकता/देवता किंवा आहाराची अंतर्दृष्टी शोधतो.",
+    "target": "The believer seeks a direct experience, intuition, or insight into divine reality/the deity or dieties.",
+    "output": "The one who keeps faith, directly experiencing, searching for knowledge or divine reality, or the reality of food.",
+    "generation": "The one who keeps faith, directly experiencing, searching for knowledge or divine reality, or the reality of food.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 32.875585485323235
+  },
+  {
+    "id": "flores_mr_en_dev_86",
+    "source": "\"\"\"सुदैवाने मला काहीही झाले नाही पण लोक बाहेर पडण्यासाठी खिडक्या फोडण्याचा प्रयत्न करताना मला एक धक्कादायक दृश्य दिसले.\"\"\"",
+    "target": "\"Luckily nothing happened to me, but I saw a macabre scene, as people tried to break windows in order to get out.",
+    "output": "\"Although nothing happened to me, when people were trying to come out of the house, a shocking scene appeared before me.\"",
+    "generation": "\"Although nothing happened to me, when people were trying to come out of the house, a shocking scene appeared before me.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 36.455660017335745
+  },
+  {
+    "id": "flores_mr_en_dev_87",
+    "source": "तुर्कीचा भूप्रदेश 1,600 किलोमीटर्सहून (1,000 मैल) लांब आणि 800 किमी (500 मैल) रुंद, साधारण चौकोनी आकाराचा आहे.",
+    "target": "The territory of Turkey is more than 1,600 kilometres (1,000 mi) long and 800 km (500 mi) wide, with a roughly rectangular shape.",
+    "output": "Turkey's territory is 1,600 kilometers long (1,000 miles) and 800 kilometers wide (500 miles) and has a roughly rectangular shape.",
+    "generation": "Turkey's territory is 1,600 kilometers long (1,000 miles) and 800 kilometers wide (500 miles) and has a roughly rectangular shape.",
+    "finish_reason": "eos",
+    "n_new_tokens": 40,
+    "chrf_pp": 56.01829650395068
+  },
+  {
+    "id": "flores_mr_en_dev_88",
+    "source": "हे तुमची विशिष्ट स्वारस्ये आणि/किंवा प्रतिबंध यांच्यासाठी सर्वात अनुरूप जहाज शोधणे सुनिश्चित करेल.",
+    "target": "This will ensure that your particular interests and/or constraints are matched with the ship most suitable to them.",
+    "output": "This will ensure the most appropriate ship for your specific interests and/or opposition.",
+    "generation": "This will ensure the most appropriate ship for your specific interests and/or opposition.",
+    "finish_reason": "eos",
+    "n_new_tokens": 15,
+    "chrf_pp": 39.74396503141187
+  },
+  {
+    "id": "flores_mr_en_dev_89",
+    "source": "सत्तेचे संतुलन ही एक व्यवस्था आहे ज्यामध्ये युरोपिय राष्ट्रांनी सर्व युरोपिय राज्यांची राष्ट्रीय सार्वभौमता राखण्याची मागणी केली आहे.",
+    "target": "The balance of power was a system in which European nations sought to maintain the national sovereignty of all European states.",
+    "output": "Balance of power is a system in which European countries have demanded the maintenance of national unity among all European states.",
+    "generation": "Balance of power is a system in which European countries have demanded the maintenance of national unity among all European states.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 56.21730309984613
+  },
+  {
+    "id": "flores_mr_en_dev_90",
+    "source": "\"आम्हाला असलेल्या माहितीप्रमाणे, टायटनपेक्षा जास्त गतिशीलता दाखवणारा एकच ग्रह आहे आणि त्याचे नाव पृथ्वी आहे,\"\" स्टोफानने पुढे सांगितले.\"",
+    "target": "As far as we know, there is only one planetary body that displays more dynamism than Titan, and its name is Earth,\" added Stofan.",
+    "output": "\"According to the information we have, there is only one planet that is more rapidly moving than Titan, and its name is Earth,\" said Stefan.",
+    "generation": "\"According to the information we have, there is only one planet that is more rapidly moving than Titan, and its name is Earth,\" said Stefan.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 53.862194649080195
+  },
+  {
+    "id": "flores_mr_en_dev_91",
+    "source": "वर नमूद केल्याप्रमाणे ज्या आधारावर ज्ञान प्राप्त झाले त्या बेस दरानुसार ज्ञान मिळवण्याची आणि शिकण्याची क्षमता अशा प्रकारे बदलली.",
+    "target": "As the ability to obtain knowledge and to learn changed in such a way as mentioned above the base rate at which knowledge was obtained changed.",
+    "output": "As noted above, the knowledge acquired on the basis of this foundation is to be gained in accordance with the level of knowledge and the capacity to learn, which is to be changed in this manner.",
+    "generation": "As noted above, the knowledge acquired on the basis of this foundation is to be gained in accordance with the level of knowledge and the capacity to learn, which is to be changed in this manner.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 40.78397801665144
+  },
+  {
+    "id": "flores_mr_en_dev_92",
+    "source": "एखाद्या विमानतळावर किंवा गर्दीच्या वर ड्रोन उडवणे ही नेहमीच वाईट कल्पना आहे, जरी ते तुमच्या भागात बेकायदेशीर नसले तरी.",
+    "target": "Flying a drone near an airport or over a crowd is almost always a bad idea, even if it's not illegal in your area.",
+    "output": "Flying a drone on a runway or on the top of a building is an everyday thing, even if they are not dangerous.",
+    "generation": "Flying a drone on a runway or on the top of a building is an everyday thing, even if they are not dangerous.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 31.849568745557725
+  },
+  {
+    "id": "flores_mr_en_dev_93",
+    "source": "दिलेल्या भौगोलिक क्षेत्रामध्ये आढळणाऱ्या विशिष्ट प्रजातींच्या जीवांचा संग्रह म्हणजे लोकसंख्या.",
+    "target": "A population is the collection of organisms of a particular species within a given geographic area.",
+    "output": "The collection of specific species found in the given geographical areas is referred to as population.",
+    "generation": "The collection of specific species found in the given geographical areas is referred to as population.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 46.591099264053206
+  },
+  {
+    "id": "flores_mr_en_dev_94",
+    "source": "काळा समुद्र आणि कॅप्सियन समुद्र जिंकण्यासाठी वायकिंग्जनी रशियन जलमार्गांचा वापर केला. यापैकी काही मार्ग अद्याप वापरता येतात. विशेष परवान्यांसाठी संभाव्य गरज तपासून पाहा, जी मिळणे अवघड असते.",
+    "target": "Vikings used the Russian waterways to get to the Black Sea and Caspian Sea. Parts of these routes can still be used. Check possible need for special permits, which may be difficult to get.",
+    "output": "For the purpose of capturing the Black Sea and the Capsian Sea, the Russians have used the maritime routes, and some of these routes are still being used. For the possible needs of the special permits, look into the matter, which is difficult.",
+    "generation": "For the purpose of capturing the Black Sea and the Capsian Sea, the Russians have used the maritime routes, and some of these routes are still being used. For the possible needs of the special permits, look into the matter, which is difficult.",
+    "finish_reason": "eos",
+    "n_new_tokens": 50,
+    "chrf_pp": 50.388531695283575
+  },
+  {
+    "id": "flores_mr_en_dev_95",
+    "source": "ते खालून पाहिले तर खूपच कठीण वाटते आणि तो खरंच तीव्र आणि अवघड चढ आहे, परंतु चांगल्यापैकी तंदुरुस्त व्यक्ती तो 45 मिनिटात सर करू शकतील.",
+    "target": "It looks a bit daunting from below, and it is a steep and difficult ascent, but most reasonably fit persons should be able to make it in about 45 minutes.",
+    "output": "If you look at them, it will be very difficult and they are actually very steep and difficult to climb, but a good person can do it in 45 minutes.",
+    "generation": "If you look at them, it will be very difficult and they are actually very steep and difficult to climb, but a good person can do it in 45 minutes.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 35.17943991649834
+  },
+  {
+    "id": "flores_mr_en_dev_96",
+    "source": "वायू स्वरूपातील नायट्रोजनमध्ये देखील द्रव नायट्रोजनसारखेच गुणधर्म असतात. द्रव अवस्थेत तो घट्टसर असतो, परंतु रेणू समान स्वरूपाचेच असतात.",
+    "target": "Nitrogen as a gas still has the same properties as liquid nitrogen. The liquid state is denser but the molecules are still the same.",
+    "output": "Also in the liquid form of nitrogen, it is a viscous liquid, but it is the same shape as the moon.",
+    "generation": "Also in the liquid form of nitrogen, it is a viscous liquid, but it is the same shape as the moon.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 30.23826996279461
+  },
+  {
+    "id": "flores_mr_en_dev_97",
+    "source": "हज यात्रेच्या आदल्यादिवशी पवित्र शहराला भेट देण्यासाठी आलेल्या अनेक यात्रेकरूंना या इमारतीमध्ये ठेवण्यात आले होते.",
+    "target": "The building housed a number of pilgrims who came to visit the holy city at the eve of hajj pilgrimage.",
+    "output": "Many travelers who had come to see the holy city for the pilgrimage had been given shelter in this building.",
+    "generation": "Many travelers who had come to see the holy city for the pilgrimage had been given shelter in this building.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 36.274632580141834
+  },
+  {
+    "id": "flores_mr_en_dev_98",
+    "source": "मंदिरात प्रवेश करण्यासाठी अंगकोर पासची आवश्यकता आहे जेणेकरून टोन्ली सॅपकडे जात असताना आपला पासपोर्ट सोबत आणण्यास विसरू नका.",
+    "target": "The Angkor Pass is needed to enter the temple so do not forget to bring your passport along when heading to Tonle Sap.",
+    "output": "For entry into the temple, a passport is required, so do not forget to bring your passport when going to the Tonli Sap.",
+    "generation": "For entry into the temple, a passport is required, so do not forget to bring your passport when going to the Tonli Sap.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 51.75959104105466
+  },
+  {
+    "id": "flores_mr_en_dev_99",
+    "source": "त्यानंतर लाइट बल्ब बदलणे आवश्यक आहे. लाइट बल्ब बदलताना काळजी घेणे आवश्यक आहे.",
+    "target": "The light bulb then needs replacing. It is necessary to be careful in replacing the light bulb.",
+    "output": "After that, a light bulb replacement is necessary. It is necessary to be careful when replacing a light bulb.",
+    "generation": "After that, a light bulb replacement is necessary. It is necessary to be careful when replacing a light bulb.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 62.11241479335546
+  },
+  {
+    "id": "flores_mr_en_dev_100",
+    "source": "सावधान: लहान शहरातील बार हे बाहेरील राज्यातील भेट देणाऱ्यांच्या दृष्टीने वेळ घालवण्यासाठी नेहमीच चांगल्या जागा नसतात.",
+    "target": "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out.",
+    "output": "Caution: In small towns, the bars are not always the best places to meet people from other states.",
+    "generation": "Caution: In small towns, the bars are not always the best places to meet people from other states.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 33.157549224350326
+  },
+  {
+    "id": "flores_mr_en_dev_101",
+    "source": "\"WNED बफेलो (इंद्रधनुष्याचे मुख्य स्टेशन वाचणे) मधील जॉन ग्रँट म्हणाले, \"\"इंद्रधनुष्य वाचन मुलांनी का वाचायचे ते शिकवले,... वाचनाची आवड - [कार्यक्रम] मुलांना पुस्तक निवडण्यास आणि वाचण्यास प्रोत्साहित केले.\"\"\"",
+    "target": "John Grant, from WNED Buffalo (Reading Rainbow's home station) said \"Reading Rainbow taught kids why to read,... the love of reading — [the show] encouraged kids to pick up a book and to read.\"",
+    "output": "\"WNED Buffalo (reading the main station of Indra's Dream) said Jon Grant, 'Why do children read? They are taught to read,... the reading process - [program] encourages children to choose books and read.'\"",
+    "generation": "\"WNED Buffalo (reading the main station of Indra's Dream) said Jon Grant, 'Why do children read? They are taught to read,... the reading process - [program] encourages children to choose books and read.'\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 46,
+    "chrf_pp": 39.80274916295658
+  },
+  {
+    "id": "flores_mr_en_dev_102",
+    "source": "छायाचित्रकारासाठी वन्यजीवन हा सर्वात आव्हानात्मक विषय आहे तसेच याकरिता त्यांना चांगले नशीब, संयम, अनुभव आणि चांगली उपकरणे या सर्व गोष्टी आवश्यक असतात.",
+    "target": "Wildlife is among the most challenging motifs for a photographer, and needs a combination of good luck, patience, experience and good equipment.",
+    "output": "For the artist of the image, the subject of wildlife is the most painful one, and it is necessary for them to have good luck, self-control, experience, and good tools.",
+    "generation": "For the artist of the image, the subject of wildlife is the most painful one, and it is necessary for them to have good luck, self-control, experience, and good tools.",
+    "finish_reason": "eos",
+    "n_new_tokens": 37,
+    "chrf_pp": 37.1474665780065
+  },
+  {
+    "id": "flores_mr_en_dev_103",
+    "source": "या वेबसाईट ने खूप लक्ष वेधून घेतले आहे, विशेषत: शैक्षणिक सेटिंग मध्ये.",
+    "target": "These websites have gotten a lot of attention, especially in the education setting.",
+    "output": "This website has paid much attention, especially in the educational setting.",
+    "generation": "This website has paid much attention, especially in the educational setting.",
+    "finish_reason": "eos",
+    "n_new_tokens": 13,
+    "chrf_pp": 58.92920736090781
+  },
+  {
+    "id": "flores_mr_en_dev_104",
+    "source": "सुंदर चेहऱ्याच्या मा याच्याकडे मुख्य खेळापेक्षा शैलीच अधिक असल्याचा युक्तिवाद सेह हिने केला होता.",
+    "target": "Hsieh also argued that the photogenic Ma was more style than substance.",
+    "output": "The argument made by Seh in favor of the main game being more style than appearance was correct.",
+    "generation": "The argument made by Seh in favor of the main game being more style than appearance was correct.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 31.05249499287433
+  },
+  {
+    "id": "flores_mr_en_dev_105",
+    "source": "घोडदळ हे घोड्यांच्या पाठीवरून लढणारे सैन्य आहे. तेव्हा खोगीरांचा शोध लागलेला नसल्याने असिरियन घोडदळ त्यांच्या खोगीर नसलेल्या घोड्यांच्या पाठीवरून लढले.",
+    "target": "A cavalry is an army that fights on horseback. The saddle had not yet been invented, so the Assyrian cavalry fought on the bare backs of their horses.",
+    "output": "The horseman is the army that fights on the battlefield of the horses. Therefore, the Arab horseman did not find the enemy, so the Arab horseman fought on the battlefield of the horses that were not his.",
+    "generation": "The horseman is the army that fights on the battlefield of the horses. Therefore, the Arab horseman did not find the enemy, so the Arab horseman fought on the battlefield of the horses that were not his.",
+    "finish_reason": "eos",
+    "n_new_tokens": 44,
+    "chrf_pp": 39.623178836546494
+  },
+  {
+    "id": "flores_mr_en_dev_106",
+    "source": "त्या लिंगुआ फ्रँकासपासून भिन्न आहेत, ज्या नैसर्गिक किंवा हातवाऱ्यांचा उपयोग असलेल्या भाषा आहेत ज्या इतर भाषिकांच्या दरम्यानचे संवादाचे साधन म्हणून एका कारणाने किंवा इतर कारणास्तव प्रबळ बनतात.",
+    "target": "They are separate from lingua francas, which are natural or organic languages that become dominant for one reason or another as means of communication between speakers of other languages.",
+    "output": "These are different from the Frank languages, which are languages that have been used by nature or by hand, and which are used as a medium of communication between other languages.",
+    "generation": "These are different from the Frank languages, which are languages that have been used by nature or by hand, and which are used as a medium of communication between other languages.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 43.413382044412685
+  },
+  {
+    "id": "flores_mr_en_dev_107",
+    "source": "आपण ज्याच्याद्वारे बुक करता त्या एजंटची खात्री करा की तो विविध प्रकारचे जहाजांचे चांगले ज्ञान असलेले गॅलापागोस तज्ञ आहे.",
+    "target": "Be sure the agent through whom you book is a Galapagos specialist with a good knowledge of a wide variety of ships.",
+    "output": "Make sure that the agent you are using has a good knowledge of various types of ships and is a expert in the field of Galapagos.",
+    "generation": "Make sure that the agent you are using has a good knowledge of various types of ships and is a expert in the field of Galapagos.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 46.27223320307911
+  },
+  {
+    "id": "flores_mr_en_dev_108",
+    "source": "कॅप्सूल बरीचशी आकाशातून जाणाऱ्या उल्केप्रमाणे दिसेल.",
+    "target": "The capsule will look much like a shooting star going across the sky.",
+    "output": "The capsule will appear as if it were falling from the sky.",
+    "generation": "The capsule will appear as if it were falling from the sky.",
+    "finish_reason": "eos",
+    "n_new_tokens": 13,
+    "chrf_pp": 37.91793436802266
+  },
+  {
+    "id": "flores_mr_en_dev_109",
+    "source": "दूरच्या वस्तू अधिक जवळ आणि मोठ्या दिसण्यासाठी या दुर्बिणींमध्ये 2 लेन्सचे संयोजन वापरले गेले होते.",
+    "target": "These telescopes used a combination of two lenses to make distant objects appear both nearer and larger.",
+    "output": "These objects were placed closer and appeared larger than usual, so a combination of two lenses was used.",
+    "generation": "These objects were placed closer and appeared larger than usual, so a combination of two lenses was used.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 49.4021379628963
+  },
+  {
+    "id": "flores_mr_en_dev_110",
+    "source": "दरवर्षी ऑक्टोबरच्या सुमारास जवळपास 1.5 दशलक्ष शाकाहारी प्राणी पावसासाठी उत्तरेकडच्या टेकड्यांमधून मारा नदी ओलांडून दक्षिणेकडील मैदानाकडे जातात.",
+    "target": "Every year around October nearly 1.5 million herbivores travel towards the southern plains, crossing the Mara River, from the northern hills for the rains.",
+    "output": "About 1.5 million animals are migrating towards the south from the upper reaches of the Maharastra River, which flows towards the south.",
+    "generation": "About 1.5 million animals are migrating towards the south from the upper reaches of the Maharastra River, which flows towards the south.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 34.54011621032361
+  },
+  {
+    "id": "flores_mr_en_dev_111",
+    "source": "हे पेज फक्त एक वेबअॅड्रेस देऊन सहजरीत्या अॅक्सेस करता येते, त्यामुळे कीबोर्ड वापरण्यात किंवा स्पेलिंग लिहिण्यात समस्या असणाऱ्या मुलांसाठी हे लक्षात ठेवणे आणि टाईप करणे सोपे करते.",
+    "target": "This page can easily be accessed by providing just one web address, which makes it easy to remember and easy to type in for students who may have trouble using the keyboard or with spelling.",
+    "output": "This page can be accessed easily just by entering a web address, which makes it convenient for children who have difficulty using a keyboard or typing to type and spell.",
+    "generation": "This page can be accessed easily just by entering a web address, which makes it convenient for children who have difficulty using a keyboard or typing to type and spell.",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 47.91031235247707
+  },
+  {
+    "id": "flores_mr_en_dev_112",
+    "source": "या आरोपांनंतरही, मा याने चीनच्या भूमीबरोबर असलेले घनिष्ट संबंध सिद्ध करत एका स्पर्धेमध्ये सहज विजय मिळवला.",
+    "target": "Despite these accusations, Ma won handily on a platform advocating closer ties with the Chinese mainland.",
+    "output": "After these accusations, Ma won the competition with ease.",
+    "generation": "After these accusations, Ma won the competition with ease.",
+    "finish_reason": "eos",
+    "n_new_tokens": 11,
+    "chrf_pp": 34.667205384345856
+  },
+  {
+    "id": "flores_mr_en_dev_113",
+    "source": "ACMA ला असेही आढळले की व्हिडीओ इंटरनेटवर प्रसारित होऊनही, बिग ब्रदरच्या वेबसाइटवर मीडिया संग्रहित न केल्यामुळे बिग ब्रदरने ऑनलाइन आशय सेन्सॉरशिप कायद्याचे उल्लंघन केलेले नाही.",
+    "target": "The ACMA also found that despite the video being streamed on the Internet, Big Brother had not breached online content censorship laws as the media had not been stored on Big Brother's website.",
+    "output": "It is also found that the video was broadcast on the Internet, but since the Big Brother website did not collect the media, the Big Brother did not violate the online privacy law.",
+    "generation": "It is also found that the video was broadcast on the Internet, but since the Big Brother website did not collect the media, the Big Brother did not violate the online privacy law.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 43.89307405410482
+  },
+  {
+    "id": "flores_mr_en_dev_114",
+    "source": "इतर स्कीईंग कार्यक्रम हे झान्ग्जीयाकु क्षेत्रामधील तैझीचेंग येथे होतील जे बीजिंग पासून 220 किमी (140 मैल) अंतरावर आहे.",
+    "target": "Other skiing events will be at the Taizicheng ski area in Zhangjiakou, about 220 km (140 miles) from Beijing.",
+    "output": "Other educational programs are held in the Tazhechens in Zangzhi, which is 220 km (140 miles) away from Beijing.",
+    "generation": "Other educational programs are held in the Tazhechens in Zangzhi, which is 220 km (140 miles) away from Beijing.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 42.03598783657772
+  },
+  {
+    "id": "flores_mr_en_dev_115",
+    "source": "आजकाल विमान प्रवासाचे आरक्षण क्वचितच थेट एयरलाईनद्वारे प्रथम शोध घेऊन आणि किंमतींची तुलना करुन केले जाते.",
+    "target": "Nowadays air travel is only rarely booked directly through the airline without first searching and comparing prices.",
+    "output": "Today, passengers are often first to book their flights directly through airlines and compare prices.",
+    "generation": "Today, passengers are often first to book their flights directly through airlines and compare prices.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 37.31062926048096
+  },
+  {
+    "id": "flores_mr_en_dev_116",
+    "source": "बहुतांश एजन्सीज बहुतांश नियमित बुकींग्ज घेण्यास इ्च्छुक असल्या तरी, अनेक एजंट्स विशिष्ट प्रकारचा प्रवास, कमी खर्चिक रेंजेस किंवा गंतव्यस्थानांमध्ये वाकबगार असतात.",
+    "target": "Although most agencies are willing to take on most regular bookings, many agents specialise in particular types of travel, budget ranges or destinations.",
+    "output": "Most agencies want to book their trips in a regular way, but many agents are unable to travel in specific types of trips, on limited budgets, or in destinations that are not very convenient.",
+    "generation": "Most agencies want to book their trips in a regular way, but many agents are unable to travel in specific types of trips, on limited budgets, or in destinations that are not very convenient.",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 42.002719876296574
+  },
+  {
+    "id": "flores_mr_en_dev_117",
+    "source": "मृत्यूचे कारण यकृतातून सुरू झालेला पित्त नलिकेचा कर्करोग असल्याचे जाहीर करण्यात आले.",
+    "target": "The cause of death was announced as intrahepatic bile duct cancer.",
+    "output": "The cause of death was the liver disease of the bile ducts, which was officially announced.",
+    "generation": "The cause of death was the liver disease of the bile ducts, which was officially announced.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 51.36758260150837
+  },
+  {
+    "id": "flores_mr_en_dev_118",
+    "source": "हॉस्टेल प्रामुख्याने तरुण लोकांना - विशेषतः विशीतील पाहुण्यांना सेवा पुरवते, पण तुम्हाला तिथे अनेकदा वयाने अधिक असलेले प्रवासी दिसू शकतात.",
+    "target": "Hostels cater primarily to young people – a typical guest is in their twenties – but you can often find older travellers there too.",
+    "output": "The hostel primarily serves young people - especially the children of the young - and provides service, but sometimes appears to be occupied by older people.",
+    "generation": "The hostel primarily serves young people - especially the children of the young - and provides service, but sometimes appears to be occupied by older people.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 29.26170833898094
+  },
+  {
+    "id": "flores_mr_en_dev_119",
+    "source": "नमुना पुरेसा खोल, 5 मिमी (1/5 इंच) किंवा अधिक असावा आणि थंड तापमानात सामग्री पुरेशी मऊ असावी.",
+    "target": "The pattern should be deep enough, 5 mm (1/5 inch) or more, and the material soft enough in cold temperatures.",
+    "output": "Sample open, 5 mm (1/5 inch) or more, and the material should be soft in temperature.",
+    "generation": "Sample open, 5 mm (1/5 inch) or more, and the material should be soft in temperature.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 61.23801711165954
+  },
+  {
+    "id": "flores_mr_en_dev_120",
+    "source": "जेरुसलेम येथे कित्येक ऐतिहासिक, पुरातत्वशास्त्रीय आणि सांस्कृतिक स्थळे आहेत, त्याच बरोबर गजबजलेली आणि गर्दीची विक्री स्थाने, कॅफे आणि उपाहारगृहे आहेत.",
+    "target": "Jerusalem has many historic, archeological and cultural sites, along with vibrant and crowded shopping centers, cafés, and restaurants.",
+    "output": "Jerusalems has many historical, prehistoric, and cultural sites, as well as shops, cafes, and food shops.",
+    "generation": "Jerusalems has many historical, prehistoric, and cultural sites, as well as shops, cafes, and food shops.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 42.78315295849027
+  },
+  {
+    "id": "flores_mr_en_dev_121",
+    "source": "हिवाळया मध्ये उत्तर अमेरिकेमध्ये काही सर्वोत्तम स्कीइंगचा आनंद घ्या आणि उन्हाळ्यामध्ये अगदी खऱ्याखुऱ्या डोंगरी बायकिंग आजमावा.",
+    "target": "In the winter, enjoy some of the best skiing in North America, and in the summer try some authentic mountain biking.",
+    "output": "In the winter, enjoy some of the best skiing in the upper Midwest, and in the summer, try some pretty flat rock climbing.",
+    "generation": "In the winter, enjoy some of the best skiing in the upper Midwest, and in the summer, try some pretty flat rock climbing.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 63.95150604305889
+  },
+  {
+    "id": "flores_mr_en_dev_122",
+    "source": "जार्क दिवसाच्या आरंभी इटलीमध्ये कोवेरसियानो इथे हंगाम-पूर्व प्रशिक्षणादरम्यान सराव करत होता. बोलोनियाविरुद्ध रविवारी नियोजित एका सामन्यापूर्वी तो टीम हॉटेलमध्ये राहात होता.",
+    "target": "Jarque was practicing during pre-season training at Coverciano in Italy earlier in the day. He was staying in the team hotel ahead of a match planned for Sunday against Bolonia.",
+    "output": "At the beginning of the week, the team was staying at the Hotel Hotell in Italy. On the following day, the team was preparing for a match against Bolony.",
+    "generation": "At the beginning of the week, the team was staying at the Hotel Hotell in Italy. On the following day, the team was preparing for a match against Bolony.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 35.11519595282569
+  },
+  {
+    "id": "flores_mr_en_dev_123",
+    "source": "बहुतांश मार्गावर दगडी पायर्‍या घातल्या जातात आणि तीव्र उतारावर आधार देण्यासाठी स्टील केबल्स रेलिंग देतात.",
+    "target": "Stone steps are laid along most of the path, and in the steeper sections steel cables provide a supporting handrail.",
+    "output": "Most of the roads are paved with asphalt and steel cables are used to support the heavy traffic.",
+    "generation": "Most of the roads are paved with asphalt and steel cables are used to support the heavy traffic.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 30.50722642256699
+  },
+  {
+    "id": "flores_mr_en_dev_124",
+    "source": "तिसर्‍या क्रमांकावर, हॅमलिन वीस गुण मागे आहे, परंतु बॉयरपेक्षा पाच गुणांनी पुढे आहे. कहणे आणि ट्रूएक्स, ज्युनियर हे 2,220 आणि 2,207 गुणांसह अनुक्रमे पाचव्या आणि सहाव्या स्थानावर आहेत.",
+    "target": "In third, Hamlin is twenty points behind, but five ahead of Bowyer. Kahne and Truex, Jr. are fifth and sixth respectively with 2,220 and 2,207 points.",
+    "output": "Third place, Hamlin Vesey is ahead, but five places ahead of Boyer. Speaking and Truth, junior are respectively 2,220 and 2,207 places ahead of fifth and sixth place.",
+    "generation": "Third place, Hamlin Vesey is ahead, but five places ahead of Boyer. Speaking and Truth, junior are respectively 2,220 and 2,207 places ahead of fifth and sixth place.",
+    "finish_reason": "eos",
+    "n_new_tokens": 46,
+    "chrf_pp": 47.90952520127431
+  },
+  {
+    "id": "flores_mr_en_dev_125",
+    "source": "\"ओहूच्या गेजवर 6.34 इंचपर्यंत पडलेल्या पावसाचे वर्णन \"\"फायदेशीर\"\" म्हणून केले गेले होते.\"",
+    "target": "The precipitation, reaching 6.34 inches at a gauge on Oahu, was described as \"beneficial\".",
+    "output": "\"6.34 inches of rain has been recorded as 'beneficial'.\"",
+    "generation": "\"6.34 inches of rain has been recorded as 'beneficial'.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 26.228879563277342
+  },
+  {
+    "id": "flores_mr_en_dev_126",
+    "source": "या प्रकारच्या विचारसरणीचे लोक तार्किक विचार करू शकतात, पॅटर्न लक्षात ठेवू शकतात, समस्या सोडवू शकतात आणि वैज्ञानिक चाचण्यांवर काम करू शकतात.",
+    "target": "People with this type of thinking have logical thinking, are able to memorize patterns, solve problems and work on scientific tests.",
+    "output": "These people can think logically, keep the pattern in mind, solve the problem and carry out scientific investigations.",
+    "generation": "These people can think logically, keep the pattern in mind, solve the problem and carry out scientific investigations.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 33.07989914497672
+  },
+  {
+    "id": "flores_mr_en_dev_127",
+    "source": "लोकं खुर्च्यांनी काचेवर प्रहार करत होते, पंरतु तरीदेखील खिडक्या अतूट होत्या.",
+    "target": "People were hitting the panes with chairs, but the windows were unbreakable.",
+    "output": "People used to throw sand on the windows, but they were still not able to get rid of the dust.",
+    "generation": "People used to throw sand on the windows, but they were still not able to get rid of the dust.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 35.92846914072292
+  },
+  {
+    "id": "flores_mr_en_dev_128",
+    "source": "एका नैसर्गिकरीत्या सापडणाऱ्या एक पेशीय करेनिया ब्रेव्हीस या सजीवाच्या सामान्य पेक्षा अधिक प्रमाणामुळे लाल भरती होते.",
+    "target": "Red tide is caused by a higher than normal concentration of Karenia brevis, a naturally-occurring single-celled marine organism.",
+    "output": "A more abundant population of the natural-born Cretan brine shrimp, Brine shrimp, is found in the lagoon.",
+    "generation": "A more abundant population of the natural-born Cretan brine shrimp, Brine shrimp, is found in the lagoon.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 18.96146371088249
+  },
+  {
+    "id": "flores_mr_en_dev_129",
+    "source": "राष्ट्रपतीची प्रकृती स्थिर आहे, परंतु कित्येक दिवस त्याला घरात एकांतात ठेवले जाणार आहे.",
+    "target": "The president's condition is stable, though he will be isolated at home for several days.",
+    "output": "The nature of the President is steady, but for many days he will be kept in isolation.",
+    "generation": "The nature of the President is steady, but for many days he will be kept in isolation.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 34.87300548677958
+  },
+  {
+    "id": "flores_mr_en_dev_130",
+    "source": "परवाने फक्त दऱ्यांच्या संरक्षणासाठी आहेत आणि ते महिना सुरू होण्याआधी चार महिने, महिन्याच्या १ल्या दिवशी उपलब्ध होतील.",
+    "target": "Permits are limited to protect the canyon, and become available on the 1st day of the month, four months prior to the start month.",
+    "output": "Only the documents are for the purpose of preserving the four months, and they are available on the first day of the month before the month begins.",
+    "generation": "Only the documents are for the purpose of preserving the four months, and they are available on the first day of the month before the month begins.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 44.285872521859474
+  },
+  {
+    "id": "flores_mr_en_dev_131",
+    "source": "या श्रेणीतील काही अॅप्लिकेशन्स वापरकर्ता त्या वस्तूंकडे स्मार्टफोन दर्शवितो तेव्हा अगदी वास्तविक जगातील चिन्हे किंवा इतर वस्तूंवरील परदेशी भाषांमधील मजकूर अनुवादित देखील करू शकतात.",
+    "target": "Some of the applications in this category can even translate texts in foreign languages on signs or other objects in the real world when the user points the smartphone towards those objects.",
+    "output": "These applications can also translate the local languages of the country or other items on the screen into the local languages of the country.",
+    "generation": "These applications can also translate the local languages of the country or other items on the screen into the local languages of the country.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 31.00415151966349
+  },
+  {
+    "id": "flores_mr_en_dev_132",
+    "source": "बेल्जियम आणि स्वित्झर्लंडमध्ये बोलले जाणारे फ्रेंच भाषेचे प्रकार हे फ्रान्समध्ये बोलल्या जाणार्‍या फ्रेंचपेक्षा किंचित भिन्न आहेत, तरीही ते परस्पर समजून घेण्यास पुरेशे सारखेच आहेत.",
+    "target": "The varieties of French which are spoken in Belgium and Switzerland differ slightly from the French spoken in France, though they are similar enough to be mutually intelligible.",
+    "output": "The variety of the French language spoken in Belgium and Switzerland is somewhat different from the French spoken in France, yet they are essentially the same in understanding.",
+    "generation": "The variety of the French language spoken in Belgium and Switzerland is somewhat different from the French spoken in France, yet they are essentially the same in understanding.",
+    "finish_reason": "eos",
+    "n_new_tokens": 30,
+    "chrf_pp": 53.8601758939513
+  },
+  {
+    "id": "flores_mr_en_dev_133",
+    "source": "बर्मिंगहॅम क्राउन कोर्टामध्ये खटला चालला आणि ३ ऑगस्ट रोजी त्याचा निकाल लागला.",
+    "target": "The trial took place at Birmingham Crown Court and concluded on August 3.",
+    "output": "A warrant was issued in the Crown Court of Birmingham and the verdict was delivered on 3 August.",
+    "generation": "A warrant was issued in the Crown Court of Birmingham and the verdict was delivered on 3 August.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 37.1566269559763
+  },
+  {
+    "id": "flores_mr_en_dev_134",
+    "source": "जागतिक फलोत्पादन प्रदर्शने म्हणजे, फुलांचे प्रदर्शन, वनस्पतींची बाग आणि वनस्पतींशी संबंधित इतर गोष्टी यांचा विशेष कार्यक्रम होय.",
+    "target": "International Horticultural Expositions are specialised events which showcase floral displays, botanical gardens and anything else to do with plants.",
+    "output": "International Flower Show means a special program including flowers, plants, and other things related to plants.",
+    "generation": "International Flower Show means a special program including flowers, plants, and other things related to plants.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 26.9906830078614
+  },
+  {
+    "id": "flores_mr_en_dev_135",
+    "source": "बँडच्या मॅनेजमेंट कंपनी एचके मॅनेजमेंट इंक ने 20 सप्टेंबरला त्यांनी रद्द केल्यावर कोणतेही प्रारंभिक कारण दिले नाही परंतु दुसर्‍या दिवशी तार्किक कारणांना दोषी ठरविले.",
+    "target": "The band's management company, HK Management Inc., gave no initial reason when they canceled on September 20, but blamed logistical reasons by the next day.",
+    "output": "The management company of the band, H Management Inc., did not provide any initial reasons for its dissolution on 20 September, but on the next day, they found the responsible party.",
+    "generation": "The management company of the band, H Management Inc., did not provide any initial reasons for its dissolution on 20 September, but on the next day, they found the responsible party.",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 48.963659123331674
+  },
+  {
+    "id": "flores_mr_en_dev_136",
+    "source": "पृथ्वीच्या पाठीवर आढळणारे काही दुर्मिळ दगड यूएस $११,००० पासून $२२,५०० पर्यंच प्रति औंस इतक्या दराने विकले जात आहेत, जी सोन्याच्या किमतीच्या १० पट जास्त आहे.",
+    "target": "Some of the rocks, which are very rare on Earth, are being sold from US$11,000 to $22,500 per ounce, which is about ten times more than the cost of gold.",
+    "output": "Some of the lighter weights of the earth are sold at a rate of $11,000 to $22,500 per ounce, which is 10 times the price of gold.",
+    "generation": "Some of the lighter weights of the earth are sold at a rate of $11,000 to $22,500 per ounce, which is 10 times the price of gold.",
+    "finish_reason": "eos",
+    "n_new_tokens": 43,
+    "chrf_pp": 45.81814465727197
+  },
+  {
+    "id": "flores_mr_en_dev_137",
+    "source": "11:00 वाजल्यानंतर लगेचच, निषेध करणाऱ्यांनी व्हाईटहॉलमधील वायव्येकडील मार्गावरील वाहतूक रोखली.",
+    "target": "Just after 11:00, protesters blocked traffic on the northbound carriage in Whitehall.",
+    "output": "After 11:00, immediately, the people who had been ordered to stop the traffic on the road leading to the White Hall, the traffic was stopped.",
+    "generation": "After 11:00, immediately, the people who had been ordered to stop the traffic on the road leading to the White Hall, the traffic was stopped.",
+    "finish_reason": "eos",
+    "n_new_tokens": 34,
+    "chrf_pp": 34.44372583585962
+  },
+  {
+    "id": "flores_mr_en_dev_138",
+    "source": "\"तथापि, धोका पातळी मध्ये  गंभीर यापर्यंत घट याचा अर्थ असा होत नाही की एकंदर धोका टळला आहे.\"\"\"",
+    "target": "However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"",
+    "output": "However, the meaning of the decline in the severity of the threat is not that the threat has completely disappeared.",
+    "generation": "However, the meaning of the decline in the severity of the threat is not that the threat has completely disappeared.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 42.16707116256646
+  },
+  {
+    "id": "flores_mr_en_dev_139",
+    "source": "काही अभ्यास असे सूचित करतात की जागतिक महामारी होण्यापूर्वी हा रोग कमी प्राणघातक झाला पाहिजे, असे त्यांनी नमूद केले.",
+    "target": "Some studies suggest that the disease must become less lethal before it can cause a global epidemic, he noted.",
+    "output": "Some people have noted that the disease should have been less deadly before the global pandemic.",
+    "generation": "Some people have noted that the disease should have been less deadly before the global pandemic.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 35.49614443321492
+  },
+  {
+    "id": "flores_mr_en_dev_140",
+    "source": "त्या रात्री नवशिक्या निकोलस बॅकस्ट्रोमला विजयी गोल करण्यात ओव्हकिनचे प्रथम सहाय्य मिळाले.",
+    "target": "Ovechkin's first assist of the night was on the game-winning goal by rookie Nicklas Backstrom;",
+    "output": "That night, the victory of Nicholas Bakstrom was achieved by the first assistance of Ovkin.",
+    "generation": "That night, the victory of Nicholas Bakstrom was achieved by the first assistance of Ovkin.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 31.193191543389005
+  },
+  {
+    "id": "flores_mr_en_dev_141",
+    "source": "हा देश पांढरेशुभ्र वाळूंचे किनारे आणि पर्वताच्या लँडस्केपशिवाय अमेरिकेतील सर्वात जुन्या युरोपियन शहराचे माहेरघर असून सध्या हा सॅंटो डोमिंगोचा भाग आहे.",
+    "target": "Besides white sand beaches and mountain landscapes, the country is home to the oldest European city in the Americas, now part of Santo Domingo.",
+    "output": "This country is the oldest European city in the Americas, the Marathas' capital, and is now a part of San Diego.",
+    "generation": "This country is the oldest European city in the Americas, the Marathas' capital, and is now a part of San Diego.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 49.85632318815901
+  },
+  {
+    "id": "flores_mr_en_dev_142",
+    "source": "\"सामन्यानंतर, किंग ऑफ क्ले म्हणाला, \"\"मी सर्वांत महत्त्वाच्या स्पर्धेच्या अखेरच्या फेरीमध्ये परत आल्याबद्दल उत्साही आहे. मी इथे जिंकण्याचा प्रयत्न करण्यासाठी आलो आहे.\"\"\"",
+    "target": "After the match, King of Clay said, \"I am just excited about being back in the final rounds of the most important events. I am here to try to win this.\"",
+    "output": "After the general, King of Cl, said, \"I am eager to return to the final match of the most important competition.\" I have come here to try to win.",
+    "generation": "After the general, King of Cl, said, \"I am eager to return to the final match of the most important competition.\" I have come here to try to win.",
+    "finish_reason": "eos",
+    "n_new_tokens": 35,
+    "chrf_pp": 51.70262955875581
+  },
+  {
+    "id": "flores_mr_en_dev_143",
+    "source": "लक्झेंबर्ग हा नेहमी तटस्थ राहण्याचा प्रयत्न करणारा देश आहे परंतु पहिल्या आणि दुसऱ्या दोन्ही महायुद्धात तो जर्मनीने व्यापला होता.",
+    "target": "Luxembourg has always tried to remain a neutral country but it was occupied in both World War I and World War II by Germany.",
+    "output": "Luksemburg is a country that constantly tries to be a peaceful place to live, but it was involved in both World Wars by Germany.",
+    "generation": "Luksemburg is a country that constantly tries to be a peaceful place to live, but it was involved in both World Wars by Germany.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 39.90440292494261
+  },
+  {
+    "id": "flores_mr_en_dev_144",
+    "source": "\"\"\"या जीवाश्माच्या आधारावर, याचा अर्थ विभाजन आण्विक पुराव्यांच्या अपेक्षेपेक्षा बरेच पूर्वीचे आहे.\"",
+    "target": "\"Based on this fossil, that means the split is much earlier than has been anticipated by the molecular evidence.",
+    "output": "On the basis of these fossil remains, the meaning of this is much earlier than the appearance of the ancestral forms of the animal.",
+    "generation": "On the basis of these fossil remains, the meaning of this is much earlier than the appearance of the ancestral forms of the animal.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 34.60019914223745
+  },
+  {
+    "id": "flores_mr_en_dev_145",
+    "source": "हा खेळ प्रामुख्याने द्वंद्व स्वरूपात खेळला जातो, 1 फेंसर दुसऱ्या खेळाडूसोबत द्वंद्व करतो.",
+    "target": "The sport is primarily played in a duel format, one fencer dueling another.",
+    "output": "This game is primarily played in the form of conflict, and 1 fencer conflicts with the other player.",
+    "generation": "This game is primarily played in the form of conflict, and 1 fencer conflicts with the other player.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 42.634482161703026
+  },
+  {
+    "id": "flores_mr_en_dev_146",
+    "source": "एकदा मरीनाला तुम्ही पोहोचला की खात्री झाली असे समजा. तुम्ही बोट वरुन रमतगमत प्रवास करणाऱ्या इतरांना भेटाल  आणि ते आपली माहिती तुमच्याशी सामायिक करतील.",
+    "target": "Be assured that once you hit the marinas everything will be pretty obvious. You will meet other boat hitchhikers and they will share their information with you.",
+    "output": "Once you had reached the place where the assurance was made, and they would be able to make their information known to you.",
+    "generation": "Once you had reached the place where the assurance was made, and they would be able to make their information known to you.",
+    "finish_reason": "eos",
+    "n_new_tokens": 25,
+    "chrf_pp": 30.817034206992982
+  },
+  {
+    "id": "flores_mr_en_dev_147",
+    "source": "आवश्यकतेनुसार उत्पादने खरेदी करता येऊ शकतात, परंतु बहुतेक जणांच्या कामगिरीवर फार थोडा किंवा प्रत्यक्ष परिणाम होणार नाही.",
+    "target": "Products can be purchased as needed, but most will have little or no real impact on performance.",
+    "output": "It may be possible to procure the production as required, but few people will have a very small or direct effect on their work.",
+    "generation": "It may be possible to procure the production as required, but few people will have a very small or direct effect on their work.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 29.062717195002836
+  },
+  {
+    "id": "flores_mr_en_dev_148",
+    "source": "मॉडर्न इज्युकेशनने त्याच्यावर कायदेशीर परवानगी नसताना आणि मुख्य इंग्रजी शिक्षक असल्याचे खोटे सांगून बसेसवर मोठ्या जाहिराती छापल्याचा आरोप केला.",
+    "target": "Modern Education accused him of printing large advertisements on buses without authorisation and lying by saying that he was the chief English tutor.",
+    "output": "It is alleged that the authorities did not grant permission for the school to operate in accordance with the law, and that the principal was not a native English speaker, as the large advertisement was placed on the bus.",
+    "generation": "It is alleged that the authorities did not grant permission for the school to operate in accordance with the law, and that the principal was not a native English speaker, as the large advertisement was placed on the bus.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 31.2845733366134
+  },
+  {
+    "id": "flores_mr_en_dev_149",
+    "source": "ग्रिडले किंवा स्टार्क यांनी कुंपणासमोर सुमारे १०० फूट (३० मी) अंतरावर वधस्तंभ ठेवला आणि सामान्य लोक बाजूला झाल्याशिवाय कोणीही गोळीबार करू नये असा आदेश दिला.",
+    "target": "Gridley or Stark placed a stake about 100 feet (30 m) in front of the fence and ordered that no one fire until the regulars passed it.",
+    "output": "Grid or Stark placed a 100 ft (30 m) high tower in the center and issued an order that no one should fire at anyone else on the other side.",
+    "generation": "Grid or Stark placed a 100 ft (30 m) high tower in the center and issued an order that no one should fire at anyone else on the other side.",
+    "finish_reason": "eos",
+    "n_new_tokens": 37,
+    "chrf_pp": 41.116872108887705
+  },
+  {
+    "id": "flores_mr_en_dev_150",
+    "source": "नॉर्वे मधील विशेष म्हणजे तीव्र फर्गन आणि दऱ्या जे एकदम उंच, मोठ्या लहान अशा पठारांना मार्ग देतात.",
+    "target": "Typical for Norway are steep fjords and valleys that suddenly give way to a high, more or less even plateau.",
+    "output": "Norway is special in that it has steep hills and valleys, which are very high and large, and which are the path for the road.",
+    "generation": "Norway is special in that it has steep hills and valleys, which are very high and large, and which are the path for the road.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 29.389937960840445
+  },
+  {
+    "id": "flores_mr_en_dev_151",
+    "source": "हा सल्ला असा गृहित धरतो की प्रवासी बेकायदेशीर बाजारामध्ये चोरी, अनाचार यात भाग घेत नाहीत, भीक मागत नाहीत किंवा स्वतःच्या फायद्यासाठी इतर लोकांचे शोषण करत नाहीत.",
+    "target": "The advice assumes that travellers do not steal, trespass, participate in the illegal market, beg, or otherwise exploit other people for their own gain.",
+    "output": "This is the opinion that the traveler does not commit theft, does not take advantage of others for his own benefit, and does not take the others' property for his own benefit.",
+    "generation": "This is the opinion that the traveler does not commit theft, does not take advantage of others for his own benefit, and does not take the others' property for his own benefit.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 22.731240708869937
+  },
+  {
+    "id": "flores_mr_en_dev_152",
+    "source": "अशाप्रकारे दिल्ली बेलीचे शाप, फारोआचा शाप, मोन्तेझुमाचा बदला, आणि त्यांचे अनेक मित्र.",
+    "target": "Thus the scourges of Delhi Belly, the Pharaoh's Curse, Montezuma's Revenge, and their many friends.",
+    "output": "In such a way, Delhi's curse, Faro's curse, Montezuma's change, and many of their friends.",
+    "generation": "In such a way, Delhi's curse, Faro's curse, Montezuma's change, and many of their friends.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 40.52040567335612
+  },
+  {
+    "id": "flores_mr_en_dev_153",
+    "source": "रविवारी नियोजित असलेल्या बोलोनियाविरुद्धच्या सामन्यापूर्वी तो संघाच्या हॉटेलमध्ये थांबला होता.",
+    "target": "He was staying in the team hotel ahead of a match planned for Sunday against Bolonia.",
+    "output": "He had been staying at the hotel of the team before the match against the Boloniyas.",
+    "generation": "He had been staying at the hotel of the team before the match against the Boloniyas.",
+    "finish_reason": "eos",
+    "n_new_tokens": 20,
+    "chrf_pp": 36.503239586644916
+  },
+  {
+    "id": "flores_mr_en_dev_154",
+    "source": "A1GP न्यूझीलंड टीमचे सह-चालक, जॉनी रीड यांनी आजन्यूझीलंडच्या 48 वर्षे जुन्या ऑकलंड हार्बर ब्रिजवर कायदेशीररित्या सर्वात वेगवान वाहन चालवून इतिहास रचला.",
+    "target": "Jonny Reid, co-driver for the A1GP New Zealand team, today made history by driving the fastest over the 48-year-old Auckland Harbour Bridge, New Zealand, legally.",
+    "output": "Jason Reed, the co-driver of the New Zealand team in the A1GP, drove the fastest car on the 48-year-old Ocean Park Bridge in New Zealand today and set a new record.",
+    "generation": "Jason Reed, the co-driver of the New Zealand team in the A1GP, drove the fastest car on the 48-year-old Ocean Park Bridge in New Zealand today and set a new record.",
+    "finish_reason": "eos",
+    "n_new_tokens": 41,
+    "chrf_pp": 44.999596995927135
+  },
+  {
+    "id": "flores_mr_en_dev_155",
+    "source": "ईबे किंवा क्रेगलिस्टसारख्या लिलाव वेबसाईटद्वारे ऑनलाइन विक्री केलेली अनेक तिकिटे अंशत: मल्टी-डे पार्क-हॉपर तिकिटे वापरली जातात.",
+    "target": "Many tickets sold online through auction websites such as eBay or Craigslist are partially used multi-day park-hopper tickets.",
+    "output": "Many tickets are used online by means of websites such as Eb or Gregorists.",
+    "generation": "Many tickets are used online by means of websites such as Eb or Gregorists.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 33.29741237799737
+  },
+  {
+    "id": "flores_mr_en_dev_156",
+    "source": "त्या कारणास्तव, तुम्ही टीव्हीवर पाहता त्या प्रत्येक गोष्टीमध्ये बॉर्डर्स कट, टॉप, बॉटम आणि साइड्स असतात.",
+    "target": "For that reason, everything you see on the TV had the borders cut, top, bottom and sides.",
+    "output": "Because of that, in every thing on the TV, the borders are cut, the top, the bottom, and the sides are present.",
+    "generation": "Because of that, in every thing on the TV, the borders are cut, the top, the bottom, and the sides are present.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 47.42447072481447
+  },
+  {
+    "id": "flores_mr_en_dev_157",
+    "source": "अलास्का, फेअरबॅक्सच्या दक्षिणेस हजार बॅरल कच्च्या तेलाच्या गळतीनंतर ८०० मैलांची ट्रान्स-अलास्का पाइपलाइन सिस्टम बंद करण्यात आली.",
+    "target": "800 miles of the Trans-Alaska Pipeline System were closed down following a spill of thousands of barrels of crude oil south of Fairbanks, Alaska.",
+    "output": "After the south of the Alaska Fairbanks, 800 miles of the Trans-Alaska Pipeline System was closed.",
+    "generation": "After the south of the Alaska Fairbanks, 800 miles of the Trans-Alaska Pipeline System was closed.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 51.17549771251226
+  },
+  {
+    "id": "flores_mr_en_dev_158",
+    "source": "तथापि, काही थोडी रॉयल नेव्ही जहाजे आक्रमण मार्गांच्या जवळ स्थित होती कारण अ‍ॅडमिरल्सना जर्मन हवाई हल्ल्यामुळे ती बुडतील अशी भीती होती.",
+    "target": "However, very few Royal Navy ships were based near the likely invasion routes as the admirals were afraid they would be sunk by German air attack.",
+    "output": "Nevertheless, a few Royal Navy ships were positioned near the attack route, because Admiral Nelson was under the threat of a German air attack.",
+    "generation": "Nevertheless, a few Royal Navy ships were positioned near the attack route, because Admiral Nelson was under the threat of a German air attack.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 46.457428698857015
+  },
+  {
+    "id": "flores_mr_en_dev_159",
+    "source": "तुर्कस्थान ला 3 बाजूनी समुद्रांनी वेढले आहे: पश्चिमेस एजियन समुद्र, उत्तरेस काळा समुद्र आणि भूमध्य सागर समुद्र दक्षिणेला.",
+    "target": "Turkey is encircled by seas on three sides: the Aegean Sea to the west, the Black Sea to the north and the Mediterranean Sea to the south.",
+    "output": "The land of Turkistan is surrounded by three seas: the western Asian Sea, the northern Black Sea, and the southern Sea of the Middle.",
+    "generation": "The land of Turkistan is surrounded by three seas: the western Asian Sea, the northern Black Sea, and the southern Sea of the Middle.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 40.63987599267618
+  },
+  {
+    "id": "flores_mr_en_dev_160",
+    "source": "जुन्या पद्धतीच्या फिटिंग, नवीन सोई सुविधांचा अभाव आणि विशिष्ट आकर्षक जुनेपणा हे सुद्धा त्यांच्या वैशिष्ट्यांचा भाग आहेत.",
+    "target": "The old fashioned fittings, the lack of the latest amenities, and a certain graceful agedness are also part of their character.",
+    "output": "Old methods of fitting, lack of new conveniences and specific attractive oldness are also part of their characteristics.",
+    "generation": "Old methods of fitting, lack of new conveniences and specific attractive oldness are also part of their characteristics.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 43.33276471809579
+  },
+  {
+    "id": "flores_mr_en_dev_161",
+    "source": "पॉलिसी / संपर्क यांच्या प्रती  सह प्रवाशांना आणि मागे घरी मदतीस इच्छुक असणाऱ्या मित्रमंडळी किंवा नातेवाईकांना देखील द्या. असणाऱ्या",
+    "target": "Also give policy/contact copies to traveling companions and relatives or friends back home willing to help.",
+    "output": "Give also to the travelers and to the friends and relatives who are willing to help in the way back home.",
+    "generation": "Give also to the travelers and to the friends and relatives who are willing to help in the way back home.",
+    "finish_reason": "eos",
+    "n_new_tokens": 22,
+    "chrf_pp": 44.69991355440992
+  },
+  {
+    "id": "flores_mr_en_dev_162",
+    "source": "पॅन्थॉम रांचच्या शेजारील ब्राइट अॅन्गल कॅम्पग्राउंडसारख्या भागातील जागा साधारणत: त्या आरक्षणासाठी उघडतात, त्या पहिल्या दिवशीच मिळणाऱ्या विनंत्यांनी भरल्या जातात.",
+    "target": "Space for the most popular areas, such as the Bright Angel Campground adjacent to Phantom Ranch, generally fill up by the requests received on first date they are opened to reservations.",
+    "output": "In the area near the bright angle of the Pantho, the land is usually prepared for that purpose, and it is filled with the people's contributions on the first day.",
+    "generation": "In the area near the bright angle of the Pantho, the land is usually prepared for that purpose, and it is filled with the people's contributions on the first day.",
+    "finish_reason": "eos",
+    "n_new_tokens": 36,
+    "chrf_pp": 22.59693842557004
+  },
+  {
+    "id": "flores_mr_en_dev_163",
+    "source": "थंड हवामान हा कदाचित एकमात्र वास्तविक धोका आहे ज्याचा तयारी नसलेल्या व्यक्तीला सामना करावा लागेल.",
+    "target": "Cold weather is perhaps the only real danger the unprepared will face.",
+    "output": "It is the only real danger for people who are not prepared.",
+    "generation": "It is the only real danger for people who are not prepared.",
+    "finish_reason": "eos",
+    "n_new_tokens": 13,
+    "chrf_pp": 42.23599727522216
+  },
+  {
+    "id": "flores_mr_en_dev_164",
+    "source": "वास्तविक पाहता, प्रदेश कोडचा बेकायदेशीर कॉपी करण्यावर काहीही प्रभाव पडत नाही; डिस्कची संपूर्ण कॉपी कोणत्याही डिव्हाइसवर ओरिजिनल प्रमाणेच अगदी चांगली प्ले होईल.",
+    "target": "In fact, region codes have absolutely no effect on illegal copying; a bit-for-bit copy of a disk will play just fine on any device where the original will.",
+    "output": "In reality, there is no benefit in copying the state code on any device; the entire copy of the disk would play perfectly on any device.",
+    "generation": "In reality, there is no benefit in copying the state code on any device; the entire copy of the disk would play perfectly on any device.",
+    "finish_reason": "eos",
+    "n_new_tokens": 29,
+    "chrf_pp": 30.91618997854862
+  },
+  {
+    "id": "flores_mr_en_dev_165",
+    "source": "तिने ती अटलांटामध्ये असताना समीक्षकांची वाहवा मिळवली होती आणि नावीन्यपूर्ण शहरी शिक्षणासाठी ओळखली जात होती.",
+    "target": "She gained critical acclaim during her time in Atlanta and was recognized for innovative urban education.",
+    "output": "At that time, she had been given the title of a city with a complete educational system.",
+    "generation": "At that time, she had been given the title of a city with a complete educational system.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 16.688097164523167
+  },
+  {
+    "id": "flores_mr_en_dev_166",
+    "source": "गॅस कंपनीच्या अधिकाऱ्याला शेजारील गॅस गळती बद्दल सांगितल्यानंतर तो घटनास्थळी पोहोचला.",
+    "target": "An official with the gas company was reporting to the scene after a neighbor called about a gas leak.",
+    "output": "After the company's representative arrived at the scene, he was informed of the accident.",
+    "generation": "After the company's representative arrived at the scene, he was informed of the accident.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 25.243147529987574
+  },
+  {
+    "id": "flores_mr_en_dev_167",
+    "source": "आणि नंतर पश्चिमकडून पुन्हा उत्तरेकडे, पुन्हा एकदा मारा नदी पार करत, एप्रिलच्या आसपास पावसानंतर.",
+    "target": "And then back to the north through the west, once again crossing the Mara river, after the rains in around April.",
+    "output": "And then, from the west, again crossing the river, after the rain in April.",
+    "generation": "And then, from the west, again crossing the river, after the rain in April.",
+    "finish_reason": "eos",
+    "n_new_tokens": 18,
+    "chrf_pp": 51.94413576670631
+  },
+  {
+    "id": "flores_mr_en_dev_168",
+    "source": "सकाळी अगदी 8:46 वाजता संपूर्ण शहरभर शांतता पसरली होती आणि पहिल्या विमानाने आपल्या लक्षाचा वेध घेतला, तो क्षण टिपलागेला.",
+    "target": "At exactly 8:46 a.m. a hush fell across the city, marking the exact moment the first jet struck its target.",
+    "output": "At 8:46 a.m., the entire city was in peace and calm, and the first plane had already taken off, and the moment it took off, it was already gone.",
+    "generation": "At 8:46 a.m., the entire city was in peace and calm, and the first plane had already taken off, and the moment it took off, it was already gone.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 27.69284758466153
+  },
+  {
+    "id": "flores_mr_en_dev_169",
+    "source": "त्यांनी सल्ला/अधिकारपत्र आणि दावे करण्यासाठी विमा कंपनीचा ई-मेल पत्ता आणि आंतरराष्ट्रीय फोन नंबर्स दाखविणे आवश्यक आहे.",
+    "target": "They need to show the insurer's e-mail address and international phone numbers for advice/authorizations and making claims.",
+    "output": "It is necessary for the insurance company to show the email address and international phone numbers for the purpose of giving advice and making claims.",
+    "generation": "It is necessary for the insurance company to show the email address and international phone numbers for the purpose of giving advice and making claims.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 65.29832909662667
+  },
+  {
+    "id": "flores_mr_en_dev_170",
+    "source": "खटला व्हर्जिनियामध्ये चालवला जात होता, कारण ते आरोप करणाऱ्या AOL या इंटरनेट सेवा पुरवणाऱ्या अग्रगण्य कंपनीचे मूळ ठिकाण आहे.",
+    "target": "The case was prosecuted in Virginia because it is the home to the leading internet service provider AOL, the company who instigated the charges.",
+    "output": "In the Virgin Islands, the case was being handled by the local authorities, as the company that provides internet services, AOL, which is the accused, is based in the Virgin Islands.",
+    "generation": "In the Virgin Islands, the case was being handled by the local authorities, as the company that provides internet services, AOL, which is the accused, is based in the Virgin Islands.",
+    "finish_reason": "eos",
+    "n_new_tokens": 37,
+    "chrf_pp": 41.81421864524022
+  },
+  {
+    "id": "flores_mr_en_dev_171",
+    "source": "इतर शास्त्रज्ञांचा असा तर्क आहे की ही झाडे अतिशय विषारी आहेत त्यामुळे कोणत्याही डायनासोरने ते खाल्लेच असण्याची शक्यता नाही, असे असले तरी आज स्लॉथ तसेच पोपटासारखे  (डायनासोरचा वंशज) इतर प्राणी विषारी पाने किंवा फळ खाऊ शकतात.",
+    "target": "Other scientists argue that these plants are very poisonous so it is unlikely that any dinosaur ate them, even though today the sloth and other animals like the parrot (a descendant of the dinosaurs) can eat poisonous leaves or fruit.",
+    "output": "The argument of other scientists is that these plants are extremely dangerous, so it is impossible for any dinosaur to eat them, yet today's sloths are as dangerous as dinosaurs (their descendant) and other animals can eat these plants or fruits.",
+    "generation": "The argument of other scientists is that these plants are extremely dangerous, so it is impossible for any dinosaur to eat them, yet today's sloths are as dangerous as dinosaurs (their descendant) and other animals can eat these plants or fruits.",
+    "finish_reason": "eos",
+    "n_new_tokens": 48,
+    "chrf_pp": 48.5316525542675
+  },
+  {
+    "id": "flores_mr_en_dev_172",
+    "source": "पृथ्वीवर पडलेल्या अंदाजे 24,000 उल्कांपैकी, केवळ 34 मंगळावरून आल्याचे पडताळणीत सिद्ध झाले आहे.",
+    "target": "Out of the approximately 24,000 known meteorites to have fallen to Earth, only about 34 have been verified to be martian in origin.",
+    "output": "It has been established by the calculations that only 34 of the 24,000 meteorites that fell on the Earth were from Mars.",
+    "generation": "It has been established by the calculations that only 34 of the 24,000 meteorites that fell on the Earth were from Mars.",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 26.96315709412145
+  },
+  {
+    "id": "flores_mr_en_dev_173",
+    "source": "सिंधू संस्कृती ही वायव्य भारतीय उपखंडातील कांस्य युग संस्कृती होती ज्यामध्ये  आधुनिक काळातील पाकिस्तान, वायव्य भारत आणि ईशान्य अफगाणिस्तानातील काही प्रदेशांचा समावेश होता.",
+    "target": "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.",
+    "output": "Sindh culture was the golden age culture of the Indian subcontinent, which included some regions of modern Pakistan, the Indian subcontinent, and the eastern Afghanistan.",
+    "generation": "Sindh culture was the golden age culture of the Indian subcontinent, which included some regions of modern Pakistan, the Indian subcontinent, and the eastern Afghanistan.",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 35.94484151901276
+  },
+  {
+    "id": "flores_mr_en_dev_174",
+    "source": "ते स्वत:ला मोरीओरी म्हणवत असत तिथे अखेरीस  काही चकमकी झाल्या आणि मोरीओरी यांना साफ करण्यात आले.",
+    "target": "They called themselves the Moriori there were a few skirmishes and in the end, the Moriori were wiped out",
+    "output": "They were called Morierie, and finally, after some time, they were cleared up.",
+    "generation": "They were called Morierie, and finally, after some time, they were cleared up.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 20.658153899985777
+  },
+  {
+    "id": "flores_mr_en_dev_175",
+    "source": "आरएसपीसीए न्यू साऊथ वेल्सचे प्रमुख निरीक्षक डेविड ओ' शानेसी यांनी एबीसीला सांगितले की कत्तलखान्यांचे सर्वेक्षण आणि तपासणी ऑस्ट्रेलियात सर्वत्र झाली पाहिजे.",
+    "target": "RSPCA New South Wales chief inspector David O'Shannessy told the ABC that surveillance and inspections of abattoirs should be commonplace in Australia.",
+    "output": "David Shanesi, the head of the New South Wales Police, told ABCTV that the survey and investigation into the cat attacks had been completed across Australia.",
+    "generation": "David Shanesi, the head of the New South Wales Police, told ABCTV that the survey and investigation into the cat attacks had been completed across Australia.",
+    "finish_reason": "eos",
+    "n_new_tokens": 32,
+    "chrf_pp": 33.98317635683155
+  },
+  {
+    "id": "flores_mr_en_dev_176",
+    "source": "गृहऊर्जा आणि वाणिज्य समितीच्या छत्राखाली असलेल्या, देखरेख आणि तपास उपसमितीच्या अध्यक्षाच्या भूमिकेत असताना नियोजित पालकत्वाच्या माध्यमातून करांचा उपयोग गर्भपात करण्यासाठी केला जातो का याची तपासणी स्टार्न्स करत आहेत.",
+    "target": "Stearns is investigating whether taxes are used to fund abortions through Planned Parenthood in his role as chairman of the Oversight and Investigations Subcommittee, which is under the umbrella of the House Energy and Commerce Committee.",
+    "output": "When the committee of the mother and child welfare committee, which is under the watchful eye of the committee, is being used for the purpose of induced abortion, the investigation is being carried out by the Stars.",
+    "generation": "When the committee of the mother and child welfare committee, which is under the watchful eye of the committee, is being used for the purpose of induced abortion, the investigation is being carried out by the Stars.",
+    "finish_reason": "eos",
+    "n_new_tokens": 42,
+    "chrf_pp": 34.785217382675704
+  },
+  {
+    "id": "flores_mr_en_dev_177",
+    "source": "\"पूर्ण करण्यासाठी, तुर्की डान्स ग्रुप फायर ऑफ अ‍ॅनाटोलियाने \"\"ट्रॉय\"\" शो सादर केला.\"",
+    "target": "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".",
+    "output": "To perform the task, I need to translate the given Marathi text into English. The original text is:\n\n\"पूर्ण करण्यासाठी, तुर्की डान्स ग्रुप फायर ऑफ अ‍ॅनाटोलियाने \"\"ट्रॉय\"\" शो सादर केला.\"\n\nLet me break this down and translate it step by step.\n\n1. **\"पूर्ण करण्यासाठी\"** translates to \"To perform\" or \"To complete.\"\n2. **\"तुर्की डान्स ग्रुप\"** is \"Turkish Dance Group.\"\n3. **\"फायर ऑफ अ‍ॅनाटोलियाने\"** is \"Fire of Anatolia.\"\n4. **\"\"\"ट्रॉय\"\" शो\"** is \"The \"Tray\" show.\"\n5. **\"सादर केला\"** translates to \"was performed",
+    "generation": "To perform the task, I need to translate the given Marathi text into English. The original text is:\n\n\"पूर्ण करण्यासाठी, तुर्की डान्स ग्रुप फायर ऑफ अ‍ॅनाटोलियाने \"\"ट्रॉय\"\" शो सादर केला.\"\n\nLet me break this down and translate it step by step.\n\n1. **\"पूर्ण करण्यासाठी\"** translates to \"To perform\" or \"To complete.\"\n2. **\"तुर्की डान्स ग्रुप\"** is \"Turkish Dance Group.\"\n3. **\"फायर ऑफ अ‍ॅनाटोलियाने\"** is \"Fire of Anatolia.\"\n4. **\"\"\"ट्रॉय\"\" शो\"** is \"The \"Tray\" show.\"\n5. **\"सादर केला\"** translates to \"was performed",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 22.07470119819835
+  },
+  {
+    "id": "flores_mr_en_dev_178",
+    "source": "शेकडो तासांच्या कार्यानंतर त्या बल्बचा फिलामेंट अखेर जळून जातो आणि तो लाईट बल्ब पुढे निकामी होतो.",
+    "target": "After hundreds of hours of operation the filament in the bulb eventually burns out and the light bulb no longer works.",
+    "output": "After several hours of work, the bulb finally burns out and the light bulb comes on.",
+    "generation": "After several hours of work, the bulb finally burns out and the light bulb comes on.",
+    "finish_reason": "eos",
+    "n_new_tokens": 18,
+    "chrf_pp": 46.62304867729269
+  },
+  {
+    "id": "flores_mr_en_dev_179",
+    "source": "28 वर्षाचा विडाल बार्का तीन (3) हंगामापूर्वी, सेविला कडून सामील झाला.",
+    "target": "28-year-old Vidal had joined Barça three seasons ago, from Sevilla.",
+    "output": "28 years old Walley, Barka, three (3) before the meeting, was from Sile.",
+    "generation": "28 years old Walley, Barka, three (3) before the meeting, was from Sile.",
+    "finish_reason": "eos",
+    "n_new_tokens": 23,
+    "chrf_pp": 21.23157657341058
+  },
+  {
+    "id": "flores_mr_en_dev_180",
+    "source": "अनेक संपूर्ण देश इंग्रजी भाषेत पारंगत आहेत आणि त्याहूनही अधिक देशांमध्ये - खासकरून तरुणांमध्ये तिच्या मर्यादित ज्ञानाची अपेक्षा तुम्ही करू शकता.",
+    "target": "Many entire nations are completely fluent in English, and in even more you can expect a limited knowledge - especially among younger people.",
+    "output": "Many countries are English-speaking and more than a few are in the younger generation. You can have expectations of their knowledge.",
+    "generation": "Many countries are English-speaking and more than a few are in the younger generation. You can have expectations of their knowledge.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 32.48330473067638
+  },
+  {
+    "id": "flores_mr_en_dev_181",
+    "source": "आपण काय आणू शकतो आणि काय आणू शकत नाही हे तुम्हाला माहित असल्याची आधी खात्री करून घ्या आणि जे काही कायदेशीर मर्यादेच्याबाहेर आहे ते सांगा.",
+    "target": "Make sure you know what you can and cannot bring in and declare anything over the legal limits.",
+    "output": "Check whether you can do something and whether you can't do it. First, confirm that you know what I mean. If anything is outside of the limits of the law, say it.",
+    "generation": "Check whether you can do something and whether you can't do it. First, confirm that you know what I mean. If anything is outside of the limits of the law, say it.",
+    "finish_reason": "eos",
+    "n_new_tokens": 38,
+    "chrf_pp": 36.44884142362157
+  },
+  {
+    "id": "flores_mr_en_dev_182",
+    "source": "पोलिसांचा पाहारा असलेल्या डाउनिंग स्ट्रिटच्या प्रवेशद्वारासमोर व्हाइटहॉल या पंतप्रधानांच्या शासकिय निवासस्थानावर स्थानिक वेळेनुसार (UTC+१) सुमारे ११ः०० वाजता आंदोलनाला सुरुवात झाली.",
+    "target": "The protest started around 11:00 local time (UTC+1) on Whitehall opposite the police-guarded entrance to Downing Street, the Prime Minister's official residence.",
+    "output": "A demonstration began around 11:00 a.m. (UTC+1) at the entrance to the White House, which is the presidential residence, on Downing Street, where police were present.",
+    "generation": "A demonstration began around 11:00 a.m. (UTC+1) at the entrance to the White House, which is the presidential residence, on Downing Street, where police were present.",
+    "finish_reason": "eos",
+    "n_new_tokens": 41,
+    "chrf_pp": 42.924403356038646
+  },
+  {
+    "id": "flores_mr_en_dev_183",
+    "source": "ते कक्षांसारखे दिसत होते. मृत पेशींचे निरीक्षण करणारे ते पहिले व्यक्ती होते.",
+    "target": "They looked like rooms. He was the first person to observe dead cells",
+    "output": "These look like classrooms. The first person to observe the dead bodies was this person.",
+    "generation": "These look like classrooms. The first person to observe the dead bodies was this person.",
+    "finish_reason": "eos",
+    "n_new_tokens": 17,
+    "chrf_pp": 53.64629012468317
+  },
+  {
+    "id": "flores_mr_en_dev_184",
+    "source": "गुन्हा आणि परदेशी लोकांविषयी वाईट भावना सामान्यत: ग्रीनलंडमध्ये अजिबात माहित देखील नाही. छोट्या गावात देखील, तिथे अशी क्षुब्ध क्षेत्रे' नाहीयेत.",
+    "target": "Crime, and ill-will toward foreigners in general, is virtually unknown in Greenland. Even in the towns, there are no \"rough areas.\"",
+    "output": "In many places, people have a strong negative attitude towards crime and foreigners, and this is also true in the Netherlands. Even in small villages, there are no such areas of anger.",
+    "generation": "In many places, people have a strong negative attitude towards crime and foreigners, and this is also true in the Netherlands. Even in small villages, there are no such areas of anger.",
+    "finish_reason": "eos",
+    "n_new_tokens": 37,
+    "chrf_pp": 39.49082708185417
+  },
+  {
+    "id": "flores_mr_en_dev_185",
+    "source": "जेव्हा लोकांना मूस धोकादायक वाटत नाही तेव्हा ते त्याच्या खूप जवळ जातात आणि स्वत:ला धोक्यात घालतात.",
+    "target": "When people don't see moose as potentially dangerous, they may approach too closely and put themselves at risk.",
+    "output": "When people are not frightened of them, they come close to them and themselves become frightened.",
+    "generation": "When people are not frightened of them, they come close to them and themselves become frightened.",
+    "finish_reason": "eos",
+    "n_new_tokens": 18,
+    "chrf_pp": 29.664821868485486
+  },
+  {
+    "id": "flores_mr_en_dev_186",
+    "source": "आगीनंतर, किल्ल्याचे जतन आणि संरक्षण करण्यात आले होते आणि तो भूतानच्या सर्वात खळबळजनक आकर्षणांपैकी एक बनला.",
+    "target": "After the fire, the fortress was preserved and protected, remaining to be one of Bhutan's most sensational attractions.",
+    "output": "After that, the treatment and protection of the castle were carried out, and it became one of the most attractive places in Bhutan.",
+    "generation": "After that, the treatment and protection of the castle were carried out, and it became one of the most attractive places in Bhutan.",
+    "finish_reason": "eos",
+    "n_new_tokens": 27,
+    "chrf_pp": 35.82763322622709
+  },
+  {
+    "id": "flores_mr_en_dev_187",
+    "source": "\"काही आठवड्यांपूर्वी, पत्रकार मॅकिस ट्रायमेटाफिलोपॉलोस यांनी त्यांच्या अल्फा टीव्हीवरील \"\"झोंगला\"\" या लोकप्रिय टेलिव्हिजन शोमध्ये माहिती दिल्यानंतर, खासदार आणि वकील पेट्रोस मॅन्टोव्हेलॉस यांनी त्यांच्या कार्यालयातील सदस्य बेकायदेशीर लाच आणि भ्रष्टाचारामध्ये सहभागी असल्यामुळे पदत्याग केला.\"",
+    "target": "A few weeks ago, after the information published by the journalist Makis Triantafylopoulos in his popular Television show \"Zoungla\" in Alpha TV, the member of Parliament and lawyer, Petros Mantouvalos was abdicated as members of his office had been involved in illegal graft and corruption.",
+    "output": "\"Before eight weeks, the journalist Macis Traimafiloops provided information on the popular television show \"Zongla\" on the Alpha TV, and then the mayor and lawyer Petros Mantovales, who were involved in the illegal activities, were expelled.\"",
+    "generation": "\"Before eight weeks, the journalist Macis Traimafiloops provided information on the popular television show \"Zongla\" on the Alpha TV, and then the mayor and lawyer Petros Mantovales, who were involved in the illegal activities, were expelled.\"",
+    "finish_reason": "eos",
+    "n_new_tokens": 54,
+    "chrf_pp": 38.718098551191346
+  },
+  {
+    "id": "flores_mr_en_dev_188",
+    "source": "तुटणाऱ्या बर्फाखेरीज, वाईट हवामानाच्या स्थितीमुळे बचाव कार्यात अडथळा येत आहे.",
+    "target": "In addition to the crushing ice, extreme weather conditions have been hampering rescue efforts.",
+    "output": "Under the melting snow, the rescue operations are becoming more difficult.",
+    "generation": "Under the melting snow, the rescue operations are becoming more difficult.",
+    "finish_reason": "eos",
+    "n_new_tokens": 13,
+    "chrf_pp": 22.589500763084803
+  },
+  {
+    "id": "flores_mr_en_dev_189",
+    "source": "ऑलिम्पिकमध्ये दोनवेळा सुवर्ण पदक पटकावणारा, जपानी ज्युडो खेळाडू हितोशी साइतो, याचे ५४ व्या वर्षी निधन झाले.",
+    "target": "Japanese judoka Hitoshi Saito, winner of two Olympic gold medals, has died at the age of 54.",
+    "output": "The Olympic champion who won gold twice, the Japanese judoka Hito Shie, died in his 54th year.",
+    "generation": "The Olympic champion who won gold twice, the Japanese judoka Hito Shie, died in his 54th year.",
+    "finish_reason": "eos",
+    "n_new_tokens": 26,
+    "chrf_pp": 36.725920849423865
+  },
+  {
+    "id": "flores_mr_en_dev_190",
+    "source": "\"खुणेला काही इजा झाली नव्हती; \"\"O\"\" ऐवजी स्मॉल \"\"e\"\" असे वाचता येण्यासाठी शांतता आणि हृदयाच्या चिन्हांसह सुशोभित केलेले काळे टार्पोलीन वापरून बदल करण्यात आला.\"",
+    "target": "The sign was not physically damaged; the modification was done using black tarpaulins decorated with signs of peace and heart to alter the \"O\" to read lowercase \"e\".",
+    "output": "\"There was no healing for the wounds; 'O' instead of 'E' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e'",
+    "generation": "\"There was no healing for the wounds; 'O' instead of 'E' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e' as in 'e'",
+    "finish_reason": "length",
+    "n_new_tokens": 256,
+    "chrf_pp": 9.76996552179551
+  },
+  {
+    "id": "flores_mr_en_dev_191",
+    "source": "या विचारधारेतील सर्वात महत्वाचा घटक म्हणजेः अचूक उत्तर केवळ एकच असते. आपण केवळ दोन उत्तरांचा विचार करता, अनुक्रमे बरोबर किंवा चूक.",
+    "target": "The most important factor of this mindset is: there is only one correct answer. You only think of two answers, namely right or wrong.",
+    "output": "In this approach, the most important component is that the correct answer is only one. We only consider two answers, namely correct or incorrect.",
+    "generation": "In this approach, the most important component is that the correct answer is only one. We only consider two answers, namely correct or incorrect.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 49.989708346849376
+  },
+  {
+    "id": "flores_mr_en_dev_192",
+    "source": "विद्यार्थी व्हिसामध्ये सामान्य पर्यटक किंवा व्यावसायीक व्हिसा यापेक्षा सामान्यत: भिन्न आवश्यकता आणि अर्ज प्रक्रिया असतात.",
+    "target": "Student visas generally have different requirements and application procedures from normal tourist or business visas.",
+    "output": "Students require generally different requirements and application processes compared to ordinary tourists or business visitors.",
+    "generation": "Students require generally different requirements and application processes compared to ordinary tourists or business visitors.",
+    "finish_reason": "eos",
+    "n_new_tokens": 16,
+    "chrf_pp": 59.192176716610646
+  },
+  {
+    "id": "flores_mr_en_dev_193",
+    "source": "हे चक्रीवादळ अकरा किमी प्रती तास वेगाने चीन कडे जाईल असा कयास आहे.",
+    "target": "The typhoon is estimated to be moving toward China at eleven kph.",
+    "output": "This is the claim that the cyclone will move at a speed of about 100 km/h towards China.",
+    "generation": "This is the claim that the cyclone will move at a speed of about 100 km/h towards China.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 22.529012544038217
+  },
+  {
+    "id": "flores_mr_en_dev_194",
+    "source": "हे अमेरिकेच्या नौदलाच्या सातव्या ताफ्याला नियुक्त केले गेले आहे आणि जपानमधील सासेबो, नागासाकी येथे आहे.",
+    "target": "It is assigned to the U.S. Navy’s Seventh Fleet and based in Sasebo, Nagasaki in Japan.",
+    "output": "This has been appointed as the fifth ship of the American Navy and is located in Nagasaki.",
+    "generation": "This has been appointed as the fifth ship of the American Navy and is located in Nagasaki.",
+    "finish_reason": "eos",
+    "n_new_tokens": 19,
+    "chrf_pp": 23.069608516798723
+  },
+  {
+    "id": "flores_mr_en_dev_195",
+    "source": "नडालचा कॅनेडियन विरुद्ध हेड टू हेड रेकॉर्ड 7-2 आहे.",
+    "target": "Nadal's head to head record against the Canadian is 7–2.",
+    "output": "The Canadian head-to-head record is 7-2 against Nolan.",
+    "generation": "The Canadian head-to-head record is 7-2 against Nolan.",
+    "finish_reason": "eos",
+    "n_new_tokens": 14,
+    "chrf_pp": 44.98148420789994
+  },
+  {
+    "id": "flores_mr_en_dev_196",
+    "source": "1 (एखाद्याच्या) विशिष्ट स्थानाला भेट देण्याचे उद्दीष्ट असल्यास त्याचा इतिहास आणि संस्कृती जाणून घेत असाल तर या प्रकारच्या पर्यटनाला सांस्कृतिक पर्यटन म्हणून ओळखले जाते.",
+    "target": "If the objective of one’s visit to a particular place is to get to know its history and culture then this type of tourism is known as cultural tourism.",
+    "output": "If one wants to recognize this kind of tourism as cultural tourism, they must know the history and culture of the place.",
+    "generation": "If one wants to recognize this kind of tourism as cultural tourism, they must know the history and culture of the place.",
+    "finish_reason": "eos",
+    "n_new_tokens": 24,
+    "chrf_pp": 43.34404845810625
+  },
+  {
+    "id": "flores_mr_en_dev_197",
+    "source": "शल्यचिकित्सकांना खसखस पासून मिळणाऱ्या मोर्फिन आणि वनौषधी पासून स्कॉपोलामाईनसह अनेक उपशामक औषधांचे ज्ञान होते.",
+    "target": "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.",
+    "output": "Doctors know many drugs that are used to treat pain and other conditions, including morphine and other narcotics.",
+    "generation": "Doctors know many drugs that are used to treat pain and other conditions, including morphine and other narcotics.",
+    "finish_reason": "eos",
+    "n_new_tokens": 21,
+    "chrf_pp": 24.32887224681921
+  },
+  {
+    "id": "flores_mr_en_dev_198",
+    "source": "अशी चिंता व्यक्त होत आहे की फ्लूची लक्षणे सौम्य राहिली तर रुग्ण आपले दैनंदिन व्यवहार करत असताना अनेक लोकांना संक्रमित करत राहतील.",
+    "target": "There is concern that patients may continue to infect more people by going through their daily routines if the flu symptoms remain mild.",
+    "output": "It is a concern that if the flu symptoms are mild, then the patient, while engaging in their daily activities, may infect many people.",
+    "generation": "It is a concern that if the flu symptoms are mild, then the patient, while engaging in their daily activities, may infect many people.",
+    "finish_reason": "eos",
+    "n_new_tokens": 28,
+    "chrf_pp": 45.22395395158429
+  },
+  {
+    "id": "flores_mr_en_dev_199",
+    "source": "जगातील सर्वात श्रीमंत लोकांपैकी एक असलेले अॅलन यांनी घोषणा करून त्यांची संपत्ती सागरी शोधांमध्ये गुंतवली आहे आणि त्यांना युद्धामध्ये आजीवन असलेल्या आवडीमुळे त्यांनी मुसाशीचा शोध घेणे सुरू केले.",
+    "target": "One of the world's richest people, Allen has reportedly invested much of his wealth in marine exploration and began his quest to find the Musashi out of a lifelong interest in the war.",
+    "output": "One of the richest people in the world, Alan, has invested his wealth in the ocean of treasures and has, through the hardships of life, forced himself to seek the treasure of the heart.",
+    "generation": "One of the richest people in the world, Alan, has invested his wealth in the ocean of treasures and has, through the hardships of life, forced himself to seek the treasure of the heart.",
+    "finish_reason": "eos",
+    "n_new_tokens": 39,
+    "chrf_pp": 37.629145127072334
+  }
+]

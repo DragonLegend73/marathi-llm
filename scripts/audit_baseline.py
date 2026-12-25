@@ -5,7 +5,7 @@ Performs:
 1. Leakage audit: checks the 10 infer.py prompts against the filtered training split
 2. Reference audit: checks evaluate.py references vs dataset ground truth
 3. Validation loss audit: confirms how v0 eval loss was calculated
-4. S0 deduplication and clean hash-split generation (test 1000, dev 500, train rest)
+4. Alpaca-mr deduplication and clean hash-split generation (test 1000, dev 500, train rest)
 """
 
 import os
@@ -199,9 +199,9 @@ def main():
     print(f"Total prompts leaked into training split: {leak_count} / {len(PROMPTS)}")
     print("="*80)
 
-    # --- Task 0.4: Clean Deduplication and Splits for S0 ---
+    # --- Task 0.4: Clean Deduplication and Splits for Alpaca-mr ---
     print("\n" + "="*80)
-    print("TASK 0.4: S0 DEDUPLICATION & DETERMINISTIC HASH SPLITS")
+    print("TASK 0.4: ALPACA-MR DEDUPLICATION & DETERMINISTIC HASH SPLITS")
     print("="*80)
 
     # Deduplicate rows by normalized instruction
@@ -266,10 +266,10 @@ def main():
     # Save split manifests
     os.makedirs("data/splits", exist_ok=True)
     manifest_paths = {
-        "data/splits/s0_test_ids.json": test_ids,
-        "data/splits/s0_dev_ids.json": dev_ids,
-        "data/splits/s0_train_ids.json": train_ids,
-        "data/splits/s0_test_200.json": test_200_ids,
+        "data/splits/alpaca_mr_test_ids.json": test_ids,
+        "data/splits/alpaca_mr_dev_ids.json": dev_ids,
+        "data/splits/alpaca_mr_train_ids.json": train_ids,
+        "data/splits/alpaca_mr_test_200.json": test_200_ids,
     }
     for p, ids in manifest_paths.items():
         with open(p, "w", encoding="utf-8") as f:

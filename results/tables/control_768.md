@@ -1,4 +1,4 @@
-| Metric | Base (Zero-shot `chat`) | Control 512 (`A_qwen25_1p5b`) | **Control 768 (`A_qwen25_1p5b_768`)** | Δ vs Base | Δ vs Control 512 |
+| Metric | Base (Zero-shot `chat`) | Control 512 (`Qwen2.5-1.5B`) | **Control 768 (`Qwen2.5-1.5B`)** | Δ vs Base | Δ vs Control 512 |
 |---|---:|---:|---:|---:|---:|
 | **MILU dev acc (%)** *(n=810)* | 27.16 `[24.20, 30.37]` | 28.64 `[25.68, 31.98]` | **29.14** `[25.93, 32.22]` | +1.98 pp | +0.49 pp |
 | **Flores en→mr chrF++** *(n=997)* | 9.45 `[9.16, 9.73]` | 10.70 `[10.40, 11.03]` | **11.20** `[10.86, 11.56]` | **+1.75** | **+0.50** |

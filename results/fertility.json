@@ -1,22 +1,57 @@
 {
   "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit": {
     "flores_tokens_per_word": 6.681926376972045,
-    "s0_tokens_per_word": 6.513730528344307,
     "combined_tokens_per_word": 6.596418657813095,
     "combined_tokens_per_char": 0.9541752449484909,
-    "pct_exceeding_512": 19.238476953907817,
+    "pct_exceeding_512": 34.2,
+    "pct_exceeding_768": 10.4,
     "n_flores": 997,
-    "n_s0_responses": 499,
-    "n_s0_full_examples": 499
+    "alpaca_tokens_per_word": 6.513730528344307,
+    "n_alpaca_responses": 499,
+    "n_alpaca_full_examples": 500
+  },
+  "unsloth/Qwen3-1.7B-unsloth-bnb-4bit": {
+    "flores_tokens_per_word": 6.681926376972045,
+    "combined_tokens_per_word": 6.596418657813095,
+    "combined_tokens_per_char": 0.9541752449484909,
+    "pct_exceeding_512": 34.2,
+    "pct_exceeding_768": 10.4,
+    "n_flores": 997,
+    "alpaca_tokens_per_word": 6.513730528344307,
+    "n_alpaca_responses": 499,
+    "n_alpaca_full_examples": 500
+  },
+  "unsloth/gemma-3-1b-it-unsloth-bnb-4bit": {
+    "flores_tokens_per_word": 1.9902574038195406,
+    "combined_tokens_per_word": 1.9661731889185217,
+    "combined_tokens_per_char": 0.28440793125302616,
+    "pct_exceeding_512": 0.2,
+    "pct_exceeding_768": 0.0,
+    "n_flores": 997,
+    "alpaca_tokens_per_word": 1.94288314330068,
+    "n_alpaca_responses": 499,
+    "n_alpaca_full_examples": 500
+  },
+  "unsloth/Llama-3.2-1B-Instruct-bnb-4bit": {
+    "flores_tokens_per_word": 3.968779407694437,
+    "combined_tokens_per_word": 3.923937299297883,
+    "combined_tokens_per_char": 0.5675994851062657,
+    "pct_exceeding_512": 6.4,
+    "pct_exceeding_768": 0.4,
+    "n_flores": 997,
+    "alpaca_tokens_per_word": 3.8805738450832394,
+    "n_alpaca_responses": 499,
+    "n_alpaca_full_examples": 500
   },
   "sarvamai/sarvam-1": {
     "flores_tokens_per_word": 1.7646830888458345,
-    "s0_tokens_per_word": 1.77726031797013,
     "combined_tokens_per_word": 1.771077124040712,
     "combined_tokens_per_char": 0.2561871882786882,
     "pct_exceeding_512": 0.0,
+    "pct_exceeding_768": 0.0,
     "n_flores": 997,
-    "n_s0_responses": 499,
-    "n_s0_full_examples": 499
+    "alpaca_tokens_per_word": 1.77726031797013,
+    "n_alpaca_responses": 499,
+    "n_alpaca_full_examples": 500
   }
 }

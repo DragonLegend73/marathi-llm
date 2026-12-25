@@ -1,0 +1,29 @@
+{
+  "run_id": "qwen25_1p5b_mix_sandlogic_alpaca_768",
+  "git_commit": "7fbffded671b335c482078c076105214a1f517ae",
+  "model": "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit",
+  "quant": "prequantized-bnb-4bit",
+  "data": "mix_sandlogic_alpaca_12k",
+  "max_seq_len": 768,
+  "seed": 0,
+  "profile_only": false,
+  "train": {
+    "steps": 1500,
+    "elapsed_s": 2102.48,
+    "final_train_loss": 0.32416,
+    "final_dev_loss": 0.94458,
+    "pct_examples_kept": 100.0,
+    "mean_tokens_kept": 368.58,
+    "per_device_batch": 2,
+    "grad_accum": 4,
+    "peak_vram_gb": 1.424,
+    "peak_vram_reserved_gb": 1.48,
+    "gpu_temp_c": 51.19,
+    "steps_per_s": 0.2378,
+    "samples_per_s": 1.9025,
+    "tokens_per_s": 701.2,
+    "full_1epoch_steps": 1500,
+    "full_1epoch_eta_min": 105.1,
+    "response_only_loss": true
+  }
+}
